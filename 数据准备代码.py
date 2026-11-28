@@ -61,6 +61,7 @@ OUT = os.path.join(BASE, "03_Cleaned_Data.csv")
 LOG = os.path.join(BASE, "06_Cleaning_Log.csv")
 STATS = os.path.join(BASE, "_stats.json")
 CHUNK_ROWS = 300_000
+DEDUP_SECONDS = 0          # 去重时间容差(秒)。0 = 只合并「同一秒 + 同坐标」；调大即按该窗口合并（慎用）
 
 # ---------------------------------------------------------------- 字段重命名
 RENAME = {
@@ -130,7 +131,7 @@ SPLIT_RULES = [("train", 2016, 2020), ("val", 2021, 2021), ("test", 2022, 2023)]
 def new_stats():
     return {
         "rows_raw": 0, "rows_after_time": 0, "duplicates": 0, "rows_clean": 0,
-        "nulls": {}, "dtypes": {}, "numeric": {}, "bools": {},
+        "nulls": {}, "dtypes": {}, "numeric": {}, "bools": {}, "bools_null": {},
         "duration": {"neg": 0, "zero": 0, "gt1440": 0, "gt10080": 0,
                      "sum": 0.0, "count": 0},
         "weather_lag": {"neg": 0, "b0_10": 0, "b10_30": 0, "b30_60": 0,
@@ -142,6 +143,26 @@ def new_stats():
 
 def bump(d, key, n=1):
     d[key] = d.get(key, 0) + n
+
+
+def _epoch_seconds(s):
+    """datetime64 列 -> 整秒数组（与 pandas 内部精度 ns/us/s 无关）"""
+    return ((s - pd.Timestamp("1970-01-01")) // pd.Timedelta(seconds=1)).to_numpy(dtype="int64")
+
+
+def _selftest():
+    """最小自检：60 秒之隔的两条记录不能被当成同一条"""
+    base = pd.Timestamp("2021-05-01 08:00:00")
+    t = pd.Series([base, base + pd.Timedelta(seconds=60), base,
+                   base + pd.Timedelta(minutes=20), base + pd.Timedelta(minutes=21)])
+    sec = _epoch_seconds(t)
+    assert sec[0] == int(base.timestamp()), sec[:2]
+    assert sec[1] - sec[0] == 60, sec[:2]
+    assert sec[4] - sec[3] == 60, sec[3:5]
+    keys = list(zip(sec.tolist(), [40.0] * 5, [-80.0] * 5))
+    assert len({hash(k) for k in keys}) == 4, "不同时刻的记录被当成同一条"
+    assert hash(keys[0]) == hash(keys[2]), "同一秒的记录未被识别"
+    print("selftest ok:", sec.tolist())
 
 
 def clean_chunk(df, S, seen):
@@ -184,9 +205,11 @@ def clean_chunk(df, S, seen):
     df["wind_speed_kmh"] = (df["wind_speed_mph"] * 1.609344).round(1)
     df["precipitation_mm"] = (df["precipitation_in"] * 25.4).round(2)
 
-    # ---- 5. 布尔: True/False -> 1/0
+    # ---- 5. 布尔: True/False -> 1/0，空值保留为 NA（不默认判为 False）
     for c in BOOL_COLS:
-        df[c] = (df[c] == "True").astype("int8")
+        v = df[c].map({"True": 1, "False": 0})
+        S["bools_null"][c] = S["bools_null"].get(c, 0) + int(v.isna().sum())
+        df[c] = v.astype("Int8")
         S["bools"][c] = S["bools"].get(c, 0) + int(df[c].sum())
 
     # ---- 6. 越界校验 (越界置 NaN, 计入日志)
@@ -206,13 +229,20 @@ def clean_chunk(df, S, seen):
         df.loc[bad, col] = np.nan
 
     # ---- 7. 同点同秒去重（ID 虽唯一，但同一事故会被重复上报，故按事件键去重）
-    keys = zip(df["start_time"].astype("int64").to_numpy() // 10**9,
-               df["start_lat"].round(6).to_numpy(),
-               df["start_lng"].round(6).to_numpy())
+    # 注意：pandas 3 的 datetime64 精度可能是 us/s，必须用「整秒」换算，
+    #       不能对 astype("int64") 直接 //1e9（那样会把 ~16.7 分钟当成同一秒）
+    t_sec = _epoch_seconds(df["start_time"])
+    if DEDUP_SECONDS > 0:              # 仅在显式放宽容差时才分桶
+        t_sec = t_sec // DEDUP_SECONDS
+    keys = zip(t_sec.tolist(), df["start_lat"].round(6).tolist(), df["start_lng"].round(6).tolist())
     keep = np.empty(len(df), dtype=bool)
     n = 0
     for i, k in enumerate(keys):
-        kh = hash(k)                      # 64 位哈希, 7.7M 规模下碰撞可忽略
+        if k[1] != k[1] or k[2] != k[2]:   # 坐标为 NaN：无法判定同点，直接保留
+            keep[i] = True
+            n += 1
+            continue
+        kh = hash(k)                       # 64 位哈希, 7.7M 规模下碰撞可忽略
         if kh in seen:
             keep[i] = False
         else:
@@ -362,7 +392,9 @@ def run_cleaning():
             continue
         desc, action = MISS_ACTION.get(col, ("字段缺失", "保留空值，不插值"))
         add("缺失", col, desc, cnt, n, action)
-    zero_cols = [c for c in ORDER if not S["nulls"].get(c, 0)]
+    zero_cols = [c for c in ORDER if not S["nulls"].get(c, 0) and c not in BOOL_COLS]
+    add("缺失", "13 个布尔字段（amenity…turning_loop）", "空值（缺字段或非 True/False）",
+        sum(S["bools_null"].values()), n, "保留为空，不默认判为 False", "实测缺失 0 行")
     add("缺失", "其余 %d 个字段" % len(zero_cols), "无缺失值", 0, n, "无需处理",
         "含 severity、split、start_time、坐标等")
 
@@ -404,7 +436,7 @@ def run_cleaning():
 
     # ---- 4) 格式
     add("格式", "13 个布尔字段（amenity…turning_loop）", "True/False 文本",
-        S["rows_clean"], n, "映射为 1/0（int8）", "缺失记为 0，实测缺失 0%")
+        S["rows_clean"], n, "True→1、False→0，空值保留为 NA（可空 Int8）", "不再把缺失当 False")
     add("格式", "zipcode", "数字型导入会丢前导 0", S["rows_clean"], n,
         "保持字符串，去除误带的 .0", "如 02134 原样保留")
     add("格式", "street / city / county / weather_condition", "首尾空白、连续多空格",
@@ -495,19 +527,19 @@ FIELDS = [
  ("wind_speed_kmh","风速","原 Wind_Speed(mph) 换算","浮点","km/h","0 – 400","事前需校验","1 mph = 1.609344 km/h"),
  ("precipitation_mm","降水量","原 Precipitation(in) 换算","浮点","毫米","0 – 500","事前需校验","1 in = 25.4 mm；缺失不插值"),
  ("weather_condition","天气现象","文本类别（晴/雨/雪/雾等）","字符串","—","Clear, Light Rain, Snow","事前需校验","高基数，建议归并为 8–12 类"),
- ("amenity","便利设施","事故点附近是否有商业/服务设施","布尔(0/1)","0/1","0, 1","事前可用","静态路网/POI 属性"),
- ("bump","减速带","附近有减速带","布尔(0/1)","0/1","0, 1","事前可用","同上"),
- ("crossing","人行横道","附近有人行横道","布尔(0/1)","0/1","0, 1","事前可用","同上"),
- ("give_way","让行标志","附近有让行标志","布尔(0/1)","0/1","0, 1","事前可用","同上"),
- ("junction","交叉口","事故点位于交叉口","布尔(0/1)","0/1","0, 1","事前可用","同上"),
- ("no_exit","断头路","附近有断头路","布尔(0/1)","0/1","0, 1","事前可用","同上"),
- ("railway","铁路道口","附近有铁路","布尔(0/1)","0/1","0, 1","事前可用","同上"),
- ("roundabout","环岛","附近有环岛","布尔(0/1)","0/1","0, 1","事前可用","同上"),
- ("station","车站","附近有车站","布尔(0/1)","0/1","0, 1","事前可用","同上"),
- ("stop","停车标志","附近有停车标志","布尔(0/1)","0/1","0, 1","事前可用","同上"),
- ("traffic_calming","交通稳静化","附近有减速丘/窄化等设施","布尔(0/1)","0/1","0, 1","事前可用","同上"),
- ("traffic_signal","交通信号灯","附近有信号灯","布尔(0/1)","0/1","0, 1","事前可用","同上"),
- ("turning_loop","掉头环","附近有掉头环","布尔(0/1)","0/1","0, 1","事前可用","全量几乎为 0，可删"),
+ ("amenity","便利设施","事故点附近是否有商业/服务设施","布尔(0/1，可空)","0/1","0, 1","事前可用","静态路网/POI 属性"),
+ ("bump","减速带","附近有减速带","布尔(0/1，可空)","0/1","0, 1","事前可用","同上"),
+ ("crossing","人行横道","附近有人行横道","布尔(0/1，可空)","0/1","0, 1","事前可用","同上"),
+ ("give_way","让行标志","附近有让行标志","布尔(0/1，可空)","0/1","0, 1","事前可用","同上"),
+ ("junction","交叉口","事故点位于交叉口","布尔(0/1，可空)","0/1","0, 1","事前可用","同上"),
+ ("no_exit","断头路","附近有断头路","布尔(0/1，可空)","0/1","0, 1","事前可用","同上"),
+ ("railway","铁路道口","附近有铁路","布尔(0/1，可空)","0/1","0, 1","事前可用","同上"),
+ ("roundabout","环岛","附近有环岛","布尔(0/1，可空)","0/1","0, 1","事前可用","同上"),
+ ("station","车站","附近有车站","布尔(0/1，可空)","0/1","0, 1","事前可用","同上"),
+ ("stop","停车标志","附近有停车标志","布尔(0/1，可空)","0/1","0, 1","事前可用","同上"),
+ ("traffic_calming","交通稳静化","附近有减速丘/窄化等设施","布尔(0/1，可空)","0/1","0, 1","事前可用","同上"),
+ ("traffic_signal","交通信号灯","附近有信号灯","布尔(0/1，可空)","0/1","0, 1","事前可用","同上"),
+ ("turning_loop","掉头环","附近有掉头环","布尔(0/1，可空)","0/1","0, 1","事前可用","全量几乎为 0，可删"),
  ("sunrise_sunset","昼夜","Day / Night","字符串","—","Day, Night","事前可用","可用时间自行计算，此列可直接用"),
  ("civil_twilight","民用晨昏","Day / Night","字符串","—","Day, Night","事前可用","—"),
  ("nautical_twilight","航海晨昏","Day / Night","字符串","—","Day, Night","事前可用","—"),
@@ -679,10 +711,11 @@ def build_xlsx(S, S2, log):
         ("字段数", f"{S['files']['clean_cols']} 列（46 原始列 + duration_min / duration_class / split）"),
         ("时间跨度", "2016-01-14 20:18:33 — 2023-03-31 23:30:00"),
         ("时间划分", "train: 2016–2020｜val: 2021｜test: 2022–2023Q1（按 start_time 年份）"),
-        ("去重删除", f"{fmt_int(S['duplicates'])} 行（同点同秒重复记录）"),
+        ("区域统计", "07_Region_Stats.xlsx（州 / 城市 / 州×年份 汇总）"),
+        ("去重规则", f"{fmt_int(S['duplicates'])} 行被合并（同一秒 + 同坐标，时间容差 {DEDUP_SECONDS} 秒）"),
         ("时长异常", f"负时长 {fmt_int(S['duration']['neg'])} 行；超 24 小时 {fmt_int(S['duration']['gt1440'])} 行（均置空并标 invalid）"),
         ("单位统一", "长度 km、气温 °C、气压 hPa、风速 km/h、降水 mm（统一 SI）"),
-        ("生成方式", "02_Cleaning_Script.py 全量流式处理，耗时 %s 秒" % S["elapsed_sec"]),
+        ("生成方式", "数据准备代码.py（= 02_Cleaning_Script.py + 文档生成）全量流式处理，耗时 %s 秒" % S["elapsed_sec"]),
     ]
     ws["A1"] = "US Accidents 数据字典 — 数据概览"; ws["A1"].font = Font(bold=True, size=14, color=DARK)
     ws.merge_cells("A1:B1")
@@ -912,6 +945,204 @@ def build_docx(S, S2):
 
     doc.save(DOCX)
 
+REGION_XLSX = os.path.join(BASE, "07_Region_Stats.xlsx")
+
+def scan_region_stats():
+    """一次流式扫描 03_Cleaned_Data.csv，按 州 / 城市 / 州×年份 汇总。"""
+    acc = {}
+
+    def add_series(key, s):
+        s = s.astype("float64")
+        acc[key] = s if key not in acc else acc[key].add(s, fill_value=0)
+
+    total = 0
+    for ch in pd.read_csv(CLEAN, usecols=["state", "city", "split", "severity",
+                                          "duration_class", "sunrise_sunset", "start_time"],
+                          chunksize=1_000_000,
+                          dtype={"state": "str", "city": "str", "split": "str", "severity": "str",
+                                 "duration_class": "str", "sunrise_sunset": "str", "start_time": "str"},
+                          low_memory=False):
+        total += len(ch)
+        st = ch["state"].fillna("NA")
+        city = st + " | " + ch["city"].fillna("NA")
+        sev = pd.to_numeric(ch["severity"], errors="coerce")
+        night = (ch["sunrise_sunset"] == "Night").astype("int8")
+        gt3 = (ch["duration_class"] == "gt_3h").astype("int8")
+        year = ch["start_time"].str.slice(0, 4)
+
+        add_series("st_n", st.value_counts())
+        add_series("st_sev", sev.groupby(st).sum())
+        add_series("st_night", night.groupby(st).sum())
+        add_series("st_gt3", gt3.groupby(st).sum())
+        for lv in ("1", "2", "3", "4"):
+            add_series("st_c" + lv, (sev == int(lv)).groupby(st).sum())
+        for cls in ("le_15min", "15_60min", "1_3h", "gt_3h"):
+            add_series("st_d" + cls, (ch["duration_class"] == cls).groupby(st).sum())
+        for sp in ("train", "val", "test"):
+            add_series("st_" + sp, (ch["split"] == sp).groupby(st).sum())
+
+        add_series("ct_n", city.value_counts())
+        add_series("ct_sev", sev.groupby(city).sum())
+        add_series("ct_night", night.groupby(city).sum())
+        add_series("ct_gt3", gt3.groupby(city).sum())
+
+        tab = pd.crosstab(st, year)
+        for y in tab.columns:
+            add_series("y_" + str(y), tab[y])
+
+    st_n = acc["st_n"].fillna(0)
+    states = st_n.sort_values(ascending=False).index.tolist()
+    state_rows = []
+    for s in states:
+        cnt = float(st_n.get(s, 0))
+        if cnt <= 0:
+            continue
+        g = lambda k: float(acc.get(k, pd.Series(dtype=float)).get(s, 0))
+        state_rows.append({
+            "州": s, "事故数": int(cnt), "占比": cnt / total,
+            "train": int(g("st_train")), "val": int(g("st_val")), "test": int(g("st_test")),
+            "平均严重度": g("st_sev") / cnt,
+            "1级": g("st_c1") / cnt, "2级": g("st_c2") / cnt,
+            "3级": g("st_c3") / cnt, "4级": g("st_c4") / cnt,
+            "≤15min": g("st_dle_15min") / cnt, "15-60min": g("st_d15_60min") / cnt,
+            "1-3h": g("st_d1_3h") / cnt, ">3h": g("st_dgt_3h") / cnt,
+            "夜间占比": g("st_night") / cnt,
+        })
+
+    ct_n = acc["ct_n"].fillna(0).sort_values(ascending=False)
+    city_rows = []
+    top = 300
+    rest_n = rest_sev = rest_night = rest_gt3 = 0.0
+    for i, key in enumerate(ct_n.index):
+        cnt = float(ct_n.get(key, 0))
+        if cnt <= 0:
+            continue
+        if i >= top:
+            rest_n += cnt
+            rest_sev += float(acc["ct_sev"].get(key, 0))
+            rest_night += float(acc["ct_night"].get(key, 0))
+            rest_gt3 += float(acc["ct_gt3"].get(key, 0))
+            continue
+        state, cname = key.split(" | ", 1)
+        city_rows.append({
+            "城市": cname, "州": state, "事故数": int(cnt), "占比": cnt / total,
+            "平均严重度": float(acc["ct_sev"].get(key, 0)) / cnt,
+            ">3h 占比": float(acc["ct_gt3"].get(key, 0)) / cnt,
+            "夜间占比": float(acc["ct_night"].get(key, 0)) / cnt,
+        })
+    if rest_n > 0:
+        city_rows.append({
+            "城市": "其余 %d 个城市" % max(len(ct_n) - top, 0), "州": "—",
+            "事故数": int(rest_n), "占比": rest_n / total,
+            "平均严重度": rest_sev / rest_n, ">3h 占比": rest_gt3 / rest_n,
+            "夜间占比": rest_night / rest_n,
+        })
+
+    years = sorted({k[2:] for k in acc if k.startswith("y_")})
+    year_rows = []
+    for s in states:
+        cnt = float(st_n.get(s, 0))
+        if cnt <= 0:
+            continue
+        row = {"州": s}
+        for y in years:
+            row[y] = int(float(acc["y_" + y].get(s, 0)))
+        row["合计"] = int(cnt)
+        year_rows.append(row)
+
+    return {"total": total, "states": state_rows, "cities": city_rows,
+            "years": years, "year_rows": year_rows, "n_cities": int(len(ct_n))}
+
+
+def build_region_xlsx():
+    d = scan_region_stats()
+    wb = Workbook()
+    head_fill = PatternFill("solid", fgColor="1F4E79")
+    zebra = PatternFill("solid", fgColor="F2F6FB")
+
+    def write_sheet(ws, header, rows, widths, fmts=None, title=None):
+        r0 = 1
+        if title:
+            ws["A1"] = title
+            ws["A1"].font = Font(bold=True, size=13, color="1F4E79")
+            ws.merge_cells(start_row=1, start_column=1, end_row=1, end_column=len(header))
+            r0 = 3
+        for j, h in enumerate(header, 1):
+            c = ws.cell(r0, j, h)
+            c.font = Font(bold=True, color="FFFFFF")
+            c.fill = head_fill
+            c.alignment = Alignment(horizontal="center", vertical="center", wrap_text=True)
+        for i, row in enumerate(rows):
+            for j, h in enumerate(header, 1):
+                c = ws.cell(r0 + 1 + i, j, row[h])
+                if i % 2 == 1:
+                    c.fill = zebra
+                if fmts and h in fmts:
+                    c.number_format = fmts[h]
+                c.alignment = Alignment(vertical="center")
+        for j, w in enumerate(widths, 1):
+            ws.column_dimensions[get_column_letter(j)].width = w
+        ws.row_dimensions[r0].height = 30
+        ws.freeze_panes = ws.cell(r0 + 1, 2)
+        ws.auto_filter.ref = ("A%d:%s%d" % (r0, get_column_letter(len(header)), r0 + len(rows)))
+
+    # ---- 说明
+    ws = wb.active
+    ws.title = "说明"
+    ws.column_dimensions["A"].width = 22
+    ws.column_dimensions["B"].width = 88
+    ws["A1"] = "US Accidents 区域统计（07_Region_Stats.xlsx）"
+    ws["A1"].font = Font(bold=True, size=14, color="1F4E79")
+    ws.merge_cells("A1:B1")
+    info = [
+        ("数据来源", "03_Cleaned_Data.csv（7,124,192 行，2016-01 ~ 2023-03，已按事件键去重）"),
+        ("统计口径", "按事故记录数统计；占比 = 该分组事故数 / 全量事故数；平均严重度为 1–4 级算术均值"),
+        ("时间划分", "train 2016–2020 / val 2021 / test 2022–2023Q1，各州表内给出三集合行数"),
+        ("城市口径", "城市按「州 + 城市名」组合（同名城市在不同州分开统计），表中 | 左侧为州"),
+        ("城市排序", "按事故数降序，仅列前 300 个城市，其余合并为「其余 N 个城市」一行"),
+        ("注意事项", "各州覆盖度差异很大（数据源覆盖不同），跨州比较绝对数量意义有限，建议结合占比与结构看"),
+        ("注意事项", "2023 年只覆盖 1–3 月，年度对比时 2023 列为部分年份"),
+        ("注意事项", "夜间占比基于 sunrise_sunset 字段（Day/Night），缺失 18,610 行未计入夜间"),
+    ]
+    r = 3
+    for k, v in info:
+        a, b = ws.cell(r, 1, k), ws.cell(r, 2, v)
+        a.font = Font(bold=True)
+        a.fill = PatternFill("solid", fgColor="DCE6F1")
+        b.alignment = Alignment(wrap_text=True, vertical="center")
+        r += 1
+    ws.cell(r + 1, 1, "汇总").font = Font(bold=True)
+    ws.cell(r + 1, 2, "共 %s 行，%d 个州/地区，%d 个城市" % (f"{d['total']:,}", len(d["states"]), d["n_cities"]))
+
+    # ---- 州统计
+    ws = wb.create_sheet("州统计")
+    pct = {k: "0.00%" for k in ("占比", "1级", "2级", "3级", "4级", "≤15min", "15-60min", "1-3h", ">3h", "夜间占比")}
+    pct.update({"事故数": "#,##0", "train": "#,##0", "val": "#,##0", "test": "#,##0", "平均严重度": "0.000"})
+    header = list(d["states"][0].keys())
+    write_sheet(ws, header, d["states"],
+                [7, 9, 8, 9, 8, 8, 9, 7, 7, 7, 7, 9, 10, 8, 7, 9], pct,
+                title="各州事故统计（按事故数降序）")
+
+    # ---- 城市统计
+    ws = wb.create_sheet("城市统计")
+    pct2 = {"事故数": "#,##0", "占比": "0.00%", "平均严重度": "0.000",
+            ">3h 占比": "0.00%", "夜间占比": "0.00%"}
+    write_sheet(ws, list(d["cities"][0].keys()), d["cities"],
+                [26, 7, 9, 8, 9, 9, 9], pct2,
+                title="城市事故统计（前 300 个城市 + 其余汇总）")
+
+    # ---- 州×年份
+    ws = wb.create_sheet("州×年份")
+    header = ["州"] + d["years"] + ["合计"]
+    rows = d["year_rows"]
+    fmts = {y: "#,##0" for y in d["years"]}
+    fmts["合计"] = "#,##0"
+    write_sheet(ws, header, rows, [7] + [9] * (len(d["years"]) + 1), fmts,
+                title="各州逐年事故数（用于判断数据覆盖漂移）")
+
+    wb.save(REGION_XLSX)
+    return REGION_XLSX
+
 def run_docs():
     S = json.load(open(STATS, encoding="utf-8"))
     log = pd.read_csv(LOG, dtype=str).fillna("")
@@ -930,9 +1161,13 @@ def run_docs():
     print("rows=%d cols=%d split=%s" % (s2["rows"], s2["cols"], s2["split"]), flush=True)
     build_xlsx(S, s2, log)
     build_docx(S, s2)
-    print("OK:", XLSX, DOCX, flush=True)
+    build_region_xlsx()
+    print("OK:", XLSX, DOCX, REGION_XLSX, flush=True)
 
 def main():
+    if "--selftest" in sys.argv:
+        _selftest()
+        return
     if "--docs-only" in sys.argv:
         run_docs()
         return
