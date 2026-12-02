@@ -9,7 +9,7 @@ US Accidents（2016-01 ~ 2023-03，原始 7,728,394 行 / 3.06 GB）数据准备
   A. 清洗与划分  01_Raw_Data/*.csv  ->  03_Cleaned_Data.csv
                                        06_Cleaning_Log.csv
                                        _stats.json
-  B. 生成文档    04_Data_Dictionary.xlsx（5 个工作表）
+  B. 生成文档    04_Data_Dictionary.xlsx（8 个工作表：概览/字段/日志/可用时点/单位/州/城市/州×年份）
                  05_Data_Splitting_Report.docx（3 页）
 
 清洗段做七件事
@@ -44,7 +44,7 @@ import time
 
 import numpy as np
 import pandas as pd
-from openpyxl import Workbook
+from openpyxl import Workbook, load_workbook
 from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
 from docx import Document
@@ -59,7 +59,7 @@ BASE = _HERE if os.path.isdir(os.path.join(_HERE, "01_Raw_Data")) else os.path.j
 RAW = os.path.join(BASE, "01_Raw_Data", "US_Accidents_March23.csv")
 OUT = os.path.join(BASE, "03_Cleaned_Data.csv")
 LOG = os.path.join(BASE, "06_Cleaning_Log.csv")
-STATS = os.path.join(BASE, "_stats.json")
+STATS = os.path.join(BASE, ".stats.json")
 CHUNK_ROWS = 300_000
 DEDUP_SECONDS = 0          # 去重时间容差(秒)。0 = 只合并「同一秒 + 同坐标」；调大即按该窗口合并（慎用）
 
@@ -487,7 +487,7 @@ def run_cleaning():
 CLEAN = OUT
 XLSX = os.path.join(BASE, "04_Data_Dictionary.xlsx")
 DOCX = os.path.join(BASE, "05_Data_Splitting_Report.docx")
-S2 = os.path.join(BASE, "_stats2.json")
+S2 = os.path.join(BASE, ".stats2.json")
 
 DARK = "1F4E79"
 LIGHT = "DCE6F1"
@@ -711,7 +711,7 @@ def build_xlsx(S, S2, log):
         ("字段数", f"{S['files']['clean_cols']} 列（46 原始列 + duration_min / duration_class / split）"),
         ("时间跨度", "2016-01-14 20:18:33 — 2023-03-31 23:30:00"),
         ("时间划分", "train: 2016–2020｜val: 2021｜test: 2022–2023Q1（按 start_time 年份）"),
-        ("区域统计", "07_Region_Stats.xlsx（州 / 城市 / 州×年份 汇总）"),
+        ("区域统计", "见本工作簿 6_州统计 / 7_城市统计 / 8_州×年份（前 300 城市 + 其余汇总）"),
         ("去重规则", f"{fmt_int(S['duplicates'])} 行被合并（同一秒 + 同坐标，时间容差 {DEDUP_SECONDS} 秒）"),
         ("时长异常", f"负时长 {fmt_int(S['duration']['neg'])} 行；超 24 小时 {fmt_int(S['duration']['gt1440'])} 行（均置空并标 invalid）"),
         ("单位统一", "长度 km、气温 °C、气压 hPa、风速 km/h、降水 mm（统一 SI）"),
@@ -725,6 +725,7 @@ def build_xlsx(S, S2, log):
         c1.font = Font(bold=True); c1.fill = PatternFill("solid", fgColor=LIGHT)
         c1.alignment = Alignment(vertical="center")
         c2.alignment = Alignment(wrap_text=True, vertical="center")
+    autofit_rows(ws, [26, 62], start_row=3, max_lines=3)
 
     # --- 字段字典
     ws = wb.create_sheet("2_字段字典")
@@ -829,6 +830,7 @@ def build_xlsx(S, S2, log):
         for c in row:
             c.font = Font(size=9.5)
 
+    write_region_sheets(wb, scan_region_stats())
     wb.save(XLSX)
 
 def build_docx(S, S2):
@@ -945,8 +947,6 @@ def build_docx(S, S2):
 
     doc.save(DOCX)
 
-REGION_XLSX = os.path.join(BASE, "07_Region_Stats.xlsx")
-
 def scan_region_stats():
     """一次流式扫描 03_Cleaned_Data.csv，按 州 / 城市 / 州×年份 汇总。"""
     acc = {}
@@ -1054,9 +1054,8 @@ def scan_region_stats():
             "years": years, "year_rows": year_rows, "n_cities": int(len(ct_n))}
 
 
-def build_region_xlsx():
-    d = scan_region_stats()
-    wb = Workbook()
+def write_region_sheets(wb, d):
+    """把区域统计写入 04 工作簿的第 6–8 页：州 / 城市 / 州×年份。"""
     head_fill = PatternFill("solid", fgColor="1F4E79")
     zebra = PatternFill("solid", fgColor="F2F6FB")
 
@@ -1084,64 +1083,179 @@ def build_region_xlsx():
             ws.column_dimensions[get_column_letter(j)].width = w
         ws.row_dimensions[r0].height = 30
         ws.freeze_panes = ws.cell(r0 + 1, 2)
-        ws.auto_filter.ref = ("A%d:%s%d" % (r0, get_column_letter(len(header)), r0 + len(rows)))
+        ws.auto_filter.ref = "A%d:%s%d" % (r0, get_column_letter(len(header)), r0 + len(rows))
 
-    # ---- 说明
-    ws = wb.active
-    ws.title = "说明"
-    ws.column_dimensions["A"].width = 22
-    ws.column_dimensions["B"].width = 88
-    ws["A1"] = "US Accidents 区域统计（07_Region_Stats.xlsx）"
-    ws["A1"].font = Font(bold=True, size=14, color="1F4E79")
-    ws.merge_cells("A1:B1")
-    info = [
-        ("数据来源", "03_Cleaned_Data.csv（7,124,192 行，2016-01 ~ 2023-03，已按事件键去重）"),
-        ("统计口径", "按事故记录数统计；占比 = 该分组事故数 / 全量事故数；平均严重度为 1–4 级算术均值"),
-        ("时间划分", "train 2016–2020 / val 2021 / test 2022–2023Q1，各州表内给出三集合行数"),
-        ("城市口径", "城市按「州 + 城市名」组合（同名城市在不同州分开统计），表中 | 左侧为州"),
-        ("城市排序", "按事故数降序，仅列前 300 个城市，其余合并为「其余 N 个城市」一行"),
-        ("注意事项", "各州覆盖度差异很大（数据源覆盖不同），跨州比较绝对数量意义有限，建议结合占比与结构看"),
-        ("注意事项", "2023 年只覆盖 1–3 月，年度对比时 2023 列为部分年份"),
-        ("注意事项", "夜间占比基于 sunrise_sunset 字段（Day/Night），缺失 18,610 行未计入夜间"),
-    ]
-    r = 3
-    for k, v in info:
-        a, b = ws.cell(r, 1, k), ws.cell(r, 2, v)
-        a.font = Font(bold=True)
-        a.fill = PatternFill("solid", fgColor="DCE6F1")
-        b.alignment = Alignment(wrap_text=True, vertical="center")
-        r += 1
-    ws.cell(r + 1, 1, "汇总").font = Font(bold=True)
-    ws.cell(r + 1, 2, "共 %s 行，%d 个州/地区，%d 个城市" % (f"{d['total']:,}", len(d["states"]), d["n_cities"]))
-
-    # ---- 州统计
-    ws = wb.create_sheet("州统计")
-    pct = {k: "0.00%" for k in ("占比", "1级", "2级", "3级", "4级", "≤15min", "15-60min", "1-3h", ">3h", "夜间占比")}
-    pct.update({"事故数": "#,##0", "train": "#,##0", "val": "#,##0", "test": "#,##0", "平均严重度": "0.000"})
-    header = list(d["states"][0].keys())
-    write_sheet(ws, header, d["states"],
+    ws = wb.create_sheet("6_州统计")
+    pct = {k: "0.00%" for k in ("占比", "1级", "2级", "3级", "4级",
+                                "≤15min", "15-60min", "1-3h", ">3h", "夜间占比")}
+    pct.update({"事故数": "#,##0", "train": "#,##0", "val": "#,##0",
+                "test": "#,##0", "平均严重度": "0.000"})
+    write_sheet(ws, list(d["states"][0].keys()), d["states"],
                 [7, 9, 8, 9, 8, 8, 9, 7, 7, 7, 7, 9, 10, 8, 7, 9], pct,
-                title="各州事故统计（按事故数降序）")
+                title="各州事故统计（按事故数降序，共 %d 个州/地区）" % len(d["states"]))
 
-    # ---- 城市统计
-    ws = wb.create_sheet("城市统计")
+    ws = wb.create_sheet("7_城市统计")
     pct2 = {"事故数": "#,##0", "占比": "0.00%", "平均严重度": "0.000",
             ">3h 占比": "0.00%", "夜间占比": "0.00%"}
     write_sheet(ws, list(d["cities"][0].keys()), d["cities"],
                 [26, 7, 9, 8, 9, 9, 9], pct2,
-                title="城市事故统计（前 300 个城市 + 其余汇总）")
+                title="城市事故统计（前 300 个城市 + 其余汇总，共 %d 个城市）" % d["n_cities"])
 
-    # ---- 州×年份
-    ws = wb.create_sheet("州×年份")
+    ws = wb.create_sheet("8_州×年份")
     header = ["州"] + d["years"] + ["合计"]
-    rows = d["year_rows"]
     fmts = {y: "#,##0" for y in d["years"]}
     fmts["合计"] = "#,##0"
-    write_sheet(ws, header, rows, [7] + [9] * (len(d["years"]) + 1), fmts,
+    write_sheet(ws, header, d["year_rows"], [7] + [9] * (len(d["years"]) + 1), fmts,
                 title="各州逐年事故数（用于判断数据覆盖漂移）")
+    return d
 
-    wb.save(REGION_XLSX)
-    return REGION_XLSX
+
+FINAL = os.path.join(BASE, "08_Final_Data.csv")
+FINAL_LOG = os.path.join(BASE, "09_Final_Log.csv")
+WEATHER_WINDOW_MIN = 30          # 事故时间前后允许的天气观测窗口（分钟）
+FINAL_DROP = ["end_lat", "end_lng", "wind_chill_c"]
+WX_FLAG_COLS = ["temperature_c", "humidity_pct", "pressure_hpa", "visibility_km",
+                "wind_speed_kmh", "wind_direction", "weather_condition"]
+
+
+def run_finalize(window=WEATHER_WINDOW_MIN):
+    """在 03 的基础上生成建模版数据 08：删事后列、处理缺失、按时间窗匹配天气。"""
+    t0 = time.time()
+    n_in = n_out = miss_ts = out_win = after_ev = wx_partial = 0
+    buckets = {"[-30,-10)": 0, "[-10,0)": 0, "[0,10)": 0, "[10,30]": 0}
+    nulls, dtypes = {}, {}
+    fh = open(FINAL, "w", encoding="utf-8-sig", newline="")
+    first = True
+    try:
+        for ch in pd.read_csv(CLEAN, chunksize=300_000, low_memory=False):
+            n_in += len(ch)
+            ch = ch.drop(columns=[c for c in FINAL_DROP if c in ch.columns])
+            st = pd.to_datetime(ch["start_time"], errors="coerce")
+            wt = pd.to_datetime(ch["weather_timestamp"], errors="coerce")
+            lag = (st - wt).dt.total_seconds() / 60.0
+            ch["weather_lag_min"] = lag.round(1)
+            ch["weather_after"] = (lag < 0).astype("int8")
+            ch["precip_isna"] = ch["precipitation_mm"].isna().astype("int8")
+            ch["weather_missing_n"] = ch[WX_FLAG_COLS].isna().sum(axis=1).astype("int8")
+
+            miss_ts += int(lag.isna().sum())
+            ok = lag.notna() & (lag.abs() <= window)
+            kept = ch[ok]
+            out_win += int(len(ch) - len(kept))
+            n_out += len(kept)
+            k = kept["weather_lag_min"]
+            after_ev += int((k < 0).sum())
+            wx_partial += int(kept[WX_FLAG_COLS].isna().any(axis=1).sum())
+            buckets["[-30,-10)"] += int(((k >= -window) & (k < -10)).sum())
+            buckets["[-10,0)"] += int(((k >= -10) & (k < 0)).sum())
+            buckets["[0,10)"] += int(((k >= 0) & (k < 10)).sum())
+            buckets["[10,30]"] += int((k >= 10).sum())
+            for c, v in kept.isna().sum().items():
+                nulls[c] = nulls.get(c, 0) + int(v)
+            if not dtypes:
+                dtypes = {c: str(t) for c, t in kept.dtypes.items()}
+            kept.to_csv(fh, header=first, index=False)
+            first = False
+    finally:
+        fh.close()
+
+    n = max(n_out, 1)
+    raw_n = max(n_in, 1)
+    rows = []
+
+    def add(cat, obj, desc, action, cnt, note="", denom=None):
+        d = max(int(denom or n), 1)
+        rows.append([cat, obj, desc, action, f"{int(cnt):,}", f"{100.0 * cnt / d:.2f}%", note])
+
+    add("总览", "03 → 08", "删事后列、处理缺失、天气按 ±%d 分钟时间窗匹配" % window,
+        "输出 %s 行 / %d 列" % (f"{n_out:,}", len(dtypes)), n_in,
+        "共删除 %s 行（%.2f%%）" % (f"{n_in - n_out:,}", 100.0 * (n_in - n_out) / raw_n), denom=raw_n)
+    add("列处理", "end_lat / end_lng", "预测时点是事故发生当下，只需要起点坐标",
+        "整列删除（缺失 47.22% 的问题随之消失）", 0, "全表 49 → 47 列", denom=raw_n)
+    add("列处理", "wind_chill_c", "缺失 27.44%，且与 temperature_c 高度相关",
+        "整列删除，改用 temperature_c（缺失 2.09%）", 0, "减少一列高缺失特征", denom=raw_n)
+    add("缺失", "precipitation_mm", "缺失 28.58%，不能把空值当成“没有下雨”",
+        "保留空值，不填 0；新增 precip_isna 标记（1=缺失）",
+        int(nulls.get("precipitation_mm", 0)), "树模型可直接吃 NaN")
+    add("缺失", "天气类 7 个字段", "单列缺失 2%–3%，风速约 7.7%",
+        "各列独立保留空值；新增 weather_missing_n 记录每行缺了几项",
+        wx_partial, "不因单列缺失丢整条记录")
+    add("缺失", "weather_timestamp", "缺失 1.52%，无从判断观测时点是否合理",
+        "整条删除（无法满足时间窗约束）", miss_ts, "与时间窗过滤一并处理", denom=raw_n)
+    add("时间窗", "|weather_timestamp − start_time| ≤ %d 分钟" % window,
+        "事故时点前后各 %d 分钟内的观测视为可用" % window,
+        "保留；超出窗口的整条删除", out_win,
+        "例：8:00 事故只接受 7:30–8:30 的观测", denom=raw_n)
+    add("时点不匹配", "weather_after", "窗口内约一半是事故之后的观测（未来信息）",
+        "保留并打标：weather_after = 1 表示观测晚于事故", after_ev,
+        "严格实验只用 weather_lag_min ≥ 0；窗口内分布 [-30,-10)=%s，[-10,0)=%s，[0,10)=%s，[10,30]=%s"
+        % (f"{buckets['[-30,-10)']:,}", f"{buckets['[-10,0)']:,}",
+           f"{buckets['[0,10)']:,}", f"{buckets['[10,30]']:,}"))
+    add("缺失", "duration_min", "%s 条为 >24 小时置空（异常时长）" % f"{int(nulls.get('duration_min', 0)):,}",
+        "整行保留，空值保留", int(nulls.get("duration_min", 0)), "做等级预测不受影响")
+    add("缺失", "city", "仅 %s 条为空" % f"{int(nulls.get('city', 0)):,}",
+        "保留空值，不填充", int(nulls.get("city", 0)), "可后续按州补齐")
+
+    log = pd.DataFrame(rows, columns=["类别", "对象/字段", "问题描述", "处理方式", "影响行数", "占比", "备注"])
+    log.insert(0, "序号", range(1, len(log) + 1))
+    log.to_csv(FINAL_LOG, index=False, encoding="utf-8-sig")
+
+    _write_final_sheet(dtypes, nulls, n_out, miss_ts, out_win, after_ev)
+    print(f"08 建模版完成 | {n_in:,} 行 -> {n_out:,} 行（删 {n_in - n_out:,}）| "
+          f"天气窗口 ±{window} 分钟 | 事故后观测占比 {100.0 * after_ev / n:.1f}% | "
+          f"耗时 {time.time() - t0:.0f}s", flush=True)
+    return {"n_in": n_in, "n_out": n_out, "miss_ts": miss_ts, "out_win": out_win,
+            "after_ev": after_ev, "buckets": buckets}
+
+
+ROLE = {"accident_id": "标识", "split": "划分", "severity": "标签",
+        "end_time": "非特征（事后）", "duration_min": "标签（辅助）",
+        "duration_class": "标签（辅助）", "distance_km": "非特征（事后）",
+        "description": "非特征（事后）"}
+
+
+def _write_final_sheet(dtypes, nulls, n_out, miss_ts, out_win, after_ev):
+    """把建模版字段表写入 04 工作簿的「9_建模版」页。"""
+    info = {f[0]: (f[1], f[2]) for f in FIELDS}
+    extra = {
+        "weather_lag_min": ("天气滞后分钟", "事故时间减天气观测时间，正数=观测在事故之前"),
+        "weather_after": ("观测是否晚于事故", "1=天气观测发生在事故之后（潜在未来信息）"),
+        "precip_isna": ("降水缺失标记", "1=precipitation_mm 为空，空值不等于 0 降水"),
+        "weather_missing_n": ("天气缺失项数", "该行在 7 个天气字段中缺了几项（0–7）"),
+    }
+    wb = load_workbook(XLSX)
+    if "9_建模版" in wb.sheetnames:
+        del wb["9_建模版"]
+    ws = wb.create_sheet("9_建模版")
+    header = ["序号", "字段", "中文名", "数据类型", "缺失率", "角色", "说明"]
+    ws.append(header)
+    for c in ws[1]:
+        c.font = Font(bold=True, color="FFFFFF")
+        c.fill = PatternFill("solid", fgColor="1F4E79")
+        c.alignment = Alignment(horizontal="center", vertical="center", wrap_text=True)
+    n = max(n_out, 1)
+    r = 0
+    for col in dtypes:
+        cn, desc = info.get(col, extra.get(col, (col, "")))
+        r += 1
+        ws.append([r, col, cn, dtypes[col], "%.2f%%" % (100.0 * nulls.get(col, 0) / n),
+                   ROLE.get(col, "特征"), desc])
+    widths = [5, 22, 18, 12, 9, 14, 44]
+    for j, w in enumerate(widths, 1):
+        ws.column_dimensions[get_column_letter(j)].width = w
+    for row in ws.iter_rows(min_row=2):
+        for c in row:
+            c.alignment = Alignment(wrap_text=True, vertical="top")
+            c.font = Font(size=9.5)
+    for i in range(2, ws.max_row + 1):
+        if i % 2 == 1:
+            for c in ws[i]:
+                c.fill = PatternFill("solid", fgColor="F2F6FB")
+    autofit_rows(ws, widths)
+    ws.freeze_panes = "C2"
+    ws.auto_filter.ref = "A1:G%d" % ws.max_row
+    wb.save(XLSX)
+
 
 def run_docs():
     S = json.load(open(STATS, encoding="utf-8"))
@@ -1161,8 +1275,7 @@ def run_docs():
     print("rows=%d cols=%d split=%s" % (s2["rows"], s2["cols"], s2["split"]), flush=True)
     build_xlsx(S, s2, log)
     build_docx(S, s2)
-    build_region_xlsx()
-    print("OK:", XLSX, DOCX, REGION_XLSX, flush=True)
+    print("OK:", XLSX, DOCX, flush=True)
 
 def main():
     if "--selftest" in sys.argv:
@@ -1171,8 +1284,12 @@ def main():
     if "--docs-only" in sys.argv:
         run_docs()
         return
+    if "--final-only" in sys.argv:
+        run_finalize()
+        return
     run_cleaning()
     run_docs()
+    run_finalize()
 
 
 if __name__ == "__main__":
