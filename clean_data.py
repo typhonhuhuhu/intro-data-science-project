@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-accidents_pipeline.py
+clean_data.py
 =====================
 US Accidents（2016-01 ~ 2023-03，原始 7,728,394 行 / 3.06 GB）数据准备一键脚本
 
 依次完成两段工作：
-  A. 清洗与划分  01_Raw_Data/*.csv  ->  03_Cleaned_Data.csv
+  A. 清洗与划分  US_Accidents_March23.csv  ->  Data_Preparation/03_Cleaned_Data.csv
                                        06_Cleaning_Log.csv
                                        _stats.json
   B. 生成文档    04_Data_Dictionary.xlsx（8 个工作表：概览/字段/日志/可用时点/单位/州/城市/州×年份）
@@ -23,18 +23,19 @@ US Accidents（2016-01 ~ 2023-03，原始 7,728,394 行 / 3.06 GB）数据准备
 
 运行环境
   Python 3.12+，依赖 pandas、numpy、openpyxl、python-docx
-  在本机使用的解释器（自带这些库）：
-    ~/.dsh/dsh-runtimes/dsh-primary-runtime/dependencies/python/bin/python3
 
 用法
-  python3 accidents_pipeline.py              # 全流程（清洗约 2 分钟 + 生成文档约 1.5 分钟）
-  python3 accidents_pipeline.py --docs-only  # 只重生成 04/05（复用已清洗数据与扫描缓存）
+  python clean_data.py              # 全流程，耗时取决于本机配置
+  python clean_data.py --docs-only  # 重生成文档及区域统计，复用已有清洗数据
+  python clean_data.py --selftest   # 运行去重时间精度自检
 
-目录约定（脚本会自动定位）
-  Data_Preparation/
-    01_Raw_Data/  原始 CSV（只读）
-    03_Cleaned_Data.csv / 06_Cleaning_Log.csv / _stats.json
-    04_Data_Dictionary.xlsx / 05_Data_Splitting_Report.docx
+目录约定（相对于脚本位置，不受终端当前目录影响）
+  intro-data-science-project/
+    clean_data.py
+    US_Accidents_March23.csv  原始 CSV（只读）
+    Data_Preparation/  运行时自动创建，保存全部输出
+      03_Cleaned_Data.csv / 06_Cleaning_Log.csv / _stats.json / _stats2.json
+      04_Data_Dictionary.xlsx / 05_Data_Splitting_Report.docx / 07_Region_Stats.xlsx
 """
 import json
 import math
@@ -55,8 +56,8 @@ from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
-BASE = _HERE if os.path.isdir(os.path.join(_HERE, "01_Raw_Data")) else os.path.join(_HERE, "Data_Preparation")
-RAW = os.path.join(BASE, "01_Raw_Data", "US_Accidents_March23.csv")
+BASE = os.path.join(_HERE, "Data_Preparation")
+RAW = os.path.join(_HERE, "US_Accidents_March23.csv")
 OUT = os.path.join(BASE, "03_Cleaned_Data.csv")
 LOG = os.path.join(BASE, "06_Cleaning_Log.csv")
 STATS = os.path.join(BASE, ".stats.json")
@@ -316,6 +317,10 @@ def clean_chunk(df, S, seen):
 
 
 def run_cleaning():
+    if not os.path.isfile(RAW):
+        raise FileNotFoundError(f"找不到原始数据，请将 CSV 放在脚本同目录：{RAW}")
+    os.makedirs(BASE, exist_ok=True)
+    print(f"读取原始数据：{RAW}\n输出目录：{BASE}", flush=True)
     t0 = time.time()
     S = new_stats()
     seen = set()
@@ -703,7 +708,7 @@ def build_xlsx(S, S2, log):
     ws.column_dimensions["A"].width = 26; ws.column_dimensions["B"].width = 62
     rows = [
         ("数据集", "US Accidents (2016-01 ~ 2023-03, Kaggle March 2023 版)"),
-        ("原始文件", "01_Raw_Data/US_Accidents_March23.csv（3.06 GB，只读）"),
+        ("原始文件", "../US_Accidents_March23.csv（相对于本工作簿，只读）"),
         ("清洗后文件", "03_Cleaned_Data.csv（UTF-8 BOM，2.5 GB / 712 万行）"),
         ("读取方式", "pandas / DuckDB 按 split 列读取（行数超出 Excel 上限）"),
         ("原始行数", fmt_int(S["rows_raw"])),
@@ -715,7 +720,7 @@ def build_xlsx(S, S2, log):
         ("去重规则", f"{fmt_int(S['duplicates'])} 行被合并（同一秒 + 同坐标，时间容差 {DEDUP_SECONDS} 秒）"),
         ("时长异常", f"负时长 {fmt_int(S['duration']['neg'])} 行；超 24 小时 {fmt_int(S['duration']['gt1440'])} 行（均置空并标 invalid）"),
         ("单位统一", "长度 km、气温 °C、气压 hPa、风速 km/h、降水 mm（统一 SI）"),
-        ("生成方式", "数据准备代码.py（= 02_Cleaning_Script.py + 文档生成）全量流式处理，耗时 %s 秒" % S["elapsed_sec"]),
+        ("生成方式", "clean_data.py 全量流式处理，耗时 %s 秒" % S["elapsed_sec"]),
     ]
     ws["A1"] = "US Accidents 数据字典 — 数据概览"; ws["A1"].font = Font(bold=True, size=14, color=DARK)
     ws.merge_cells("A1:B1")
@@ -852,7 +857,7 @@ def build_docx(S, S2):
 
     para(doc, "数据划分说明", 22, True, WD_ALIGN_PARAGRAPH.CENTER, 4, "1F3864")
     para(doc, "US Accidents 交通事故数据集（2016-01 — 2023-03）", 10.5, False, WD_ALIGN_PARAGRAPH.CENTER, 2, "595959")
-    para(doc, "文件：05_Data_Splitting_Report.docx    配套：02_Cleaning_Script.py / 03_Cleaned_Data.csv",
+    para(doc, "文件：05_Data_Splitting_Report.docx    配套：clean_data.py / 03_Cleaned_Data.csv",
          9, False, WD_ALIGN_PARAGRAPH.CENTER, 18, "808080")
 
     heading(doc, "一、划分目标与原则", 1)
