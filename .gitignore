@@ -237,3 +237,8 @@ US_Accidents_March23.csv
 !/Analysis/severity_binary/A2_model.joblib
 !/Analysis/severity_source1/model.joblib
 !/Analysis/severity_simplification/model.joblib
+
+# Screenshots and generated plots stay local.
+/*_dist.png
+/微信图片_*.png
+/可视化输出/**/*.png
