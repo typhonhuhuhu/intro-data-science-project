@@ -220,3 +220,20 @@ __marimo__/
 .streamlit/secrets.toml
 
 US_Accidents_March23.csv
+
+# Locally generated training data and experiment caches
+/Data_Preparation/03_Cleaned_Data.csv
+/Data_Preparation/08_*Data.csv
+/Data_Preparation/_stats.json
+/Analysis/**/*.npy
+/Analysis/**/*.npz
+/Analysis/**/*.pkl
+/Analysis/**/*.csv.gz
+/Analysis/model123_vendor/
+/Analysis/model123_wheels/
+/Analysis/**/*.joblib
+!/Analysis/severity_runtime/runtime.joblib
+!/Analysis/severity_feature_comparison/2021_B_model.joblib
+!/Analysis/severity_binary/A2_model.joblib
+!/Analysis/severity_source1/model.joblib
+!/Analysis/severity_simplification/model.joblib
