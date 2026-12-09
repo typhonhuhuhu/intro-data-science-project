@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-数据准备代码.py
+历史数据准备与文档生成变体
 =====================
 US Accidents（2016-01 ~ 2023-03，原始 7,728,394 行 / 3.06 GB）数据准备一键脚本
 
@@ -25,15 +25,15 @@ US Accidents（2016-01 ~ 2023-03，原始 7,728,394 行 / 3.06 GB）数据准备
   Python 3.12+，依赖 pandas、numpy、openpyxl、python-docx
 
 用法
-  python 数据准备代码.py              # 全流程，耗时取决于本机配置
-  python 数据准备代码.py --docs-only  # 重生成文档及区域统计，复用已有清洗数据
-  python 数据准备代码.py --selftest   # 运行去重时间精度自检
+  python Data_Preparation/legacy_prepare.py              # 全流程，耗时取决于本机配置
+  python Data_Preparation/legacy_prepare.py --docs-only  # 重生成文档及区域统计，复用已有清洗数据
+  python Data_Preparation/legacy_prepare.py --selftest   # 运行去重时间精度自检
 
-目录约定（相对于脚本位置，不受终端当前目录影响）
+目录约定（相对于项目根目录，不受终端当前目录影响）
   intro-data-science-project/
-    数据准备代码.py
+    clean_data.py  日常数据准备入口
     US_Accidents_March23.csv  原始 CSV（只读）
-    Data_Preparation/  运行时自动创建，保存全部输出
+    Data_Preparation/  保存历史变体 legacy_prepare.py 及全部输出
       03_Cleaned_Data.csv / 06_Cleaning_Log.csv / _stats.json / _stats2.json
       04_Data_Dictionary.xlsx / 05_Data_Splitting_Report.docx / 07_Region_Stats.xlsx
 """
@@ -55,7 +55,7 @@ from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
 
-_HERE = os.path.dirname(os.path.abspath(__file__))
+_HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = os.path.join(_HERE, "Data_Preparation")
 RAW = os.path.join(_HERE, "US_Accidents_March23.csv")
 OUT = os.path.join(BASE, "03_Cleaned_Data.csv")

@@ -241,4 +241,7 @@ US_Accidents_March23.csv
 # Screenshots and generated plots stay local.
 /*_dist.png
 /微信图片_*.png
-/可视化输出/**/*.png
+/可视化输出/
+/时间统计分析结果.xlsx
+/气象分布统计结果.csv
+/tmp/
