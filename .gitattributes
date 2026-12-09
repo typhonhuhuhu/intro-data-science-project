@@ -1,0 +1,3 @@
+# Preserve exact bytes used by experiment and model integrity checks.
+*.py -text
+/Analysis/** -text
