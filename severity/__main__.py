@@ -1,6 +1,5 @@
 """One entry point for severity training, prediction, reports and verification."""
 import argparse
-import runpy
 import sys
 from importlib import import_module
 
@@ -34,23 +33,20 @@ def main():
     if args.command=='run':
         path = source_path('severity_'+args.experiment+'.py')
         sys.argv = [str(path),*args.arguments]
-        if args.experiment in ['binary','operational','local_service','final_holdout']:
-            runpy.run_path(str(path),run_name='__main__')
-        else:
-            import_module('severity_'+args.experiment).main()
+        import_module('severity_'+args.experiment).command()
     elif args.command=='report':
         from severity import reports
         reports.run(args.name)
     elif args.command=='verify':
-        from severity import checks
+        from severity import tests as checks
         getattr(checks,args.name)()
     elif args.command=='tool':
-        from severity import tools
-        getattr(tools,args.name)()
+        from severity import tests as checks
+        getattr(checks,args.name)()
     else:
         import unittest
-        from severity import tests
-        suite = unittest.defaultTestLoader.loadTestsFromModule(tests)
+        from severity import tests as checks
+        suite = unittest.defaultTestLoader.loadTestsFromModule(checks)
         if not unittest.TextTestRunner(verbosity=2).run(suite).wasSuccessful():
             raise SystemExit(1)
 
