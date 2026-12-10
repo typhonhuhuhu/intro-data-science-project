@@ -1,0 +1,9 @@
+{
+  "completed": true,
+  "new_models": 4,
+  "cascade_combinations": 4,
+  "direct_models": 2,
+  "verification_passed": true,
+  "external_verification_passed": true,
+  "same_training_ID_hash_verified": "ef35d09fc9368232f0b0cb3b736a4ff3c1f5bfb9f0897f656d7a52d608fb33a7"
+}

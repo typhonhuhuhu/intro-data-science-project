@@ -1,0 +1,28 @@
+{
+  "task": "direct",
+  "kind": "CatBoost",
+  "train_rows": 500000,
+  "counts": [
+    318365,
+    86421,
+    95214
+  ],
+  "early_rows": 308853,
+  "best_iteration": 707,
+  "possibly_iteration_capped": false,
+  "seconds": 732.1687123000011,
+  "parameters": {
+    "iterations": 1000,
+    "learning_rate": 0.05,
+    "depth": 6,
+    "l2_leaf_reg": 5,
+    "loss_function": "MultiClass",
+    "thread_count": 4,
+    "random_seed": 42,
+    "verbose": 100,
+    "max_ctr_complexity": 1,
+    "eval_metric": "MultiClass",
+    "used_ram_limit": "1024mb",
+    "allow_writing_files": false
+  }
+}

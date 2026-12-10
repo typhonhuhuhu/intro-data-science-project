@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "models": [
+    "cascade_LightGBM_LightGBM",
+    "cascade_LightGBM_CatBoost",
+    "cascade_CatBoost_LightGBM",
+    "cascade_CatBoost_CatBoost",
+    "direct_LightGBM",
+    "direct_CatBoost"
+  ],
+  "checks": [
+    "60/120 equality assigned to lower class",
+    "same frozen 77 features",
+    "same baseline training IDs",
+    "four splits disjoint",
+    "reload reproduces prediction caches",
+    "batch independent",
+    "hard routing calls stage2 only on predicted shortmid",
+    "confusion matrices independently recomputed"
+  ]
+}

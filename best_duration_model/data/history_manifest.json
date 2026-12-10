@@ -1,0 +1,12 @@
+{
+  "filename": "history.sqlite",
+  "bytes": 831143936,
+  "sha256": "a966f67952fde10c28228c2361e612264bf9585eac248287757cb4f3013b5832",
+  "rows": 7178800,
+  "role": "historical feature lookup, not model weights",
+  "included_in_git": false,
+  "schema": "events(s REAL,e REAL,d REAL,g5 INTEGER,g20 INTEGER,lat INTEGER,lon INTEGER), indexes idx_g5_s/idx_g20_s",
+  "s_e_units": "UTC epoch seconds",
+  "d_units": "minutes; 0..1440",
+  "origin": "US_Accidents_March23.csv, historical preparation snapshot"
+}

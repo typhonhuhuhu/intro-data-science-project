@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "independent_process": true,
+  "normalized_records_to_features_exact_match": 32,
+  "models_checked": [
+    "cascade_LightGBM_LightGBM",
+    "cascade_LightGBM_CatBoost",
+    "cascade_CatBoost_LightGBM",
+    "cascade_CatBoost_CatBoost",
+    "direct_LightGBM",
+    "direct_CatBoost"
+  ],
+  "batch_order_invariant": true,
+  "current_target_and_end_time_ignored": true
+}

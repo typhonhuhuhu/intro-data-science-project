@@ -1,0 +1,157 @@
+[
+  {
+    "path": ".gitignore",
+    "bytes": 65,
+    "sha256": "38fa8fd1d714a0b62a13a9816556bee594f08e63847619c6b26b0f947bf69ecf"
+  },
+  {
+    "path": "artifacts/decision.json",
+    "bytes": 294,
+    "sha256": "5480e8274f2b0f53804389cefdc8eb3911c4300234ec6ddfb1e35fa5d29b62d1"
+  },
+  {
+    "path": "artifacts/feature_schema.json",
+    "bytes": 2787,
+    "sha256": "bad7ea5d78242d932bfa9d0ae5de03c550c62adec56e393a1c3a27fc9434d184"
+  },
+  {
+    "path": "artifacts/model.cbm",
+    "bytes": 5062200,
+    "sha256": "69ead626bc80364a4ab642edcddbedffca314c99daee45cbb2679f242106da9f"
+  },
+  {
+    "path": "artifacts/original_model.joblib",
+    "bytes": 9975000,
+    "sha256": "f43be29bd635b9eaa88da0b419bd89a324c70cc0f8cf9dbe9e6450ccc9a8da73"
+  },
+  {
+    "path": "artifacts/preprocessing.joblib",
+    "bytes": 454003,
+    "sha256": "26474eab8c1489206942eee8e7474838d68631bd0f66d72dc6348d94d19a19f4"
+  },
+  {
+    "path": "data/history_manifest.json",
+    "bytes": 513,
+    "sha256": "9d1a73ea9126fdd7af2d506092bef82a0a3fdd3ac3aa9974799ace9c295e8097"
+  },
+  {
+    "path": "data/README.md",
+    "bytes": 604,
+    "sha256": "a2878122d3ac1c08b844f70c9bfb103b80c0b7834cefcb7a8d9bdef5687bb163"
+  },
+  {
+    "path": "evaluation/comparison.csv",
+    "bytes": 2411,
+    "sha256": "bb8d391b0dd5c896b09e1a8d716df5b3cfe15c3f33234ac8ff46f2a7450fc464"
+  },
+  {
+    "path": "evaluation/comparison.png",
+    "bytes": 45509,
+    "sha256": "2df1d82365ca5a319a05a60e2c4bdf78e0a1274569f89ef605d795dcea86ce2e"
+  },
+  {
+    "path": "evaluation/completion.json",
+    "bytes": 276,
+    "sha256": "1e9d7efe8f64658e81d98baea202b7dd56737177b07663983d2af86fb751e109"
+  },
+  {
+    "path": "evaluation/direct_CatBoost_fit.json",
+    "bytes": 606,
+    "sha256": "bb9a70e2274fae4806fe6e93affc53da0d8327d45ac994b1945d955b2c9ce908"
+  },
+  {
+    "path": "evaluation/environment.json",
+    "bytes": 200,
+    "sha256": "46daa4ddce3cf636fb91bb4cf3d50b47c920a3ccb599b114d58e77eb2aca3b05"
+  },
+  {
+    "path": "evaluation/external_verification.json",
+    "bytes": 401,
+    "sha256": "8dde4367d91b6f1b323129d1977c6d75767e5ae2aca4d6e3d3275420509b0c2d"
+  },
+  {
+    "path": "evaluation/package_verification.json",
+    "bytes": 282,
+    "sha256": "97a26f2e313d0a3f1c8a22a0e7b19b1bbb8698f160343b272d9dee6c7c029603"
+  },
+  {
+    "path": "evaluation/per_class_metrics.csv",
+    "bytes": 8522,
+    "sha256": "5c1440506529f1a3ab36c12559fa0153adccdb64f6cd89d53453b1b985c75f95"
+  },
+  {
+    "path": "evaluation/recommendation.json",
+    "bytes": 2215,
+    "sha256": "d4f49e7e59e5ec8dc9bfb38282e34b37e52fcb459f4eaff1a11883c2640b8d01"
+  },
+  {
+    "path": "evaluation/selected_metrics.json",
+    "bytes": 5861,
+    "sha256": "b89edf3b44dbe3f559fac2149f89543af199b78cad1aff70b4a1cd8550af25d8"
+  },
+  {
+    "path": "evaluation/verification.json",
+    "bytes": 573,
+    "sha256": "912153a6d140afceeea4ce34e5d888ea9f1ac44dbf4530ddbd73ebac46c240f6"
+  },
+  {
+    "path": "evaluation/三分类对比报告.md",
+    "bytes": 7837,
+    "sha256": "f1c04e4c6b4c7e41ebdff1f39e57bfea85c8109d1e6e70d8c29d0f70f7522a0b"
+  },
+  {
+    "path": "feature_definition.py",
+    "bytes": 2354,
+    "sha256": "6d016e05f7387731dbaf7a43c5de214b6d2b097c14103c3ec0e16289fbde8026"
+  },
+  {
+    "path": "history_features.py",
+    "bytes": 4975,
+    "sha256": "1b2b4d34fe1c3c66b580e9a0c245befd7db31aa7f5b8379e9f2f2af75131ad92"
+  },
+  {
+    "path": "predict.py",
+    "bytes": 2209,
+    "sha256": "9f205693c20b69ebb8cd8485a13285dacae76b869b7e150d3add350e583c73b3"
+  },
+  {
+    "path": "preprocessing.py",
+    "bytes": 2965,
+    "sha256": "b2d538d5cffdfdf5fa2f1f8bbb12be6f0fd2e1f227c882ff214b73f07caea873"
+  },
+  {
+    "path": "provenance/README.md",
+    "bytes": 208,
+    "sha256": "ce68ddd7b0493753aa04ef4d3d8359043670defbfaa5bee25e499113748b0576"
+  },
+  {
+    "path": "provenance/train_boundary_sweep.py",
+    "bytes": 23318,
+    "sha256": "20f945b1dd74a2910119796a1a472473061cc7fc2c3e6f50e00f216e5b60459e"
+  },
+  {
+    "path": "provenance/train_spatiotemporal.py",
+    "bytes": 13655,
+    "sha256": "4f029102600b26614b4d61c062d3f9295490e0f63e064095082bb140a81d707a"
+  },
+  {
+    "path": "provenance/train_threeway_history.py",
+    "bytes": 17539,
+    "sha256": "ee93980a49f0e29f3631a4e260549cfc5ebc32072ef79530cc84d5578773220e"
+  },
+  {
+    "path": "README.md",
+    "bytes": 2624,
+    "sha256": "25959ae9ce84ae0728c9cc0e15bca73bde36fab17c4cf8b46ac1740dd61c9807"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 62,
+    "sha256": "6039bf7ac7556ff507189dd56fd590bde1b98e1ecdbae80c3d53a217b3830800"
+  },
+  {
+    "path": ".gitattributes",
+    "bytes": 70,
+    "sha256": "ca52b8031c14a2bf663dec916a1f2f5d24fd04654c4878076b4d2ac7ab151468"
+  }
+]
