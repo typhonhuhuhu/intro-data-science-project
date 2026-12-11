@@ -1,0 +1,19 @@
+{
+  "classes": [
+    "short",
+    "middle",
+    "long"
+  ],
+  "intervals_minutes": [
+    "[0,60]",
+    "(60,120]",
+    "(120,1440]"
+  ],
+  "weights": [
+    2.0,
+    1.0,
+    0.7071067811865476
+  ],
+  "selection_metric": "2021H2 macro-F1",
+  "scores_are_not_calibrated": true
+}

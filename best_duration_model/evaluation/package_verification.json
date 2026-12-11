@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "cached_feature_rows_checked": 256,
+  "normalized_rows_history_rebuilt": 32,
+  "native_cbm_matches_original_probabilities": true,
+  "final_decisions_exact_match": true,
+  "original_training_modules_not_imported": true,
+  "lightgbm_not_required": true
+}
