@@ -17,6 +17,8 @@ TOOLS = ['build_runtime','download_catboost','resume_catboost_gpu','resume_catbo
 
 
 def main():
+    from severity.delivery import configure_parser
+
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest='command',required=True)
     run = commands.add_parser('run',help='Run an experiment or its existing prediction options')
@@ -29,6 +31,8 @@ def main():
     commands.add_parser('test',help='Run the consolidated regression tests')
     tool = commands.add_parser('tool',help='Run a historical setup or review helper')
     tool.add_argument('name',choices=TOOLS)
+    delivery = commands.add_parser('delivery', help='Frozen Source1 historical replay')
+    configure_parser(delivery)
     args = parser.parse_args()
     if args.command=='run':
         path = source_path('severity_'+args.experiment+'.py')
@@ -43,6 +47,9 @@ def main():
     elif args.command=='tool':
         from severity import tests as checks
         getattr(checks,args.name)()
+    elif args.command=='delivery':
+        from severity.delivery import run_command
+        run_command(args)
     else:
         import unittest
         from severity import tests as checks

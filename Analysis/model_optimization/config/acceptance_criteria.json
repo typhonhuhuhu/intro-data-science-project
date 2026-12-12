@@ -1,0 +1,42 @@
+{
+  "version": "1.0",
+  "severity_classification": {
+    "precision_4_min": 0.30, "recall_4_min": 0.60, "f1_4_min": 0.40,
+    "consecutive_windows": 2, "stable_increment_over_baseline": true,
+    "require_no_serious_leakage_or_unavailable_input": true,
+    "unknown_source_requires_separate_acceptance": true
+  },
+  "severity_ranking": {
+    "budget": 0.10, "coverage_min": 0.45, "lift_min": 4.0,
+    "above_spatiotemporal_baseline": true, "consecutive_windows": 2,
+    "queue_service_min": 15, "queue_deadline_min": 30,
+    "above_fifo_and_history": true, "report_delay_regions_and_uncertainty": true
+  },
+  "duration_classification": {
+    "macro_f1_min": 0.50, "accuracy_min": 0.50, "long_precision_min": 0.45,
+    "long_recall_min": 0.55, "each_recall_min": 0.40, "long_to_short_max": 0.25,
+    "macro_f1_gain_min": 0.03, "strong_baseline": "direct LightGBM with portable fields",
+    "consecutive_windows": 2
+  },
+  "duration_long": {
+    "precision_min": 0.45, "recall_min": 0.55, "ap_gain_min": 0.02,
+    "top20_coverage_gain_min": 0.03, "consecutive_windows": 2,
+    "strong_baseline": "historical spatiotemporal proportions and direct LightGBM long score, both",
+    "scope": "historical records of 0–1440 minutes; no operational deployment"
+  },
+  "duration_median": {
+    "relative_mae_reduction_min": 0.05, "median_absolute_error_must_not_increase": true,
+    "consecutive_windows": 2, "strong_baseline": "historical 20 km median with global median fallback",
+    "scope": "conditional recorded interval in minutes for 0–1440-minute historical records"
+  },
+  "duration_interval": {
+    "coverage_min": 0.75, "mean_width_must_not_increase": true, "consecutive_windows": 2,
+    "quantiles": [0.1, 0.9], "strong_baseline": "frozen trailing 12-month marginal quantiles"
+  },
+  "engineering": {
+    "require_weights_preprocessor_schema_and_fingerprints": true,
+    "require_reload_single_batch_invariance_and_offline_parity": true,
+    "require_error_handling_and_input_availability": true,
+    "deployment_requires_external_confirmation": true
+  }
+}
