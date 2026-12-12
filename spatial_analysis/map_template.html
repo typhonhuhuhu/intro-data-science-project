@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>美国历史事故报告地图</title>
+<style>
+  :root {color:#203048;background:#f4f7fa;font:16px/1.55 "Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+  * {box-sizing:border-box}
+  [hidden] {display:none!important}
+  body {max-width:1400px;margin:0 auto;padding:28px clamp(16px,4vw,56px)}
+  h1 {margin:0;font-size:clamp(23px,3vw,38px);letter-spacing:.02em}
+  h2 {margin:0 0 12px;font-size:20px;overflow-wrap:anywhere}
+  p {margin:8px 0 14px}
+  .intro, .small, #help {color:#43536a}
+  .filters {display:flex;align-items:flex-end;flex-wrap:wrap;gap:12px;margin:22px 0 15px}
+  label {display:grid;gap:3px;color:#3a4d62;font-size:13px;font-weight:600}
+  select,button {background:white;border:1px solid #9caec1;color:#213d59;border-radius:6px;font:inherit;padding:7px 10px}
+  button {cursor:pointer}
+  button:hover {background:#e8f1fa}
+  select:focus-visible,button:focus-visible,canvas:focus-visible {outline:3px solid #2b6cb0;outline-offset:2px}
+  .layout {display:grid;grid-template-columns:minmax(0,1fr) 265px;gap:14px}
+  article,aside {background:white;border:1px solid #d2dce6;border-radius:10px}
+  article {overflow:hidden;position:relative}
+  canvas {display:block;width:100%;height:clamp(330px,61vh,650px);touch-action:none;cursor:grab}
+  canvas:active {cursor:grabbing}
+  .zoom {position:absolute;top:12px;right:12px;display:flex;gap:5px}
+  .zoom button {min-width:38px;font-weight:700;padding:4px 9px}
+  #legend {padding:9px 17px 13px;border-top:1px solid #e4ebf2;color:#354962;font-size:13px}
+  #gradient {height:8px;border-radius:4px;max-width:390px;margin:7px 0 2px}
+  #ticks {max-width:390px;display:flex;justify-content:space-between}
+  aside {padding:16px 18px}
+  dl {display:grid;grid-template-columns:minmax(0,1fr) auto;margin:12px 0;column-gap:5px;font-size:13px}
+  dt,dd {border-bottom:1px solid #e4ebf2;padding:7px 0;margin:0}
+  dd {text-align:right;font-weight:600}
+  #notice {font-size:12px}
+  #help {font-size:13px}
+  @media(max-width:800px) {.layout {grid-template-columns:1fr} canvas {height:390px} .intro {font-size:14px}}
+  @media(max-width:440px) {canvas {height:300px} select {max-width:100%;font-size:14px} h2 {font-size:18px}}
+</style>
+<header>
+  <h1>美国历史事故报告地图</h1>
+  <p class="intro">US-Accidents 清洗记录 · 2016 年 1 月至 2023 年 3 月 · 美国本土地图</p>
+</header>
+<section class="filters" aria-label="地图筛选">
+  <label>图层
+    <select id="layer"><option value="state">州级统计</option><option value="grid">等面积格网</option></select>
+  </label>
+  <label>指标 <select id="metric"></select></label>
+  <label id="cohort-box">记录范围
+    <select id="cohort"><option value="all">全历史 · 所有来源</option>
+      <option value="common_source1">2021 年 · Source1</option><option value="common_source2">2021 年 · Source2</option></select>
+  </label>
+  <label id="area-box" hidden>地图范围 <select id="area"></select></label>
+  <label id="state-box">查询州或领地 <select id="states"></select></label>
+</section>
+<main class="layout">
+  <article aria-label="地图和图例">
+    <canvas id="map" tabindex="0" aria-label="交互地图，方向键平移，加减键缩放"></canvas>
+    <div class="zoom">
+      <button id="plus" aria-label="放大">＋</button><button id="minus" aria-label="缩小">−</button>
+      <button id="reset">复位</button>
+    </div>
+    <div id="legend"><span id="legend-name"></span><div id="gradient"></div><div id="ticks"></div>
+      <div class="small" id="legend-note"></div></div>
+  </article>
+  <aside id="details" aria-live="polite">
+    <h2 id="place">查看一个地区</h2><p id="detail-hint">点击地图或用下拉菜单查询。</p>
+    <dl id="rows"></dl><p id="notice" class="small"></p>
+  </aside>
+</main>
+<p id="help">拖动地图平移，滚轮缩放。州界来自美国人口普查局 2023 年制图边界。地图展示数据集的历史收录记录，资料缺少道路暴露量。</p>
+<script type="application/json" id="payload">__SPATIAL_DATA__</script>
+<script>
+"use strict";
+const data = JSON.parse(document.querySelector("#payload").textContent);
+const $ = id => document.getElementById(id);
+const canvas = $("map");
+const ctx = canvas.getContext("2d");
+const palettes = {
+  blue: [[232,243,255],[140,188,233],[43,108,176],[25,59,104]],
+  orange: [[255,241,217],[250,195,127],[221,107,32],[138,46,25]],
+  teal: [[227,244,239],[139,203,187],[47,133,90],[21,83,64]]
+};
+const plot = {
+  records_n: {label:"事故报告数量", color:"blue", count:true},
+  density: {label:"历史事故记录密度", color:"blue", count:true},
+  high_share: {label:"高影响事故占比", color:"orange", percent:true},
+  long_share: {label:"超过 120 分钟比例", color:"teal", percent:true},
+  median: {label:"记录起止间隔中位数", color:"blue"},
+  source1_share: {label:"Source1 报告占比", color:"blue", percent:true}
+};
+const fields = data.national.fields;
+if (!Object.keys(data.shapes).length) {
+  $("help").textContent = "拖动地图平移，滚轮缩放。本次运行缺少州界，州级记录仍可通过菜单查询。格网为包络内未核对州界的历史记录。";
+}
+const blocks = Object.fromEntries(Object.entries({national:data.national, ...data.local}).map(([key, block]) => [
+  key, {...block, lookup:new Map(block.rows.map(row => [row[0]+","+row[1], row]))}
+]));
+const entries = Object.fromEntries(data.manifest.areas.map(area => [area.id, area]));
+const people = data.states.all;
+const nationalBounds = data.manifest.national_bounds_5070_m;
+let w, h, dpr, centerX, centerY, zoom, transform, paths = [], pointer = null;
+let selected = null;
+const chinese = new Intl.NumberFormat("zh-CN");
+const num = value => value == null ? "—" : chinese.format(value);
+const pct = value => value == null ? "—" : (100*value).toFixed(2)+"%";
+const ratio = (a,b) => b > 0 ? a/b : null;
+const isGrid = () => $("layer").value === "grid";
+const activeBlock = () => blocks[$("area").value];
+const currentStates = () => data.states[$("cohort").value];
+const asGrid = row => Object.fromEntries(fields.map((key,i)=>[key,row[i]]));
+function fillSelect(el, choices) {
+  const before = el.value;
+  el.replaceChildren(...choices.map(([value,label]) => new Option(label,value)));
+  if (choices.some(([id])=>id===before)) el.value=before;
+}
+fillSelect($("area"), [["national","美国本土 · 20 公里"], ...Object.values(entries)
+  .map(area => [area.id, area.region+" · "+area.city+" · 5 公里"])]);
+fillSelect($("states"), [["","请选择"], ...people.map(s=>[s.state,s.state_name+" · "+s.state])]);
+function changeLayer() {
+  $("cohort-box").hidden=isGrid();
+  $("state-box").hidden=isGrid();
+  $("area-box").hidden=!isGrid();
+  const choices = isGrid() ? ["density","records_n","high_share","long_share","median","source1_share"]
+                           : ["records_n","high_share","long_share","median","source1_share"];
+  fillSelect($("metric"),choices.map(key=>[key,plot[key].label]));
+  selected=null;
+  reset();
+}
+function reset() {
+  const bounds = isGrid() && $("area").value!=="national" ? entries[$("area").value].bounds_5070_m : nationalBounds;
+  centerX=(bounds[0]+bounds[1])/2;
+  centerY=(bounds[2]+bounds[3])/2;
+  zoom=Math.min((w-22)/(bounds[1]-bounds[0]),(h-24)/(bounds[3]-bounds[2]));
+  render();
+}
+function resize() {
+  if (w===canvas.clientWidth && h===canvas.clientHeight) return;
+  w=canvas.clientWidth;
+  h=canvas.clientHeight;
+  dpr=Math.min(window.devicePixelRatio||1,2);
+  canvas.width=Math.round(w*dpr);
+  canvas.height=Math.round(h*dpr);
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+  reset();
+}
+function settings() {
+  const metric=$("metric").value;
+  const area=isGrid()?activeBlock().cell_km:0;
+  const range = {
+    records_n:isGrid()?[1,100000]:[1000,2000000],
+    density:[1/(area*area || 400),2500],
+    high_share:[0,isGrid()?1:.8], long_share:[0,isGrid()?1:.8],
+    median:[0,isGrid()?360:150], source1_share:[0,1]
+  }[metric];
+  return {...plot[metric], key:metric,min:range[0],max:range[1],area};
+}
+function result(row, spec, min) {
+  if (!row || !row.records_n) return {value:null, low:false};
+  let n=row.records_n, value=row[spec.key];
+  if (spec.key==="density") value=row.records_n/(spec.area**2);
+  if (spec.key==="high_share") {n=row.severity_valid_n; value=ratio(row.high_n,n);}
+  if (spec.key==="long_share") {n=row.duration_valid_n; value=ratio(row.long120_n,n);}
+  if (spec.key==="median") {n=row.duration_valid_n; value=row.duration_median_min;}
+  if (spec.key==="source1_share") value=ratio(row.source1_n,n);
+  return {value, low:n>0 && n<min && (!isGrid() || spec.percent || spec.key==="median")};
+}
+function color(value, spec) {
+  const [lo,hi]=[spec.min,spec.max];
+  const pos=spec.count ? Math.log(Math.max(value,lo)/lo)/Math.log(hi/lo) : (value-lo)/(hi-lo);
+  const z=Math.max(0,Math.min(1,pos))*3, a=Math.min(2,Math.floor(z));
+  return "rgb("+palettes[spec.color][a].map((v,i)=>Math.round(v+(z-a)*(palettes[spec.color][a+1][i]-v))).join(",")+")";
+}
+function project(x,y) {
+  return [w/2+(x-centerX)*zoom,h/2-(y-centerY)*zoom];
+}
+function geoPath(geometry) {
+  const path=new Path2D();
+  const polygons=geometry.type==="Polygon"?[geometry.coordinates]:
+      geometry.type==="MultiPolygon"?geometry.coordinates:[];
+  for (const rings of polygons) for (const ring of rings) {
+    ring.forEach(([x,y],i)=>i===0 ? path.moveTo(...project(x,y)) : path.lineTo(...project(x,y)));
+    path.closePath();
+  }
+  return path;
+}
+function render() {
+  if (!w || !$("metric").value) return;
+  const spec=settings();
+  ctx.fillStyle="#f7fafc";
+  ctx.fillRect(0,0,w,h);
+  const states=currentStates();
+  const lookup=new Map(states.map(row=>[row.state,row]));
+  paths=Object.entries(data.shapes).map(([code,geo])=>[code,geoPath(geo)]);
+  for (const [code,path] of paths) {
+    const {value,low}=result(lookup.get(code),spec,data.manifest.state_min);
+    ctx.fillStyle=isGrid() ? "#edf1f5" : low ? "#b8c4cf" : value==null ? "#dfe5eb" : color(value,spec);
+    ctx.fill(path,"evenodd");
+  }
+  if (isGrid()) {
+    const block=activeBlock(), size=block.cell_km*1000, dx=size*zoom;
+    const min=block.cell_km===20?data.manifest.grid_min_20km:data.manifest.grid_min_5km;
+    for (const row of block.rows) {
+      const [x,y]=project(row[0]*size,(row[1]+1)*size);
+      if (x>w || x+dx<0 || y>h || y+dx<0) continue;
+      const {value,low}=result(asGrid(row),spec,min);
+      ctx.fillStyle=low ? "#b8c4cf" : value==null ? "#dfe5eb" : color(value,spec);
+      ctx.fillRect(x,y,dx+.25,dx+.25);
+    }
+  }
+  for (const [code,path] of paths) {
+    ctx.strokeStyle=isGrid()?"#9baabb":"#f9fcff";
+    ctx.lineWidth=isGrid()?.6:1;
+    ctx.stroke(path);
+    if (!isGrid() && selected===code) {ctx.strokeStyle="#192e43";ctx.lineWidth=2;ctx.stroke(path);}
+  }
+  if (isGrid() && Array.isArray(selected)) {
+    const [x,y]=project(selected[0]*spec.area*1000,(selected[1]+1)*spec.area*1000);
+    ctx.strokeStyle="#192e43";
+    ctx.lineWidth=2;
+    ctx.strokeRect(x,y,spec.area*1000*zoom,spec.area*1000*zoom);
+  }
+  if (zoom>0) drawScale();
+  updateLegend(spec);
+  updateDetails();
+}
+function drawScale() {
+  const km=zoom<.0004?500:zoom<.002?100:zoom<.008?15:5;
+  const length=km*1000*zoom;
+  const x=w-length-19,y=h-20;
+  if (x<10) return;
+  ctx.fillStyle="#f7fafc";
+  ctx.fillRect(x-7,y-18,length+14,27);
+  ctx.fillStyle="#384c61";
+  ctx.fillRect(x,y,length,2);
+  ctx.textAlign="center";ctx.font="12px Microsoft YaHei, sans-serif";
+  ctx.fillText(km+" 公里",x+length/2,y-4);
+}
+function updateLegend(spec) {
+  const ticks = spec.count ? [spec.min, ...[.25,.5,.75].map(i=>spec.min*(spec.max/spec.min)**i),spec.max]
+                           : [0,.25,.5,.75,1].map(i=>spec.max*i);
+  const unit=spec.key==="density"?" · 记录/平方公里":spec.key==="records_n"?" · 条":spec.key==="median"?" · 分钟":"";
+  $("legend-name").textContent=spec.label+unit+(spec.count?" · 对数色阶":"");
+  $("gradient").style.background="linear-gradient(90deg,"+palettes[spec.color].map(r=>"rgb("+r.join(",")+")").join(",")+")";
+  $("ticks").replaceChildren(...ticks.map(value=>{
+    const el=document.createElement("span");
+    el.textContent=spec.percent?Math.round(value*100)+"%":value<1?Number(value.toPrecision(2)):num(Math.round(value));
+    return el;
+  }));
+  const min=isGrid()?(spec.area===20?data.manifest.grid_min_20km:data.manifest.grid_min_5km):data.manifest.state_min;
+  const lowText=isGrid() && spec.count ? "" : "。中灰表示有效分母少于 "+num(min)+" 条";
+  $("legend-note").textContent=(isGrid()?"浅灰表示无着色统计":"浅灰表示无有效统计")+lowText+"。超过色标上限沿用最深色。";
+}
+function updateDetails() {
+  let row, name;
+  if (isGrid() && Array.isArray(selected)) {
+    row=asGrid(selected);
+    name=activeBlock().cell_km+"k_"+selected[0]+"_"+selected[1];
+  } else if (!isGrid() && selected) {
+    row=currentStates().find(r=>r.state===selected);
+    if (row) name=row.state_name+" · "+row.state;
+  }
+  $("place").textContent=name||"查看一个地区";
+  $("detail-hint").textContent=!row ? (isGrid()?"点击有色网格，查看计数与分母。":"点击地图或用下拉菜单查询。")
+    : row.records_n?"":"所选记录范围内无收录。";
+  $("rows").replaceChildren();
+  $("notice").textContent="";
+  if (!row || !row.records_n) return;
+  const values=[
+    ["事故报告数量",num(row.records_n)],["高影响占比",pct(ratio(row.high_n,row.severity_valid_n))],
+    ["高影响 / 有效等级",num(row.high_n)+" / "+num(row.severity_valid_n)],
+    ["超过 120 分钟比例",pct(ratio(row.long120_n,row.duration_valid_n))],
+    ["长时 / 有效间隔",num(row.long120_n)+" / "+num(row.duration_valid_n)],
+    ["间隔中位数",row.duration_median_min==null?"—":num(row.duration_median_min)+" 分钟"],
+    ["Source1 / 2 / 3", [row.source1_n,row.source2_n,row.source3_n].map(num).join(" / ")],
+  ];
+  if (isGrid()) values.splice(1,0,["记录 / 平方公里",num(row.records_n/(activeBlock().cell_km**2))]);
+  for (const [k,v] of values) {
+    const dt=document.createElement("dt"),dd=document.createElement("dd");
+    dt.textContent=k;dd.textContent=v;$("rows").append(dt,dd);
+  }
+  const threshold=isGrid()?(activeBlock().cell_km===20?data.manifest.grid_min_20km:data.manifest.grid_min_5km):data.manifest.state_min;
+  if (row.severity_valid_n<threshold || row.duration_valid_n<threshold) {
+    $("notice").textContent="存在分母少于 "+num(threshold)+" 条的比例或间隔指标。";
+  }
+}
+function point(e) {
+  const rect=canvas.getBoundingClientRect();
+  return [e.clientX-rect.left,e.clientY-rect.top];
+}
+function zoomAt(factor,x=w/2,y=h/2) {
+  const z=Math.max(.00005,Math.min(.08,zoom*factor));
+  centerX+=(x-w/2)*(1/zoom-1/z);
+  centerY-=(y-h/2)*(1/zoom-1/z);
+  zoom=z;
+  render();
+}
+canvas.addEventListener("pointerdown",e=>{
+  pointer={started:point(e),last:point(e),drag:false};
+  canvas.setPointerCapture(e.pointerId);
+});
+canvas.addEventListener("pointermove",e=>{
+  if (!pointer) return;
+  const xy=point(e);
+  if (Math.hypot(xy[0]-pointer.started[0],xy[1]-pointer.started[1])>4) pointer.drag=true;
+  if (pointer.drag) {
+    centerX-=(xy[0]-pointer.last[0])/zoom;
+    centerY+=(xy[1]-pointer.last[1])/zoom;
+    render();
+  }
+  pointer.last=xy;
+});
+canvas.addEventListener("pointerup",e=>{
+  if (!pointer) return;
+  const [x,y]=point(e);
+  if (!pointer.drag) {
+    if (isGrid()) {
+      const size=activeBlock().cell_km*1000;
+      const ix=Math.floor((centerX+(x-w/2)/zoom)/size),iy=Math.floor((centerY-(y-h/2)/zoom)/size);
+      selected=activeBlock().lookup.get(ix+","+iy)||null;
+    } else {
+      selected=paths.find(([,path])=>ctx.isPointInPath(path,x*dpr,y*dpr,"evenodd"))?.[0]||null;
+      $("states").value=selected||"";
+    }
+    render();
+  }
+  pointer=null;
+});
+canvas.addEventListener("pointercancel",()=>pointer=null);
+canvas.addEventListener("wheel",e=>{e.preventDefault();zoomAt(e.deltaY<0?1.19:1/1.19,...point(e));},{passive:false});
+canvas.addEventListener("keydown",e=>{
+  const d=45/zoom;
+  if (e.key==="+"||e.key==="=") zoomAt(1.25);
+  else if (e.key==="-") zoomAt(.8);
+  else if (e.key==="ArrowLeft") centerX-=d;
+  else if (e.key==="ArrowRight") centerX+=d;
+  else if (e.key==="ArrowUp") centerY+=d;
+  else if (e.key==="ArrowDown") centerY-=d;
+  else return;
+  e.preventDefault();render();
+});
+$("plus").onclick=()=>zoomAt(1.3);
+$("minus").onclick=()=>zoomAt(1/1.3);
+$("reset").onclick=reset;
+$("layer").onchange=changeLayer;
+$("metric").onchange=render;
+$("cohort").onchange=render;
+$("area").onchange=()=>{selected=null;reset();};
+$("states").onchange=e=>{selected=e.target.value||null;render();};
+resize();
+changeLayer();
+new ResizeObserver(resize).observe(canvas);
+</script>
+</html>

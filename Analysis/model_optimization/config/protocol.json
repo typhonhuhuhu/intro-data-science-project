@@ -1,0 +1,32 @@
+{
+  "protocol": "utc-recorded-end-proxy-v1",
+  "seed": 42,
+  "threads": 4,
+  "chunk_rows": 120000,
+  "training_cap_per_fold": 240000,
+  "dataset_start": "2016-01-01",
+  "model_start": "2019-01-01",
+  "train_months": 18,
+  "history_months": 12,
+  "history_smoothing": 30,
+  "history_min_median_support": 30,
+  "weather_max_lag_minutes": 30,
+  "boundary_duplicate_minutes": 15,
+  "boundary_duplicate_distance_m": 100,
+  "source_levels": ["Source1", "Source2", "Source3"],
+  "development": [
+    {"id": "2021Q2", "cut": "2021-02-01", "selection": "2021-03-01", "evaluation": "2021-04-01", "end": "2021-07-01"},
+    {"id": "2021Q3", "cut": "2021-05-01", "selection": "2021-06-01", "evaluation": "2021-07-01", "end": "2021-10-01"},
+    {"id": "2021Q4", "cut": "2021-08-01", "selection": "2021-09-01", "evaluation": "2021-10-01", "end": "2022-01-01"}
+  ],
+  "confirmation": {"id": "confirmation", "cut": "2022-08-01", "selection": "2022-09-01", "evaluation": "2022-10-01", "end": "2023-04-01"},
+  "confirmation_windows": ["2022Q4", "2023Q1"],
+  "bootstraps": 200,
+  "bootstrap_block": "calendar week, paired within quarter",
+  "queue_service_minutes": [5, 15, 30, 60],
+  "queue_scope": "county/continuous server; arrival proxy Start_Time UTC; nonpreemptive; no clearing at quarter boundaries",
+  "budget": {"max_hours": 12, "rounds_per_task": 8, "candidates_per_round": 4, "fits_per_task": 60, "fits_total": 120, "patience_rounds": 3, "boost_iterations": 3000, "boost_patience": 100, "epochs": 100, "epoch_patience": 10},
+  "selection": {"severity": "mean Top10 coverage; AP guard; bootstrap and consecutive direction", "duration": "mean Macro-F1; severe underestimation guard; paired week bootstrap", "min_severity_coverage_gain": 0.01, "min_severity_ap_gain": 0.005, "min_duration_macro_f1_gain": 0.005, "max_duration_extreme_regression": 0.02},
+  "parameters": {"lgb_iterations": 240, "cat_iterations": 320, "learning_rate": 0.05, "leaves": 31, "cat_depth": 6, "logistic_C": 1.0},
+  "history": "train rows use prior month-start snapshots; subsequent roles use frozen train-cut snapshot; start and end strictly below cutoff; legacy archive not reconstructed"
+}

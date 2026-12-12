@@ -14,9 +14,10 @@
 | 重建报告 | `python -m severity report queue_replay` |
 | HTTP 与保存模型验证 | `python -m severity verify research_b` |
 | 原接口综合验证 | `python -m severity verify runtime` |
+| 冻结 Source1 历史目录回放 | `python -m severity delivery predict 请求.json` |
 | 全部回归测试 | `python -m severity test` |
 
-等级模块共有五个 Python 文件。
+等级模块包含统一实验入口和独立的冻结回放接口。
 
 | 文件 | 职责 |
 | --- | --- |
@@ -25,6 +26,7 @@
 | `model.py` | 特征处理、模型类、训练实验、队列回放及首报审计 |
 | `reports.py` | 从保存结果重建研究报告 |
 | `tests.py` | 回归测试、模型和接口验证、历史安装及审核辅助命令 |
+| `delivery.py` | 旧 Source1 逻辑回归历史目录评分与本机 HTTP 接口 |
 
 `model.py` 中每个实验采用独立函数作用域保存其配置和实现，避免同名参数相互覆盖。原模型类名称和模块名称通过兼容注册保留。模型代码为普通 Python 源码，可直接阅读和修改。
 

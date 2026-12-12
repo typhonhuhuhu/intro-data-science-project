@@ -1,3 +1,4 @@
 # Preserve exact bytes used by experiment and model integrity checks.
-*.py -text
-/Analysis/** -text
+*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/Analysis/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/Final_Delivery/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

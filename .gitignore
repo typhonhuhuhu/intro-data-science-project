@@ -231,6 +231,7 @@ US_Accidents_March23.csv
 /Analysis/**/*.csv.gz
 /Analysis/model123_vendor/
 /Analysis/model123_wheels/
+/Analysis/final_model_review/checkpoints/
 /Analysis/**/*.joblib
 !/Analysis/severity_runtime/runtime.joblib
 !/Analysis/severity_feature_comparison/2021_B_model.joblib
@@ -245,3 +246,10 @@ US_Accidents_March23.csv
 /时间统计分析结果.xlsx
 /气象分布统计结果.csv
 /tmp/
+
+# Local frozen weights and offline data are distributed separately.
+/Final_Delivery/*
+!/Final_Delivery/runtime.py
+!/Final_Delivery/runtime_src/
+!/Final_Delivery/requirements.txt
+!/Final_Delivery/README.md
