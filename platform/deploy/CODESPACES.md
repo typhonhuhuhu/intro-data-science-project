@@ -38,7 +38,7 @@ TRAFFIC_SMOKE_URL=http://127.0.0.1:10000 python3 platform/offline/check_platform
 
 - 没有创建按钮或提示权限不足：仓库为私有，确认登录账号有访问权限，并且 Codespaces 可用。
 - LFS 下载失败：检查仓库 LFS 额度及网络。不要把只有几行文字的 LFS 指针当作 ZIP 解压。修复后重跑 setup。
-- 旧版本出现 Docker 未就绪或 `no space left on device`：在终端先运行 `df -h`。更新 main 后执行 Codespaces: Full Rebuild Container，清除旧 Docker 构建缓存并切换到原生运行配置。该操作会重建容器环境，工作区文件保留；容器内自行安装的软件需要重新安装。空间已满而 git 无法更新时，可先运行 `docker builder prune` 并在阅读提示后确认清理构建缓存，再更新代码。不要删除研究数据或模型目录。
+- 旧版本出现 Docker 未就绪或 `no space left on device`：在终端先运行 `df -h`。更新 main 后执行 Codespaces: Rebuild Container，并在弹窗选择 Full Rebuild，清除旧 Docker 构建缓存并切换到原生运行配置。该操作会重建容器环境，工作区文件保留；容器内自行安装的软件需要重新安装。空间已满而 git 无法更新时，可先运行 `docker builder prune` 并在阅读提示后确认清理构建缓存，再更新代码。不要删除研究数据或模型目录。
 - 创建日志出现 Yarn 的 `NO_PUBKEY 62D54FD4003F6525`：先更新 main，再执行 Codespaces: Rebuild Container。配置已移除基础镜像中与本应用无关的旧 Yarn 软件源，保留正常签名验证。
 - 创建中断：在终端重跑 setup，随后查看 logs。初始化不会训练或改变模型权重。
 - 初始化完成但页面打不开：运行 start，等待 `/api/ready` 通过。在 PORTS 中手动添加 10000。私有端口需要正确账号登录。

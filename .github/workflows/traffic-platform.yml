@@ -45,8 +45,8 @@ jobs:
           bash -n platform/deploy/codespaces-native.sh
           bash platform/deploy/codespaces-native.sh setup
           bash platform/deploy/codespaces-native.sh start
-          TRAFFIC_SMOKE_URL=http://127.0.0.1:10000 python3 platform/offline/check_platform.py
-          TRAFFIC_TEST_URL=http://127.0.0.1:10000 python3 platform/tests/test_scenario.py
+          TRAFFIC_SMOKE_URL=http://127.0.0.1:10000 platform/.codespaces-runtime/venv/bin/python platform/offline/check_platform.py
+          TRAFFIC_TEST_URL=http://127.0.0.1:10000 platform/.codespaces-runtime/venv/bin/python platform/tests/test_scenario.py
           bash platform/deploy/codespaces-native.sh stop
           for attempt in {1..15}; do
             if ! curl -sf http://127.0.0.1:10000/api/ready >/dev/null; then break; fi
