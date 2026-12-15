@@ -4,12 +4,14 @@ on:
   pull_request:
     paths:
       - 'platform/**'
+      - '.devcontainer/**'
       - 'render.yaml'
       - '.github/workflows/traffic-platform.yml'
   push:
     branches: [main]
     paths:
       - 'platform/**'
+      - '.devcontainer/**'
       - 'render.yaml'
       - '.github/workflows/traffic-platform.yml'
   workflow_dispatch:
@@ -35,6 +37,10 @@ jobs:
         with:
           lfs: true
           persist-credentials: false
+      - name: Validate Codespaces configuration
+        run: |
+          python3 -m json.tool .devcontainer/devcontainer.json > /dev/null
+          bash -n platform/deploy/codespaces.sh
       - name: Build Linux image
         run: |
           python3 platform/deploy/extract_assets.py
@@ -56,6 +62,18 @@ jobs:
           TRAFFIC_SMOKE_URL=http://127.0.0.1:10000 TRAFFIC_SMOKE_REPORT="$RUNNER_TEMP/traffic-smoke.json" \
             python3 platform/offline/check_platform.py
           docker exec -e TRAFFIC_TEST_URL=http://127.0.0.1:10000 traffic-platform python tests/test_scenario.py
+      - name: Verify Codespaces start, repeat start and restart
+        shell: bash
+        run: |
+          set -euo pipefail
+          trap 'docker logs traffic-platform-codespaces; docker rm -f traffic-platform-codespaces' EXIT
+          docker tag "traffic-platform:${GITHUB_SHA}" traffic-platform-codespaces:local
+          bash platform/deploy/codespaces.sh start
+          bash platform/deploy/codespaces.sh start
+          bash platform/deploy/codespaces.sh stop
+          test "$(docker inspect --format '{{.State.Running}}' traffic-platform-codespaces)" = false
+          bash platform/deploy/codespaces.sh start
+          curl --fail --silent --show-error http://127.0.0.1:10000/api/ready
       - name: Publish tested image to GHCR
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         env:
@@ -75,7 +93,7 @@ jobs:
         env:
           GIT_LFS_SKIP_SMUDGE: '1'
         run: |
-          git archive --format=zip --output="$RUNNER_TEMP/traffic-platform-online-source.zip" HEAD platform render.yaml .github/workflows/traffic-platform.yml
+          git archive --format=zip --output="$RUNNER_TEMP/traffic-platform-online-source.zip" HEAD platform render.yaml .devcontainer .github/workflows/traffic-platform.yml
       - uses: actions/upload-artifact@v4
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:
