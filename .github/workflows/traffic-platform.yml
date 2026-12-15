@@ -36,7 +36,10 @@ jobs:
       - name: Build Linux image
         run: |
           python3 platform/deploy/extract_assets.py
-          docker build --tag "traffic-platform:${GITHUB_SHA}" platform
+          docker build --platform linux/amd64 --provenance=false --sbom=false \
+            --label "org.opencontainers.image.source=https://github.com/$GITHUB_REPOSITORY" \
+            --label "org.opencontainers.image.revision=$GITHUB_SHA" \
+            --tag "traffic-platform:${GITHUB_SHA}" platform
       - name: Check the 2 GiB cloud configuration
         shell: bash
         run: |
@@ -57,8 +60,9 @@ jobs:
           printf '%s' "$GHCR_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
           docker tag "traffic-platform:${GITHUB_SHA}" "$image:$GITHUB_SHA"
           docker tag "traffic-platform:${GITHUB_SHA}" "$image:latest"
-          docker push "$image:$GITHUB_SHA"
-          docker push "$image:latest"
+          docker push --platform linux/amd64 "$image:$GITHUB_SHA"
+          docker push --platform linux/amd64 "$image:latest"
+          docker buildx imagetools inspect "$image:latest"
       - name: Deploy the published image to Render
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         env:
