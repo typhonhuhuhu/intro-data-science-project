@@ -24,6 +24,37 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  codespaces-native:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          lfs: true
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Run the actual native setup and platform checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          trap 'bash platform/deploy/codespaces-native.sh stop' EXIT
+          bash -n platform/deploy/codespaces-native.sh
+          bash platform/deploy/codespaces-native.sh setup
+          bash platform/deploy/codespaces-native.sh start
+          TRAFFIC_SMOKE_URL=http://127.0.0.1:10000 python3 platform/offline/check_platform.py
+          TRAFFIC_TEST_URL=http://127.0.0.1:10000 python3 platform/tests/test_scenario.py
+          bash platform/deploy/codespaces-native.sh stop
+          for attempt in {1..15}; do
+            if ! curl -sf http://127.0.0.1:10000/api/ready >/dev/null; then break; fi
+            sleep 1
+          done
+          bash platform/deploy/codespaces-native.sh start
+          curl --fail --silent http://127.0.0.1:10000/api/ready
+          du -sh platform/.codespaces-runtime platform/replication platform/scenario_models
   image:
     runs-on: ubuntu-latest
     timeout-minutes: 25
@@ -41,6 +72,8 @@ jobs:
         run: |
           python3 -m json.tool .devcontainer/devcontainer.json > /dev/null
           bash -n platform/deploy/codespaces.sh
+          bash -n platform/deploy/codespaces-native.sh
+          python3 platform/tests/test_codespaces_script.py
       - name: Build Linux image
         run: |
           python3 platform/deploy/extract_assets.py

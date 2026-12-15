@@ -2,7 +2,7 @@
   "name": "US Traffic Accident Analytics",
   "build": { "dockerfile": "Dockerfile" },
   "features": {
-    "ghcr.io/devcontainers/features/docker-in-docker:4": {},
+    "ghcr.io/devcontainers/features/node:1": { "version": "22" },
     "ghcr.io/devcontainers/features/git-lfs:1": { "autoPull": false }
   },
   "hostRequirements": { "cpus": 2, "memory": "8gb", "storage": "32gb" },
@@ -12,7 +12,7 @@
   "portsAttributes": {
     "10000": { "label": "交通事故分析平台", "onAutoForward": "openBrowser", "protocol": "http" }
   },
-  "postCreateCommand": "bash platform/deploy/codespaces.sh setup",
-  "postStartCommand": "bash platform/deploy/codespaces.sh start",
+  "postCreateCommand": "bash platform/deploy/codespaces-native.sh setup",
+  "postStartCommand": "bash platform/deploy/codespaces-native.sh start",
   "waitFor": "postCreateCommand"
 }

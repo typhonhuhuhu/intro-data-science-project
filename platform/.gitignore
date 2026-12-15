@@ -1,2 +1,4 @@
 /replication/
 /scenario_models/
+/.codespaces-runtime/
+/frontend/node_modules/

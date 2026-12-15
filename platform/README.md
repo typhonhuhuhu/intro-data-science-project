@@ -2,7 +2,7 @@
 
 ## 直接在 GitHub 运行
 
-[创建 Codespace](https://codespaces.new/typhonhuhuhu/intro-data-science-project?ref=main)，选择 main 分支和 2 核机器。初始化会自动恢复真实模型并启动完整平台，完成后在 PORTS 打开 10000。默认私有访问。创建前检查免费额度，演示后停止 Codespace。详见 [Codespaces 操作说明](deploy/CODESPACES.md)。
+[创建 Codespace](https://codespaces.new/typhonhuhuhu/intro-data-science-project?ref=main)，选择 main 分支和 2 核机器。初始化会自动恢复真实模型，使用原生 Python 启动完整平台（不再嵌套构建 Docker 镜像），完成后在 PORTS 打开 10000。默认私有访问。创建前检查免费额度，演示后停止 Codespace。详见 [Codespaces 操作说明](deploy/CODESPACES.md)。
 
 ## 线上版本
 
