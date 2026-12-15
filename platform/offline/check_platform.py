@@ -1,8 +1,8 @@
-"""Smoke tests through loopback while the server disallows all external networking."""
-import json,urllib.request,urllib.error,time,re
+"""Smoke tests for a locally running platform."""
+import json,os,urllib.request,urllib.error,time,re
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-URL="http://127.0.0.1:8010"
+URL=os.environ.get("TRAFFIC_SMOKE_URL", "http://127.0.0.1:8010")
 results=[]
 def request(path,body=None):
     req=urllib.request.Request(URL+path,data=json.dumps(body).encode() if body is not None else None,
@@ -49,6 +49,7 @@ for name,fn in [("seven routes and local assets",pages),("states and all grids",
     ("ranking",rankings),("eight queue strategies",queues),("replay and separate observed",replay),("both scenario models and validation",scenario)]:
     record(name,fn)
 report=dict(status="passed",base_url=URL,root_name=ROOT.name,
-    note="Server started with external socket and DNS access denied",checks=results)
-(ROOT/"offline-test-results.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf8")
+    checks=results)
+output=Path(os.environ.get("TRAFFIC_SMOKE_REPORT", ROOT/"offline-test-results.json"))
+output.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf8")
 print(json.dumps(report,ensure_ascii=False,indent=2))
