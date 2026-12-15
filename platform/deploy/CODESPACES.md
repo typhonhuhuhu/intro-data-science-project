@@ -36,6 +36,7 @@ TRAFFIC_SMOKE_URL=http://127.0.0.1:10000 python3 platform/offline/check_platform
 - 没有创建按钮或提示权限不足：仓库为私有，确认登录账号有访问权限，并且 Codespaces 可用。
 - LFS 下载失败：检查仓库 LFS 额度及网络。不要把只有几行文字的 LFS 指针当作 ZIP 解压。修复后重跑 setup。
 - Docker 未就绪：查看 Codespaces 创建日志，执行 Rebuild Container。不要在 Windows PowerShell 中执行此 Linux 脚本。
+- 创建日志出现 Yarn 的 `NO_PUBKEY 62D54FD4003F6525`：先更新 main，再执行 Codespaces: Rebuild Container。配置已移除基础镜像中与本应用无关的旧 Yarn 软件源，保留正常签名验证。
 - 创建中断：在终端重跑 setup，随后查看 logs。初始化不会训练或改变模型权重。
 - 镜像已存在但页面打不开：运行 start，等待 `/api/ready` 通过。在 PORTS 中手动添加 10000。私有端口需要正确账号登录。
 - 确需分享给其他人：先核查数据展示权限，再手动将端口可见性调整为 Public。该操作会使输入预测接口也能被外部访问，默认配置不会自动公开。
