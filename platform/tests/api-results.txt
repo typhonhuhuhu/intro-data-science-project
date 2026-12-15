@@ -1,0 +1,16 @@
+test_archive_evaluation (__main__.API.test_archive_evaluation) ... ok
+test_cached_latency (__main__.API.test_cached_latency) ... ok
+test_full_conservation (__main__.API.test_full_conservation) ... ok
+test_health (__main__.API.test_health) ... ok
+test_historical_exact_repeat (__main__.API.test_historical_exact_repeat) ... ok
+test_invalid_historical (__main__.API.test_invalid_historical) ... ok
+test_low_support (__main__.API.test_low_support) ... ok
+test_missing_assets_explicit (__main__.API.test_missing_assets_explicit) ... ok
+test_spatial_projection (__main__.API.test_spatial_projection) ... ok
+test_unknown_layers (__main__.API.test_unknown_layers) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.454s
+
+OK
+Cached overview HTTP: 8.0 ms

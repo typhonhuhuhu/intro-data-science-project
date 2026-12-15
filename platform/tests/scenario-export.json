@@ -1,0 +1,162 @@
+[
+  {
+    "input": {
+      "latitude": 34.04945,
+      "longitude": -118.270073,
+      "state": "CA",
+      "timezone": "America/Los_Angeles",
+      "start_local": "2022-09-08T09:47:21",
+      "road_class": "avenue",
+      "daylight": "Day",
+      "facilities": {
+        "junction": false,
+        "traffic_signal": false
+      },
+      "weather": {
+        "observed_at": "2022-09-08T09:47:00-07:00",
+        "temperature_c": 26.1,
+        "humidity_pct": 60,
+        "pressure_hpa": 1004.7,
+        "visibility_km": 14.48,
+        "wind_speed_kmh": 4.8,
+        "wind_direction": "VAR",
+        "weather_condition": "Fair"
+      },
+      "compare_2_4": true
+    },
+    "result": {
+      "request_id": "d3e438c9-daa1-47b7-8ffc-dad7724e4b06",
+      "status": "ok",
+      "normalized_input": {
+        "state": "CA",
+        "start_utc": "2022-09-08T16:47:21+00:00",
+        "start_local": "2022-09-08T09:47:21",
+        "timezone": "America/Los_Angeles"
+      },
+      "warnings": [
+        "部分设施未知，未自动视为无设施。"
+      ],
+      "severity": {
+        "status": "available",
+        "model_version": "independent-replication-v1",
+        "scope": "假定Source1且仅二级与四级的条件研究",
+        "class_order": [
+          2,
+          4
+        ],
+        "grade4_score": 0.001006217133620381,
+        "threshold": 0.048349095676147535,
+        "decision": 2,
+        "research_only": true,
+        "message": "单起分类未达项目门槛，研究分数未经概率校准。"
+      },
+      "duration": {
+        "status": "available",
+        "model_version": "legacy-catboost-77-v1",
+        "class_order": [
+          "short",
+          "middle",
+          "long"
+        ],
+        "raw_scores": [
+          0.26582491397857666,
+          0.2929534316062927,
+          0.4412216544151306
+        ],
+        "decision_scores": [
+          0.5316498279571533,
+          0.2929534316062927,
+          0.3119908238432863
+        ],
+        "predicted_band": "short",
+        "band_label": "短时 · 0–60分钟",
+        "research_only": true,
+        "decision_weights": [
+          2,
+          1,
+          0.7071067811865476
+        ]
+      }
+    }
+  },
+  {
+    "input": {
+      "latitude": 34.04945,
+      "longitude": -118.270073,
+      "state": "CA",
+      "timezone": "America/Los_Angeles",
+      "start_local": "2022-09-08T09:47:21",
+      "road_class": "avenue",
+      "daylight": "Day",
+      "facilities": {
+        "junction": false,
+        "traffic_signal": false
+      },
+      "weather": {
+        "observed_at": "2022-09-08T09:47:00-07:00",
+        "temperature_c": 26.1,
+        "humidity_pct": 60,
+        "pressure_hpa": 1004.7,
+        "visibility_km": 1,
+        "wind_speed_kmh": 4.8,
+        "wind_direction": "VAR",
+        "weather_condition": "Fair"
+      },
+      "compare_2_4": true
+    },
+    "result": {
+      "request_id": "a9bcce47-9809-42c4-b116-7bb8df9dbf93",
+      "status": "ok",
+      "normalized_input": {
+        "state": "CA",
+        "start_utc": "2022-09-08T16:47:21+00:00",
+        "start_local": "2022-09-08T09:47:21",
+        "timezone": "America/Los_Angeles"
+      },
+      "warnings": [
+        "部分设施未知，未自动视为无设施。"
+      ],
+      "severity": {
+        "status": "available",
+        "model_version": "independent-replication-v1",
+        "scope": "假定Source1且仅二级与四级的条件研究",
+        "class_order": [
+          2,
+          4
+        ],
+        "grade4_score": 0.001006217133620381,
+        "threshold": 0.048349095676147535,
+        "decision": 2,
+        "research_only": true,
+        "message": "单起分类未达项目门槛，研究分数未经概率校准。"
+      },
+      "duration": {
+        "status": "available",
+        "model_version": "legacy-catboost-77-v1",
+        "class_order": [
+          "short",
+          "middle",
+          "long"
+        ],
+        "raw_scores": [
+          0.26588869094848633,
+          0.29312020540237427,
+          0.4409911036491394
+        ],
+        "decision_scores": [
+          0.5317773818969727,
+          0.29312020540237427,
+          0.31182779983324616
+        ],
+        "predicted_band": "short",
+        "band_label": "短时 · 0–60分钟",
+        "research_only": true,
+        "decision_weights": [
+          2,
+          1,
+          0.7071067811865476
+        ]
+      }
+    }
+  }
+]

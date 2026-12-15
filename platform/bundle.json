@@ -1,0 +1,16 @@
+{
+  "version": "offline-2026-12-15",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "win32",
+  "absolute_path_required": false,
+  "network_install_required": false,
+  "source": "platform",
+  "omitted": [
+    "node_modules",
+    "git checkout",
+    "queue engine binary intermediates",
+    "development helper tools",
+    "raw CSV"
+  ],
+  "created_utc": "2026-12-15T05:59:21Z"
+}

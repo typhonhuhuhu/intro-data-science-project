@@ -1,0 +1,123 @@
+{
+  "version": "course-final-v1",
+  "default_policy": {
+    "ranking": "model",
+    "simulation": "FIFO",
+    "scenario": "historical"
+  },
+  "execution": "Offline. python runtime.py ACTION JSON. No service integration is asserted.",
+  "open_historical_only": {
+    "ranking": {
+      "grade": "B",
+      "request": {
+        "period": "2023Q1",
+        "cohort": "full",
+        "state": "ALL",
+        "budget": 0.1
+      },
+      "supported_periods": [
+        "2022Q4",
+        "2023Q1"
+      ],
+      "budgets": [
+        0.01,
+        0.02,
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.3,
+        0.5
+      ],
+      "state_allowlist": "severity_ranking/ranking_states.json",
+      "region_minimum": "2000 reports and 30 severity-4",
+      "input_semantics": "cohort uses final archived Source1 and severity 2/4. No realtime arrivals.",
+      "response": "array of policy results; random hits are expected counts; other hits are counts"
+    },
+    "queue": {
+      "grade": "C",
+      "request": {
+        "period": "2023Q1",
+        "service_minutes": 15,
+        "reviewers": 1,
+        "deadline_minutes": 30,
+        "policy": "FIFO"
+      },
+      "tested_services": [
+        5,
+        10,
+        15,
+        20,
+        30
+      ],
+      "tested_reviewers": [
+        1,
+        2,
+        3
+      ],
+      "tested_deadlines": [
+        15,
+        30,
+        60
+      ],
+      "policies": [
+        "FIFO",
+        "LIFO",
+        "random_choice",
+        "random_fixed",
+        "history",
+        "logistic",
+        "model",
+        "score_age"
+      ],
+      "response": "records for grade 2,4 and where available all; random rows use MC expected counts; deadline shorter than service is rejected",
+      "logistic_full_cohort": "retrained logistic on independent cohort. Legacy logistic results are in common-scope board data."
+    },
+    "historical": {
+      "grade": "正式课程功能",
+      "request": {
+        "state": "NJ",
+        "month": "2023-03",
+        "day_type": "weekday",
+        "hour_start": 16
+      },
+      "response": "counts, source composition, shares and recorded-minute quartiles; low support returns null shares/quantiles",
+      "support_minimum_per_metric": 30,
+      "hour_starts": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20
+      ],
+      "data_scope": "Cleaned US-Accidents, local clock 2022-01 to 2023-03; durations 0–1440 on UTC-valid records."
+    },
+    "replay": {
+      "grade": "C",
+      "request": {
+        "task": "severity_ranking",
+        "ids": []
+      },
+      "models": [],
+      "max_batch": 100,
+      "backend_fields": "catalog.json only; callers cannot supply scored features or labels",
+      "observed_outcomes": "call observed separately after score; do not pass it into replay",
+      "response": "historical_id, model_version, research_only, score(s) and decisions"
+    }
+  },
+  "unsupported": [
+    "free prediction",
+    "real dispatch",
+    "live duration recovery estimate",
+    "provider mapping"
+  ],
+  "error_format": {
+    "ok": false,
+    "error": {
+      "code": "OUT_OF_SCOPE",
+      "message": "..."
+    }
+  },
+  "field_dictionaries": "api_contract/fields.json"
+}

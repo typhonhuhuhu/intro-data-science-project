@@ -1,0 +1,11 @@
+test_inference_matches_archived_and_labels_separate (__main__.Replication.test_inference_matches_archived_and_labels_separate) ... ok
+test_live_parameters (__main__.Replication.test_live_parameters) ... ok
+test_locked_before_confirmation (__main__.Replication.test_locked_before_confirmation) ... ok
+test_original_code_unchanged (__main__.Replication.test_original_code_unchanged) ... ok
+test_queue_independent_reference (__main__.Replication.test_queue_independent_reference) ... ok
+test_ranking_all_counts (__main__.Replication.test_ranking_all_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 19.827s
+
+OK

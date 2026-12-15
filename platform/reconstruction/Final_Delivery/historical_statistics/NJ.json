@@ -1,0 +1,6881 @@
+{
+  "2022-01|weekday|0": {
+    "state": "NJ",
+    "month": "2022-01",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 69,
+    "duration_n": 68,
+    "severity_counts": {
+      "1": 0,
+      "2": 52,
+      "3": 8,
+      "4": 9
+    },
+    "duration_counts": {
+      "short": 22,
+      "middle": 20,
+      "long": 26
+    },
+    "source_counts": {
+      "Source1": 51,
+      "Source2": 18
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.7536231884057971,
+      "3": 0.11594202898550725,
+      "4": 0.13043478260869565
+    },
+    "long_share": 0.38235294117647056,
+    "interval_quartiles_minutes": [
+      33.125,
+      91.98333358764648,
+      125.60416412353516
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekday|4": {
+    "state": "NJ",
+    "month": "2022-01",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 431,
+    "duration_n": 431,
+    "severity_counts": {
+      "1": 0,
+      "2": 373,
+      "3": 33,
+      "4": 25
+    },
+    "duration_counts": {
+      "short": 145,
+      "middle": 117,
+      "long": 169
+    },
+    "source_counts": {
+      "Source1": 326,
+      "Source2": 95,
+      "Source3": 10
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8654292343387471,
+      "3": 0.0765661252900232,
+      "4": 0.058004640371229696
+    },
+    "long_share": 0.39211136890951276,
+    "interval_quartiles_minutes": [
+      41.0,
+      94.98332977294922,
+      131.95000457763672
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekday|8": {
+    "state": "NJ",
+    "month": "2022-01",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 243,
+    "duration_n": 243,
+    "severity_counts": {
+      "1": 0,
+      "2": 213,
+      "3": 23,
+      "4": 7
+    },
+    "duration_counts": {
+      "short": 109,
+      "middle": 66,
+      "long": 68
+    },
+    "source_counts": {
+      "Source1": 164,
+      "Source2": 72,
+      "Source3": 7
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8765432098765432,
+      "3": 0.09465020576131687,
+      "4": 0.02880658436213992
+    },
+    "long_share": 0.27983539094650206,
+    "interval_quartiles_minutes": [
+      39.0,
+      75.0,
+      124.46666717529297
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekday|12": {
+    "state": "NJ",
+    "month": "2022-01",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 400,
+    "duration_n": 400,
+    "severity_counts": {
+      "1": 0,
+      "2": 356,
+      "3": 34,
+      "4": 10
+    },
+    "duration_counts": {
+      "short": 132,
+      "middle": 115,
+      "long": 153
+    },
+    "source_counts": {
+      "Source1": 321,
+      "Source2": 74,
+      "Source3": 5
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.89,
+      "3": 0.085,
+      "4": 0.025
+    },
+    "long_share": 0.3825,
+    "interval_quartiles_minutes": [
+      45.86250019073486,
+      96.5,
+      128.93333435058594
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekday|16": {
+    "state": "NJ",
+    "month": "2022-01",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 434,
+    "duration_n": 434,
+    "severity_counts": {
+      "1": 0,
+      "2": 388,
+      "3": 39,
+      "4": 7
+    },
+    "duration_counts": {
+      "short": 200,
+      "middle": 98,
+      "long": 136
+    },
+    "source_counts": {
+      "Source1": 304,
+      "Source2": 113,
+      "Source3": 17
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8940092165898618,
+      "3": 0.08986175115207373,
+      "4": 0.016129032258064516
+    },
+    "long_share": 0.31336405529953915,
+    "interval_quartiles_minutes": [
+      33.92499828338623,
+      79.76666641235352,
+      124.83749961853027
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekday|20": {
+    "state": "NJ",
+    "month": "2022-01",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 109,
+    "duration_n": 109,
+    "severity_counts": {
+      "1": 0,
+      "2": 96,
+      "3": 9,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 37,
+      "middle": 25,
+      "long": 47
+    },
+    "source_counts": {
+      "Source1": 86,
+      "Source2": 20,
+      "Source3": 3
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8807339449541285,
+      "3": 0.08256880733944955,
+      "4": 0.03669724770642202
+    },
+    "long_share": 0.43119266055045874,
+    "interval_quartiles_minutes": [
+      33.5,
+      98.5,
+      129.3333282470703
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekend|0": {
+    "state": "NJ",
+    "month": "2022-01",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 67,
+    "duration_n": 67,
+    "severity_counts": {
+      "1": 0,
+      "2": 62,
+      "3": 3,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 13,
+      "middle": 14,
+      "long": 40
+    },
+    "source_counts": {
+      "Source1": 56,
+      "Source2": 10,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9253731343283582,
+      "3": 0.04477611940298507,
+      "4": 0.029850746268656716
+    },
+    "long_share": 0.5970149253731343,
+    "interval_quartiles_minutes": [
+      83.40833282470703,
+      124.16666412353516,
+      129.94166564941406
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekend|4": {
+    "state": "NJ",
+    "month": "2022-01",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 44,
+    "duration_n": 44,
+    "severity_counts": {
+      "1": 0,
+      "2": 38,
+      "3": 4,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 10,
+      "middle": 11,
+      "long": 23
+    },
+    "source_counts": {
+      "Source1": 36,
+      "Source2": 7,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8636363636363636,
+      "3": 0.09090909090909091,
+      "4": 0.045454545454545456
+    },
+    "long_share": 0.5227272727272727,
+    "interval_quartiles_minutes": [
+      78.35000038146973,
+      123.1583366394043,
+      143.25416564941406
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekend|8": {
+    "state": "NJ",
+    "month": "2022-01",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 123,
+    "duration_n": 122,
+    "severity_counts": {
+      "1": 0,
+      "2": 93,
+      "3": 20,
+      "4": 10
+    },
+    "duration_counts": {
+      "short": 55,
+      "middle": 34,
+      "long": 33
+    },
+    "source_counts": {
+      "Source1": 87,
+      "Source2": 34,
+      "Source3": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.7560975609756098,
+      "3": 0.16260162601626016,
+      "4": 0.08130081300813008
+    },
+    "long_share": 0.27049180327868855,
+    "interval_quartiles_minutes": [
+      31.25,
+      73.7750015258789,
+      121.82916831970215
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekend|12": {
+    "state": "NJ",
+    "month": "2022-01",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 144,
+    "duration_n": 144,
+    "severity_counts": {
+      "1": 0,
+      "2": 132,
+      "3": 12,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 48,
+      "middle": 49,
+      "long": 47
+    },
+    "source_counts": {
+      "Source1": 119,
+      "Source2": 23,
+      "Source3": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9166666666666666,
+      "3": 0.08333333333333333,
+      "4": 0.0
+    },
+    "long_share": 0.3263888888888889,
+    "interval_quartiles_minutes": [
+      46.95833396911621,
+      84.60000228881836,
+      124.32499885559082
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekend|16": {
+    "state": "NJ",
+    "month": "2022-01",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 149,
+    "duration_n": 149,
+    "severity_counts": {
+      "1": 0,
+      "2": 134,
+      "3": 11,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 48,
+      "middle": 47,
+      "long": 54
+    },
+    "source_counts": {
+      "Source1": 128,
+      "Source2": 15,
+      "Source3": 6
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8993288590604027,
+      "3": 0.0738255033557047,
+      "4": 0.026845637583892617
+    },
+    "long_share": 0.3624161073825503,
+    "interval_quartiles_minutes": [
+      44.5,
+      94.41666412353516,
+      127.1500015258789
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekend|20": {
+    "state": "NJ",
+    "month": "2022-01",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 106,
+    "duration_n": 106,
+    "severity_counts": {
+      "1": 0,
+      "2": 80,
+      "3": 19,
+      "4": 7
+    },
+    "duration_counts": {
+      "short": 35,
+      "middle": 28,
+      "long": 43
+    },
+    "source_counts": {
+      "Source1": 79,
+      "Source2": 23,
+      "Source3": 4
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.7547169811320755,
+      "3": 0.1792452830188679,
+      "4": 0.0660377358490566
+    },
+    "long_share": 0.4056603773584906,
+    "interval_quartiles_minutes": [
+      53.641666412353516,
+      100.58333587646484,
+      125.37083053588867
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekday|0": {
+    "state": "NJ",
+    "month": "2022-02",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 108,
+    "duration_n": 108,
+    "severity_counts": {
+      "1": 0,
+      "2": 94,
+      "3": 11,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 24,
+      "middle": 41,
+      "long": 43
+    },
+    "source_counts": {
+      "Source1": 80,
+      "Source2": 26,
+      "Source3": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8703703703703703,
+      "3": 0.10185185185185185,
+      "4": 0.027777777777777776
+    },
+    "long_share": 0.39814814814814814,
+    "interval_quartiles_minutes": [
+      73.50000190734863,
+      100.13333129882812,
+      126.04166984558105
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekday|4": {
+    "state": "NJ",
+    "month": "2022-02",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 382,
+    "duration_n": 382,
+    "severity_counts": {
+      "1": 0,
+      "2": 344,
+      "3": 35,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 125,
+      "middle": 126,
+      "long": 131
+    },
+    "source_counts": {
+      "Source1": 270,
+      "Source2": 104,
+      "Source3": 8
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.900523560209424,
+      "3": 0.09162303664921466,
+      "4": 0.007853403141361256
+    },
+    "long_share": 0.34293193717277487,
+    "interval_quartiles_minutes": [
+      45.554165840148926,
+      86.55833053588867,
+      126.76250267028809
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekday|8": {
+    "state": "NJ",
+    "month": "2022-02",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 351,
+    "duration_n": 351,
+    "severity_counts": {
+      "1": 0,
+      "2": 310,
+      "3": 33,
+      "4": 8
+    },
+    "duration_counts": {
+      "short": 147,
+      "middle": 109,
+      "long": 95
+    },
+    "source_counts": {
+      "Source1": 248,
+      "Source2": 91,
+      "Source3": 12
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8831908831908832,
+      "3": 0.09401709401709402,
+      "4": 0.022792022792022793
+    },
+    "long_share": 0.2706552706552707,
+    "interval_quartiles_minutes": [
+      32.64999961853027,
+      76.61666870117188,
+      123.92500305175781
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekday|12": {
+    "state": "NJ",
+    "month": "2022-02",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 424,
+    "duration_n": 424,
+    "severity_counts": {
+      "1": 0,
+      "2": 389,
+      "3": 33,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 146,
+      "middle": 126,
+      "long": 152
+    },
+    "source_counts": {
+      "Source1": 340,
+      "Source2": 73,
+      "Source3": 11
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9174528301886793,
+      "3": 0.07783018867924528,
+      "4": 0.0047169811320754715
+    },
+    "long_share": 0.3584905660377358,
+    "interval_quartiles_minutes": [
+      43.68333339691162,
+      90.4000015258789,
+      128.6666717529297
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekday|16": {
+    "state": "NJ",
+    "month": "2022-02",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 515,
+    "duration_n": 515,
+    "severity_counts": {
+      "1": 0,
+      "2": 459,
+      "3": 42,
+      "4": 14
+    },
+    "duration_counts": {
+      "short": 212,
+      "middle": 142,
+      "long": 161
+    },
+    "source_counts": {
+      "Source1": 396,
+      "Source2": 104,
+      "Source3": 15
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8912621359223301,
+      "3": 0.08155339805825243,
+      "4": 0.027184466019417475
+    },
+    "long_share": 0.312621359223301,
+    "interval_quartiles_minutes": [
+      42.67499923706055,
+      83.4000015258789,
+      125.07500076293945
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekday|20": {
+    "state": "NJ",
+    "month": "2022-02",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 121,
+    "duration_n": 120,
+    "severity_counts": {
+      "1": 0,
+      "2": 105,
+      "3": 14,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 44,
+      "middle": 23,
+      "long": 53
+    },
+    "source_counts": {
+      "Source1": 95,
+      "Source2": 22,
+      "Source3": 4
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8677685950413223,
+      "3": 0.11570247933884298,
+      "4": 0.01652892561983471
+    },
+    "long_share": 0.44166666666666665,
+    "interval_quartiles_minutes": [
+      44.51249980926514,
+      101.68333053588867,
+      128.4416618347168
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekend|0": {
+    "state": "NJ",
+    "month": "2022-02",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 50,
+    "duration_n": 50,
+    "severity_counts": {
+      "1": 0,
+      "2": 44,
+      "3": 4,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 13,
+      "middle": 12,
+      "long": 25
+    },
+    "source_counts": {
+      "Source1": 42,
+      "Source2": 8
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.88,
+      "3": 0.08,
+      "4": 0.04
+    },
+    "long_share": 0.5,
+    "interval_quartiles_minutes": [
+      65.34583377838135,
+      121.15833282470703,
+      129.23749542236328
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekend|4": {
+    "state": "NJ",
+    "month": "2022-02",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 47,
+    "duration_n": 47,
+    "severity_counts": {
+      "1": 0,
+      "2": 41,
+      "3": 3,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 10,
+      "middle": 17,
+      "long": 20
+    },
+    "source_counts": {
+      "Source1": 39,
+      "Source2": 8
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8723404255319149,
+      "3": 0.06382978723404255,
+      "4": 0.06382978723404255
+    },
+    "long_share": 0.425531914893617,
+    "interval_quartiles_minutes": [
+      75.90833282470703,
+      97.3499984741211,
+      125.95000076293945
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekend|8": {
+    "state": "NJ",
+    "month": "2022-02",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 78,
+    "duration_n": 78,
+    "severity_counts": {
+      "1": 0,
+      "2": 71,
+      "3": 4,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 20,
+      "middle": 19,
+      "long": 39
+    },
+    "source_counts": {
+      "Source1": 65,
+      "Source2": 13
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9102564102564102,
+      "3": 0.05128205128205128,
+      "4": 0.038461538461538464
+    },
+    "long_share": 0.5,
+    "interval_quartiles_minutes": [
+      61.999999046325684,
+      117.00833511352539,
+      174.65000534057617
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekend|12": {
+    "state": "NJ",
+    "month": "2022-02",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 98,
+    "duration_n": 98,
+    "severity_counts": {
+      "1": 0,
+      "2": 87,
+      "3": 10,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 26,
+      "middle": 30,
+      "long": 42
+    },
+    "source_counts": {
+      "Source1": 78,
+      "Source2": 18,
+      "Source3": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8877551020408163,
+      "3": 0.10204081632653061,
+      "4": 0.01020408163265306
+    },
+    "long_share": 0.42857142857142855,
+    "interval_quartiles_minutes": [
+      59.154165267944336,
+      102.29999923706055,
+      129.6291618347168
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekend|16": {
+    "state": "NJ",
+    "month": "2022-02",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 112,
+    "duration_n": 112,
+    "severity_counts": {
+      "1": 0,
+      "2": 98,
+      "3": 11,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 42,
+      "middle": 37,
+      "long": 33
+    },
+    "source_counts": {
+      "Source1": 93,
+      "Source2": 17,
+      "Source3": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.875,
+      "3": 0.09821428571428571,
+      "4": 0.026785714285714284
+    },
+    "long_share": 0.29464285714285715,
+    "interval_quartiles_minutes": [
+      36.875,
+      89.48333358764648,
+      125.16666984558105
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekend|20": {
+    "state": "NJ",
+    "month": "2022-02",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 50,
+    "duration_n": 50,
+    "severity_counts": {
+      "1": 0,
+      "2": 44,
+      "3": 2,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 17,
+      "middle": 16,
+      "long": 17
+    },
+    "source_counts": {
+      "Source1": 42,
+      "Source2": 7,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.88,
+      "3": 0.04,
+      "4": 0.08
+    },
+    "long_share": 0.34,
+    "interval_quartiles_minutes": [
+      48.170833587646484,
+      91.89166641235352,
+      124.94583511352539
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekday|0": {
+    "state": "NJ",
+    "month": "2022-03",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 66,
+    "duration_n": 66,
+    "severity_counts": {
+      "1": 0,
+      "2": 52,
+      "3": 9,
+      "4": 5
+    },
+    "duration_counts": {
+      "short": 25,
+      "middle": 20,
+      "long": 21
+    },
+    "source_counts": {
+      "Source1": 50,
+      "Source2": 15,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.7878787878787878,
+      "3": 0.13636363636363635,
+      "4": 0.07575757575757576
+    },
+    "long_share": 0.3181818181818182,
+    "interval_quartiles_minutes": [
+      36.533331871032715,
+      92.99166488647461,
+      123.90833282470703
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekday|4": {
+    "state": "NJ",
+    "month": "2022-03",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 363,
+    "duration_n": 363,
+    "severity_counts": {
+      "1": 0,
+      "2": 324,
+      "3": 29,
+      "4": 10
+    },
+    "duration_counts": {
+      "short": 130,
+      "middle": 106,
+      "long": 127
+    },
+    "source_counts": {
+      "Source1": 261,
+      "Source2": 91,
+      "Source3": 11
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8925619834710744,
+      "3": 0.07988980716253444,
+      "4": 0.027548209366391185
+    },
+    "long_share": 0.349862258953168,
+    "interval_quartiles_minutes": [
+      45.00833320617676,
+      86.33333587646484,
+      127.45000076293945
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekday|8": {
+    "state": "NJ",
+    "month": "2022-03",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 237,
+    "duration_n": 237,
+    "severity_counts": {
+      "1": 0,
+      "2": 207,
+      "3": 20,
+      "4": 10
+    },
+    "duration_counts": {
+      "short": 94,
+      "middle": 67,
+      "long": 76
+    },
+    "source_counts": {
+      "Source1": 180,
+      "Source2": 50,
+      "Source3": 7
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8734177215189873,
+      "3": 0.08438818565400844,
+      "4": 0.04219409282700422
+    },
+    "long_share": 0.3206751054852321,
+    "interval_quartiles_minutes": [
+      44.58333206176758,
+      85.31666564941406,
+      125.1500015258789
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekday|12": {
+    "state": "NJ",
+    "month": "2022-03",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 497,
+    "duration_n": 497,
+    "severity_counts": {
+      "1": 0,
+      "2": 456,
+      "3": 36,
+      "4": 5
+    },
+    "duration_counts": {
+      "short": 180,
+      "middle": 118,
+      "long": 199
+    },
+    "source_counts": {
+      "Source1": 416,
+      "Source2": 70,
+      "Source3": 11
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9175050301810865,
+      "3": 0.07243460764587525,
+      "4": 0.01006036217303823
+    },
+    "long_share": 0.40040241448692154,
+    "interval_quartiles_minutes": [
+      43.233333587646484,
+      92.51667022705078,
+      129.64999389648438
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekday|16": {
+    "state": "NJ",
+    "month": "2022-03",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 417,
+    "duration_n": 416,
+    "severity_counts": {
+      "1": 0,
+      "2": 362,
+      "3": 48,
+      "4": 7
+    },
+    "duration_counts": {
+      "short": 183,
+      "middle": 120,
+      "long": 113
+    },
+    "source_counts": {
+      "Source1": 296,
+      "Source2": 109,
+      "Source3": 12
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.86810551558753,
+      "3": 0.11510791366906475,
+      "4": 0.016786570743405275
+    },
+    "long_share": 0.27163461538461536,
+    "interval_quartiles_minutes": [
+      42.57499885559082,
+      80.95833206176758,
+      124.27499771118164
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekday|20": {
+    "state": "NJ",
+    "month": "2022-03",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 87,
+    "duration_n": 87,
+    "severity_counts": {
+      "1": 0,
+      "2": 71,
+      "3": 8,
+      "4": 8
+    },
+    "duration_counts": {
+      "short": 29,
+      "middle": 22,
+      "long": 36
+    },
+    "source_counts": {
+      "Source1": 68,
+      "Source2": 18,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8160919540229885,
+      "3": 0.09195402298850575,
+      "4": 0.09195402298850575
+    },
+    "long_share": 0.41379310344827586,
+    "interval_quartiles_minutes": [
+      40.683332443237305,
+      94.80000305175781,
+      127.9333381652832
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekend|0": {
+    "state": "NJ",
+    "month": "2022-03",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 30,
+    "duration_n": 30,
+    "severity_counts": {
+      "1": 0,
+      "2": 26,
+      "3": 0,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 4,
+      "middle": 15,
+      "long": 11
+    },
+    "source_counts": {
+      "Source1": 28,
+      "Source2": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8666666666666667,
+      "3": 0.0,
+      "4": 0.13333333333333333
+    },
+    "long_share": 0.36666666666666664,
+    "interval_quartiles_minutes": [
+      89.0041675567627,
+      100.68333053588867,
+      124.39166641235352
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekend|4": {
+    "state": "NJ",
+    "month": "2022-03",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 17,
+    "duration_n": 17,
+    "severity_counts": {
+      "1": 0,
+      "2": 17,
+      "3": 0,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 5,
+      "middle": 3,
+      "long": 9
+    },
+    "source_counts": {
+      "Source1": 13,
+      "Source2": 4
+    },
+    "severity_shares": null,
+    "long_share": null,
+    "interval_quartiles_minutes": null,
+    "support": {
+      "severity": "low",
+      "duration": "low"
+    }
+  },
+  "2022-03|weekend|8": {
+    "state": "NJ",
+    "month": "2022-03",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 74,
+    "duration_n": 74,
+    "severity_counts": {
+      "1": 0,
+      "2": 66,
+      "3": 6,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 21,
+      "middle": 18,
+      "long": 35
+    },
+    "source_counts": {
+      "Source1": 62,
+      "Source2": 12
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8918918918918919,
+      "3": 0.08108108108108109,
+      "4": 0.02702702702702703
+    },
+    "long_share": 0.47297297297297297,
+    "interval_quartiles_minutes": [
+      46.875000953674316,
+      106.94166564941406,
+      129.8499984741211
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekend|12": {
+    "state": "NJ",
+    "month": "2022-03",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 78,
+    "duration_n": 78,
+    "severity_counts": {
+      "1": 0,
+      "2": 67,
+      "3": 8,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 26,
+      "middle": 23,
+      "long": 29
+    },
+    "source_counts": {
+      "Source1": 63,
+      "Source2": 14,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8589743589743589,
+      "3": 0.10256410256410256,
+      "4": 0.038461538461538464
+    },
+    "long_share": 0.3717948717948718,
+    "interval_quartiles_minutes": [
+      44.599998474121094,
+      92.0999984741211,
+      126.60833358764648
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekend|16": {
+    "state": "NJ",
+    "month": "2022-03",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 75,
+    "duration_n": 75,
+    "severity_counts": {
+      "1": 0,
+      "2": 63,
+      "3": 9,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 30,
+      "middle": 24,
+      "long": 21
+    },
+    "source_counts": {
+      "Source1": 57,
+      "Source2": 17,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.84,
+      "3": 0.12,
+      "4": 0.04
+    },
+    "long_share": 0.28,
+    "interval_quartiles_minutes": [
+      37.54166603088379,
+      78.68333435058594,
+      123.55833053588867
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekend|20": {
+    "state": "NJ",
+    "month": "2022-03",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 34,
+    "duration_n": 33,
+    "severity_counts": {
+      "1": 0,
+      "2": 32,
+      "3": 1,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 9,
+      "middle": 9,
+      "long": 15
+    },
+    "source_counts": {
+      "Source1": 30,
+      "Source2": 4
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9411764705882353,
+      "3": 0.029411764705882353,
+      "4": 0.029411764705882353
+    },
+    "long_share": 0.45454545454545453,
+    "interval_quartiles_minutes": [
+      59.16666793823242,
+      108.73332977294922,
+      126.48332977294922
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekday|0": {
+    "state": "NJ",
+    "month": "2022-04",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 98,
+    "duration_n": 98,
+    "severity_counts": {
+      "1": 0,
+      "2": 87,
+      "3": 6,
+      "4": 5
+    },
+    "duration_counts": {
+      "short": 36,
+      "middle": 18,
+      "long": 44
+    },
+    "source_counts": {
+      "Source1": 75,
+      "Source2": 21,
+      "Source3": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8877551020408163,
+      "3": 0.061224489795918366,
+      "4": 0.05102040816326531
+    },
+    "long_share": 0.4489795918367347,
+    "interval_quartiles_minutes": [
+      30.499999523162842,
+      98.29999923706055,
+      128.12499809265137
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekday|4": {
+    "state": "NJ",
+    "month": "2022-04",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 386,
+    "duration_n": 386,
+    "severity_counts": {
+      "1": 0,
+      "2": 355,
+      "3": 25,
+      "4": 6
+    },
+    "duration_counts": {
+      "short": 99,
+      "middle": 123,
+      "long": 164
+    },
+    "source_counts": {
+      "Source1": 301,
+      "Source2": 78,
+      "Source3": 7
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9196891191709845,
+      "3": 0.06476683937823834,
+      "4": 0.015544041450777202
+    },
+    "long_share": 0.42487046632124353,
+    "interval_quartiles_minutes": [
+      58.73750019073486,
+      101.31666946411133,
+      138.69582748413086
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekday|8": {
+    "state": "NJ",
+    "month": "2022-04",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 341,
+    "duration_n": 341,
+    "severity_counts": {
+      "1": 2,
+      "2": 293,
+      "3": 37,
+      "4": 9
+    },
+    "duration_counts": {
+      "short": 123,
+      "middle": 96,
+      "long": 122
+    },
+    "source_counts": {
+      "Source1": 261,
+      "Source2": 72,
+      "Source3": 8
+    },
+    "severity_shares": {
+      "1": 0.005865102639296188,
+      "2": 0.8592375366568915,
+      "3": 0.10850439882697947,
+      "4": 0.026392961876832845
+    },
+    "long_share": 0.35777126099706746,
+    "interval_quartiles_minutes": [
+      45.13333511352539,
+      92.78333282470703,
+      125.53333282470703
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekday|12": {
+    "state": "NJ",
+    "month": "2022-04",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 496,
+    "duration_n": 496,
+    "severity_counts": {
+      "1": 1,
+      "2": 455,
+      "3": 33,
+      "4": 7
+    },
+    "duration_counts": {
+      "short": 179,
+      "middle": 126,
+      "long": 191
+    },
+    "source_counts": {
+      "Source1": 414,
+      "Source2": 70,
+      "Source3": 12
+    },
+    "severity_shares": {
+      "1": 0.0020161290322580645,
+      "2": 0.9173387096774194,
+      "3": 0.06653225806451613,
+      "4": 0.014112903225806451
+    },
+    "long_share": 0.3850806451612903,
+    "interval_quartiles_minutes": [
+      43.01250076293945,
+      93.88333129882812,
+      131.55000686645508
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekday|16": {
+    "state": "NJ",
+    "month": "2022-04",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 494,
+    "duration_n": 494,
+    "severity_counts": {
+      "1": 0,
+      "2": 452,
+      "3": 39,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 160,
+      "middle": 146,
+      "long": 188
+    },
+    "source_counts": {
+      "Source1": 391,
+      "Source2": 88,
+      "Source3": 15
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9149797570850202,
+      "3": 0.07894736842105263,
+      "4": 0.006072874493927126
+    },
+    "long_share": 0.3805668016194332,
+    "interval_quartiles_minutes": [
+      45.80416679382324,
+      94.82500076293945,
+      127.70833396911621
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekday|20": {
+    "state": "NJ",
+    "month": "2022-04",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 169,
+    "duration_n": 169,
+    "severity_counts": {
+      "1": 0,
+      "2": 150,
+      "3": 10,
+      "4": 9
+    },
+    "duration_counts": {
+      "short": 49,
+      "middle": 50,
+      "long": 70
+    },
+    "source_counts": {
+      "Source1": 141,
+      "Source2": 26,
+      "Source3": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8875739644970414,
+      "3": 0.05917159763313609,
+      "4": 0.05325443786982249
+    },
+    "long_share": 0.41420118343195267,
+    "interval_quartiles_minutes": [
+      51.38333511352539,
+      99.58333587646484,
+      128.75
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekend|0": {
+    "state": "NJ",
+    "month": "2022-04",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 37,
+    "duration_n": 37,
+    "severity_counts": {
+      "1": 0,
+      "2": 35,
+      "3": 1,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 5,
+      "middle": 12,
+      "long": 20
+    },
+    "source_counts": {
+      "Source1": 32,
+      "Source2": 4,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9459459459459459,
+      "3": 0.02702702702702703,
+      "4": 0.02702702702702703
+    },
+    "long_share": 0.5405405405405406,
+    "interval_quartiles_minutes": [
+      87.5,
+      122.43333435058594,
+      129.53334045410156
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekend|4": {
+    "state": "NJ",
+    "month": "2022-04",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 40,
+    "duration_n": 40,
+    "severity_counts": {
+      "1": 0,
+      "2": 34,
+      "3": 3,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 10,
+      "middle": 12,
+      "long": 18
+    },
+    "source_counts": {
+      "Source1": 34,
+      "Source2": 6
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.85,
+      "3": 0.075,
+      "4": 0.075
+    },
+    "long_share": 0.45,
+    "interval_quartiles_minutes": [
+      61.875,
+      102.5999984741211,
+      129.7416648864746
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekend|8": {
+    "state": "NJ",
+    "month": "2022-04",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 120,
+    "duration_n": 120,
+    "severity_counts": {
+      "1": 0,
+      "2": 107,
+      "3": 10,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 30,
+      "middle": 30,
+      "long": 60
+    },
+    "source_counts": {
+      "Source1": 95,
+      "Source2": 24,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8916666666666667,
+      "3": 0.08333333333333333,
+      "4": 0.025
+    },
+    "long_share": 0.5,
+    "interval_quartiles_minutes": [
+      60.104166984558105,
+      115.16666412353516,
+      286.6541748046875
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekend|12": {
+    "state": "NJ",
+    "month": "2022-04",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 142,
+    "duration_n": 141,
+    "severity_counts": {
+      "1": 0,
+      "2": 125,
+      "3": 15,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 40,
+      "middle": 51,
+      "long": 50
+    },
+    "source_counts": {
+      "Source1": 117,
+      "Source2": 25
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8802816901408451,
+      "3": 0.1056338028169014,
+      "4": 0.014084507042253521
+    },
+    "long_share": 0.3546099290780142,
+    "interval_quartiles_minutes": [
+      49.5,
+      90.76667022705078,
+      128.64999389648438
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekend|16": {
+    "state": "NJ",
+    "month": "2022-04",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 96,
+    "duration_n": 96,
+    "severity_counts": {
+      "1": 0,
+      "2": 89,
+      "3": 5,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 34,
+      "middle": 28,
+      "long": 34
+    },
+    "source_counts": {
+      "Source1": 82,
+      "Source2": 14
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9270833333333334,
+      "3": 0.052083333333333336,
+      "4": 0.020833333333333332
+    },
+    "long_share": 0.3541666666666667,
+    "interval_quartiles_minutes": [
+      44.96249961853027,
+      91.18333435058594,
+      125.17083549499512
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekend|20": {
+    "state": "NJ",
+    "month": "2022-04",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 66,
+    "duration_n": 66,
+    "severity_counts": {
+      "1": 0,
+      "2": 59,
+      "3": 4,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 20,
+      "middle": 19,
+      "long": 27
+    },
+    "source_counts": {
+      "Source1": 55,
+      "Source2": 9,
+      "Source3": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8939393939393939,
+      "3": 0.06060606060606061,
+      "4": 0.045454545454545456
+    },
+    "long_share": 0.4090909090909091,
+    "interval_quartiles_minutes": [
+      51.875,
+      94.68333435058594,
+      128.23749923706055
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekday|0": {
+    "state": "NJ",
+    "month": "2022-05",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 57,
+    "duration_n": 57,
+    "severity_counts": {
+      "1": 0,
+      "2": 52,
+      "3": 1,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 14,
+      "middle": 22,
+      "long": 21
+    },
+    "source_counts": {
+      "Source1": 50,
+      "Source2": 7
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9122807017543859,
+      "3": 0.017543859649122806,
+      "4": 0.07017543859649122
+    },
+    "long_share": 0.3684210526315789,
+    "interval_quartiles_minutes": [
+      65.5,
+      99.88333129882812,
+      129.23333740234375
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekday|4": {
+    "state": "NJ",
+    "month": "2022-05",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 609,
+    "duration_n": 609,
+    "severity_counts": {
+      "1": 16,
+      "2": 569,
+      "3": 20,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 116,
+      "middle": 194,
+      "long": 299
+    },
+    "source_counts": {
+      "Source1": 539,
+      "Source2": 63,
+      "Source3": 7
+    },
+    "severity_shares": {
+      "1": 0.026272577996715927,
+      "2": 0.9343185550082101,
+      "3": 0.03284072249589491,
+      "4": 0.006568144499178982
+    },
+    "long_share": 0.4909688013136289,
+    "interval_quartiles_minutes": [
+      75.30000305175781,
+      117.38333129882812,
+      169.1666717529297
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekday|8": {
+    "state": "NJ",
+    "month": "2022-05",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 504,
+    "duration_n": 504,
+    "severity_counts": {
+      "1": 4,
+      "2": 467,
+      "3": 25,
+      "4": 8
+    },
+    "duration_counts": {
+      "short": 172,
+      "middle": 175,
+      "long": 157
+    },
+    "source_counts": {
+      "Source1": 422,
+      "Source2": 70,
+      "Source3": 12
+    },
+    "severity_shares": {
+      "1": 0.007936507936507936,
+      "2": 0.9265873015873016,
+      "3": 0.0496031746031746,
+      "4": 0.015873015873015872
+    },
+    "long_share": 0.3115079365079365,
+    "interval_quartiles_minutes": [
+      44.94583320617676,
+      90.29999923706055,
+      125.72916793823242
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekday|12": {
+    "state": "NJ",
+    "month": "2022-05",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 904,
+    "duration_n": 904,
+    "severity_counts": {
+      "1": 0,
+      "2": 856,
+      "3": 44,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 258,
+      "middle": 245,
+      "long": 401
+    },
+    "source_counts": {
+      "Source1": 804,
+      "Source2": 89,
+      "Source3": 11
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9469026548672567,
+      "3": 0.048672566371681415,
+      "4": 0.004424778761061947
+    },
+    "long_share": 0.4435840707964602,
+    "interval_quartiles_minutes": [
+      52.65000057220459,
+      106.16666412353516,
+      145.85416412353516
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekday|16": {
+    "state": "NJ",
+    "month": "2022-05",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 742,
+    "duration_n": 742,
+    "severity_counts": {
+      "1": 1,
+      "2": 686,
+      "3": 49,
+      "4": 6
+    },
+    "duration_counts": {
+      "short": 219,
+      "middle": 248,
+      "long": 275
+    },
+    "source_counts": {
+      "Source1": 640,
+      "Source2": 90,
+      "Source3": 12
+    },
+    "severity_shares": {
+      "1": 0.0013477088948787063,
+      "2": 0.9245283018867925,
+      "3": 0.0660377358490566,
+      "4": 0.008086253369272238
+    },
+    "long_share": 0.3706199460916442,
+    "interval_quartiles_minutes": [
+      47.854166984558105,
+      98.9749984741211,
+      128.4916648864746
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekday|20": {
+    "state": "NJ",
+    "month": "2022-05",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 160,
+    "duration_n": 160,
+    "severity_counts": {
+      "1": 0,
+      "2": 149,
+      "3": 9,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 42,
+      "middle": 58,
+      "long": 60
+    },
+    "source_counts": {
+      "Source1": 140,
+      "Source2": 20
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.93125,
+      "3": 0.05625,
+      "4": 0.0125
+    },
+    "long_share": 0.375,
+    "interval_quartiles_minutes": [
+      54.37083339691162,
+      100.0,
+      127.36666870117188
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekend|0": {
+    "state": "NJ",
+    "month": "2022-05",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 35,
+    "duration_n": 35,
+    "severity_counts": {
+      "1": 0,
+      "2": 35,
+      "3": 0,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 5,
+      "middle": 12,
+      "long": 18
+    },
+    "source_counts": {
+      "Source1": 31,
+      "Source2": 3,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 1.0,
+      "3": 0.0,
+      "4": 0.0
+    },
+    "long_share": 0.5142857142857142,
+    "interval_quartiles_minutes": [
+      87.54166412353516,
+      120.9000015258789,
+      128.00833129882812
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekend|4": {
+    "state": "NJ",
+    "month": "2022-05",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 35,
+    "duration_n": 35,
+    "severity_counts": {
+      "1": 0,
+      "2": 33,
+      "3": 2,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 9,
+      "middle": 10,
+      "long": 16
+    },
+    "source_counts": {
+      "Source1": 29,
+      "Source2": 6
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9428571428571428,
+      "3": 0.05714285714285714,
+      "4": 0.0
+    },
+    "long_share": 0.45714285714285713,
+    "interval_quartiles_minutes": [
+      57.46666717529297,
+      115.69999694824219,
+      130.64167022705078
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekend|8": {
+    "state": "NJ",
+    "month": "2022-05",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 111,
+    "duration_n": 111,
+    "severity_counts": {
+      "1": 1,
+      "2": 104,
+      "3": 3,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 25,
+      "middle": 20,
+      "long": 66
+    },
+    "source_counts": {
+      "Source1": 100,
+      "Source2": 10,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.009009009009009009,
+      "2": 0.9369369369369369,
+      "3": 0.02702702702702703,
+      "4": 0.02702702702702703
+    },
+    "long_share": 0.5945945945945946,
+    "interval_quartiles_minutes": [
+      83.22500228881836,
+      134.5833282470703,
+      426.2833251953125
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekend|12": {
+    "state": "NJ",
+    "month": "2022-05",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 268,
+    "duration_n": 268,
+    "severity_counts": {
+      "1": 0,
+      "2": 250,
+      "3": 14,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 65,
+      "middle": 91,
+      "long": 112
+    },
+    "source_counts": {
+      "Source1": 235,
+      "Source2": 30,
+      "Source3": 3
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9328358208955224,
+      "3": 0.05223880597014925,
+      "4": 0.014925373134328358
+    },
+    "long_share": 0.417910447761194,
+    "interval_quartiles_minutes": [
+      61.71666622161865,
+      101.5,
+      142.01250076293945
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekend|16": {
+    "state": "NJ",
+    "month": "2022-05",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 152,
+    "duration_n": 152,
+    "severity_counts": {
+      "1": 0,
+      "2": 145,
+      "3": 6,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 55,
+      "middle": 52,
+      "long": 45
+    },
+    "source_counts": {
+      "Source1": 136,
+      "Source2": 15,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9539473684210527,
+      "3": 0.039473684210526314,
+      "4": 0.006578947368421052
+    },
+    "long_share": 0.29605263157894735,
+    "interval_quartiles_minutes": [
+      38.83749961853027,
+      91.45833206176758,
+      126.31666374206543
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekend|20": {
+    "state": "NJ",
+    "month": "2022-05",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 100,
+    "duration_n": 100,
+    "severity_counts": {
+      "1": 0,
+      "2": 95,
+      "3": 5,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 31,
+      "middle": 28,
+      "long": 41
+    },
+    "source_counts": {
+      "Source1": 86,
+      "Source2": 13,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.95,
+      "3": 0.05,
+      "4": 0.0
+    },
+    "long_share": 0.41,
+    "interval_quartiles_minutes": [
+      49.16250038146973,
+      93.95000076293945,
+      128.13333320617676
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekday|0": {
+    "state": "NJ",
+    "month": "2022-06",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 89,
+    "duration_n": 89,
+    "severity_counts": {
+      "1": 0,
+      "2": 77,
+      "3": 4,
+      "4": 8
+    },
+    "duration_counts": {
+      "short": 20,
+      "middle": 28,
+      "long": 41
+    },
+    "source_counts": {
+      "Source1": 81,
+      "Source2": 8
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8651685393258427,
+      "3": 0.0449438202247191,
+      "4": 0.0898876404494382
+    },
+    "long_share": 0.4606741573033708,
+    "interval_quartiles_minutes": [
+      73.0,
+      112.11666870117188,
+      134.0833282470703
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekday|4": {
+    "state": "NJ",
+    "month": "2022-06",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 492,
+    "duration_n": 492,
+    "severity_counts": {
+      "1": 14,
+      "2": 454,
+      "3": 22,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 117,
+      "middle": 172,
+      "long": 203
+    },
+    "source_counts": {
+      "Source1": 422,
+      "Source2": 67,
+      "Source3": 3
+    },
+    "severity_shares": {
+      "1": 0.028455284552845527,
+      "2": 0.9227642276422764,
+      "3": 0.044715447154471545,
+      "4": 0.0040650406504065045
+    },
+    "long_share": 0.41260162601626016,
+    "interval_quartiles_minutes": [
+      62.94583320617676,
+      104.75,
+      141.49583053588867
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekday|8": {
+    "state": "NJ",
+    "month": "2022-06",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 462,
+    "duration_n": 462,
+    "severity_counts": {
+      "1": 2,
+      "2": 425,
+      "3": 29,
+      "4": 6
+    },
+    "duration_counts": {
+      "short": 148,
+      "middle": 154,
+      "long": 160
+    },
+    "source_counts": {
+      "Source1": 385,
+      "Source2": 67,
+      "Source3": 10
+    },
+    "severity_shares": {
+      "1": 0.004329004329004329,
+      "2": 0.9199134199134199,
+      "3": 0.06277056277056277,
+      "4": 0.012987012987012988
+    },
+    "long_share": 0.3463203463203463,
+    "interval_quartiles_minutes": [
+      44.874999046325684,
+      94.23333358764648,
+      128.8625030517578
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekday|12": {
+    "state": "NJ",
+    "month": "2022-06",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 782,
+    "duration_n": 778,
+    "severity_counts": {
+      "1": 1,
+      "2": 731,
+      "3": 38,
+      "4": 12
+    },
+    "duration_counts": {
+      "short": 163,
+      "middle": 229,
+      "long": 386
+    },
+    "source_counts": {
+      "Source1": 682,
+      "Source2": 85,
+      "Source3": 15
+    },
+    "severity_shares": {
+      "1": 0.0012787723785166241,
+      "2": 0.9347826086956522,
+      "3": 0.04859335038363171,
+      "4": 0.015345268542199489
+    },
+    "long_share": 0.4961439588688946,
+    "interval_quartiles_minutes": [
+      74.49583053588867,
+      118.47500228881836,
+      163.27500534057617
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekday|16": {
+    "state": "NJ",
+    "month": "2022-06",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 738,
+    "duration_n": 738,
+    "severity_counts": {
+      "1": 0,
+      "2": 672,
+      "3": 55,
+      "4": 11
+    },
+    "duration_counts": {
+      "short": 244,
+      "middle": 244,
+      "long": 250
+    },
+    "source_counts": {
+      "Source1": 595,
+      "Source2": 135,
+      "Source3": 8
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9105691056910569,
+      "3": 0.07452574525745258,
+      "4": 0.014905149051490514
+    },
+    "long_share": 0.33875338753387535,
+    "interval_quartiles_minutes": [
+      44.73750019073486,
+      92.20833206176758,
+      129.54583740234375
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekday|20": {
+    "state": "NJ",
+    "month": "2022-06",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 181,
+    "duration_n": 181,
+    "severity_counts": {
+      "1": 0,
+      "2": 166,
+      "3": 10,
+      "4": 5
+    },
+    "duration_counts": {
+      "short": 40,
+      "middle": 65,
+      "long": 76
+    },
+    "source_counts": {
+      "Source1": 160,
+      "Source2": 21
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9171270718232044,
+      "3": 0.055248618784530384,
+      "4": 0.027624309392265192
+    },
+    "long_share": 0.4198895027624309,
+    "interval_quartiles_minutes": [
+      81.58333587646484,
+      110.19999694824219,
+      130.75
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekend|0": {
+    "state": "NJ",
+    "month": "2022-06",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 49,
+    "duration_n": 49,
+    "severity_counts": {
+      "1": 0,
+      "2": 43,
+      "3": 2,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 11,
+      "middle": 19,
+      "long": 19
+    },
+    "source_counts": {
+      "Source1": 46,
+      "Source2": 3
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8775510204081632,
+      "3": 0.04081632653061224,
+      "4": 0.08163265306122448
+    },
+    "long_share": 0.3877551020408163,
+    "interval_quartiles_minutes": [
+      71.0,
+      102.93333435058594,
+      130.10000610351562
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekend|4": {
+    "state": "NJ",
+    "month": "2022-06",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 45,
+    "duration_n": 45,
+    "severity_counts": {
+      "1": 0,
+      "2": 42,
+      "3": 3,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 23,
+      "middle": 8,
+      "long": 14
+    },
+    "source_counts": {
+      "Source1": 37,
+      "Source2": 7,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9333333333333333,
+      "3": 0.06666666666666667,
+      "4": 0.0
+    },
+    "long_share": 0.3111111111111111,
+    "interval_quartiles_minutes": [
+      29.016666412353516,
+      59.58333206176758,
+      124.44999694824219
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekend|8": {
+    "state": "NJ",
+    "month": "2022-06",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 111,
+    "duration_n": 110,
+    "severity_counts": {
+      "1": 0,
+      "2": 107,
+      "3": 4,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 29,
+      "middle": 26,
+      "long": 55
+    },
+    "source_counts": {
+      "Source1": 100,
+      "Source2": 10,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.963963963963964,
+      "3": 0.036036036036036036,
+      "4": 0.0
+    },
+    "long_share": 0.5,
+    "interval_quartiles_minutes": [
+      59.95000076293945,
+      116.88333129882812,
+      174.69583129882812
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekend|12": {
+    "state": "NJ",
+    "month": "2022-06",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 156,
+    "duration_n": 156,
+    "severity_counts": {
+      "1": 0,
+      "2": 142,
+      "3": 12,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 44,
+      "middle": 59,
+      "long": 53
+    },
+    "source_counts": {
+      "Source1": 131,
+      "Source2": 24,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9102564102564102,
+      "3": 0.07692307692307693,
+      "4": 0.01282051282051282
+    },
+    "long_share": 0.33974358974358976,
+    "interval_quartiles_minutes": [
+      49.0791654586792,
+      94.50833511352539,
+      130.24166870117188
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekend|16": {
+    "state": "NJ",
+    "month": "2022-06",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 117,
+    "duration_n": 116,
+    "severity_counts": {
+      "1": 0,
+      "2": 103,
+      "3": 13,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 36,
+      "middle": 48,
+      "long": 32
+    },
+    "source_counts": {
+      "Source1": 98,
+      "Source2": 18,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8803418803418803,
+      "3": 0.1111111111111111,
+      "4": 0.008547008547008548
+    },
+    "long_share": 0.27586206896551724,
+    "interval_quartiles_minutes": [
+      50.27916622161865,
+      90.75,
+      123.60416793823242
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekend|20": {
+    "state": "NJ",
+    "month": "2022-06",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 63,
+    "duration_n": 63,
+    "severity_counts": {
+      "1": 0,
+      "2": 58,
+      "3": 5,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 16,
+      "middle": 21,
+      "long": 26
+    },
+    "source_counts": {
+      "Source1": 54,
+      "Source2": 9
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9206349206349206,
+      "3": 0.07936507936507936,
+      "4": 0.0
+    },
+    "long_share": 0.4126984126984127,
+    "interval_quartiles_minutes": [
+      57.58333396911621,
+      98.03333282470703,
+      127.51666641235352
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekday|0": {
+    "state": "NJ",
+    "month": "2022-07",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 94,
+    "duration_n": 93,
+    "severity_counts": {
+      "1": 0,
+      "2": 78,
+      "3": 6,
+      "4": 10
+    },
+    "duration_counts": {
+      "short": 18,
+      "middle": 31,
+      "long": 44
+    },
+    "source_counts": {
+      "Source1": 82,
+      "Source2": 12
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8297872340425532,
+      "3": 0.06382978723404255,
+      "4": 0.10638297872340426
+    },
+    "long_share": 0.4731182795698925,
+    "interval_quartiles_minutes": [
+      88.03333282470703,
+      110.01667022705078,
+      136.13333129882812
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekday|4": {
+    "state": "NJ",
+    "month": "2022-07",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 376,
+    "duration_n": 376,
+    "severity_counts": {
+      "1": 7,
+      "2": 341,
+      "3": 21,
+      "4": 7
+    },
+    "duration_counts": {
+      "short": 90,
+      "middle": 130,
+      "long": 156
+    },
+    "source_counts": {
+      "Source1": 326,
+      "Source2": 46,
+      "Source3": 4
+    },
+    "severity_shares": {
+      "1": 0.018617021276595744,
+      "2": 0.9069148936170213,
+      "3": 0.05585106382978723,
+      "4": 0.018617021276595744
+    },
+    "long_share": 0.4148936170212766,
+    "interval_quartiles_minutes": [
+      61.77500057220459,
+      107.56666564941406,
+      141.47500228881836
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekday|8": {
+    "state": "NJ",
+    "month": "2022-07",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 520,
+    "duration_n": 520,
+    "severity_counts": {
+      "1": 9,
+      "2": 470,
+      "3": 33,
+      "4": 8
+    },
+    "duration_counts": {
+      "short": 143,
+      "middle": 174,
+      "long": 203
+    },
+    "source_counts": {
+      "Source1": 439,
+      "Source2": 70,
+      "Source3": 11
+    },
+    "severity_shares": {
+      "1": 0.01730769230769231,
+      "2": 0.9038461538461539,
+      "3": 0.06346153846153846,
+      "4": 0.015384615384615385
+    },
+    "long_share": 0.3903846153846154,
+    "interval_quartiles_minutes": [
+      57.83749866485596,
+      100.36666870117188,
+      130.89583206176758
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekday|12": {
+    "state": "NJ",
+    "month": "2022-07",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 829,
+    "duration_n": 829,
+    "severity_counts": {
+      "1": 0,
+      "2": 777,
+      "3": 39,
+      "4": 13
+    },
+    "duration_counts": {
+      "short": 209,
+      "middle": 242,
+      "long": 378
+    },
+    "source_counts": {
+      "Source1": 715,
+      "Source2": 95,
+      "Source3": 19
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9372738238841978,
+      "3": 0.047044632086851626,
+      "4": 0.015681544028950542
+    },
+    "long_share": 0.4559710494571773,
+    "interval_quartiles_minutes": [
+      59.849998474121094,
+      110.9000015258789,
+      151.8000030517578
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekday|16": {
+    "state": "NJ",
+    "month": "2022-07",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 695,
+    "duration_n": 695,
+    "severity_counts": {
+      "1": 0,
+      "2": 652,
+      "3": 36,
+      "4": 7
+    },
+    "duration_counts": {
+      "short": 214,
+      "middle": 228,
+      "long": 253
+    },
+    "source_counts": {
+      "Source1": 576,
+      "Source2": 112,
+      "Source3": 7
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9381294964028777,
+      "3": 0.051798561151079135,
+      "4": 0.010071942446043165
+    },
+    "long_share": 0.3640287769784173,
+    "interval_quartiles_minutes": [
+      46.07500076293945,
+      98.30000305175781,
+      129.80833435058594
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekday|20": {
+    "state": "NJ",
+    "month": "2022-07",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 204,
+    "duration_n": 204,
+    "severity_counts": {
+      "1": 0,
+      "2": 182,
+      "3": 15,
+      "4": 7
+    },
+    "duration_counts": {
+      "short": 38,
+      "middle": 75,
+      "long": 91
+    },
+    "source_counts": {
+      "Source1": 178,
+      "Source2": 24,
+      "Source3": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8921568627450981,
+      "3": 0.07352941176470588,
+      "4": 0.03431372549019608
+    },
+    "long_share": 0.44607843137254904,
+    "interval_quartiles_minutes": [
+      81.18750190734863,
+      112.88333511352539,
+      129.8125
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekend|0": {
+    "state": "NJ",
+    "month": "2022-07",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 55,
+    "duration_n": 55,
+    "severity_counts": {
+      "1": 0,
+      "2": 52,
+      "3": 1,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 8,
+      "middle": 22,
+      "long": 25
+    },
+    "source_counts": {
+      "Source1": 53,
+      "Source2": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9454545454545454,
+      "3": 0.01818181818181818,
+      "4": 0.03636363636363636
+    },
+    "long_share": 0.45454545454545453,
+    "interval_quartiles_minutes": [
+      80.75833511352539,
+      113.38333129882812,
+      127.95000076293945
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekend|4": {
+    "state": "NJ",
+    "month": "2022-07",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 73,
+    "duration_n": 73,
+    "severity_counts": {
+      "1": 0,
+      "2": 71,
+      "3": 1,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 22,
+      "middle": 19,
+      "long": 32
+    },
+    "source_counts": {
+      "Source1": 70,
+      "Source2": 3
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9726027397260274,
+      "3": 0.0136986301369863,
+      "4": 0.0136986301369863
+    },
+    "long_share": 0.4383561643835616,
+    "interval_quartiles_minutes": [
+      44.54999923706055,
+      109.13333129882812,
+      132.75
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekend|8": {
+    "state": "NJ",
+    "month": "2022-07",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 189,
+    "duration_n": 189,
+    "severity_counts": {
+      "1": 0,
+      "2": 173,
+      "3": 12,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 40,
+      "middle": 56,
+      "long": 93
+    },
+    "source_counts": {
+      "Source1": 161,
+      "Source2": 25,
+      "Source3": 3
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9153439153439153,
+      "3": 0.06349206349206349,
+      "4": 0.021164021164021163
+    },
+    "long_share": 0.49206349206349204,
+    "interval_quartiles_minutes": [
+      69.8499984741211,
+      118.31666564941406,
+      175.4499969482422
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekend|12": {
+    "state": "NJ",
+    "month": "2022-07",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 258,
+    "duration_n": 258,
+    "severity_counts": {
+      "1": 0,
+      "2": 233,
+      "3": 22,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 61,
+      "middle": 99,
+      "long": 98
+    },
+    "source_counts": {
+      "Source1": 213,
+      "Source2": 43,
+      "Source3": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9031007751937985,
+      "3": 0.08527131782945736,
+      "4": 0.011627906976744186
+    },
+    "long_share": 0.3798449612403101,
+    "interval_quartiles_minutes": [
+      60.88333225250244,
+      98.625,
+      129.35000610351562
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekend|16": {
+    "state": "NJ",
+    "month": "2022-07",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 179,
+    "duration_n": 179,
+    "severity_counts": {
+      "1": 0,
+      "2": 164,
+      "3": 11,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 44,
+      "middle": 79,
+      "long": 56
+    },
+    "source_counts": {
+      "Source1": 152,
+      "Source2": 26,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9162011173184358,
+      "3": 0.061452513966480445,
+      "4": 0.0223463687150838
+    },
+    "long_share": 0.3128491620111732,
+    "interval_quartiles_minutes": [
+      60.86666679382324,
+      95.33333587646484,
+      127.60833740234375
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekend|20": {
+    "state": "NJ",
+    "month": "2022-07",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 139,
+    "duration_n": 139,
+    "severity_counts": {
+      "1": 0,
+      "2": 130,
+      "3": 3,
+      "4": 6
+    },
+    "duration_counts": {
+      "short": 46,
+      "middle": 48,
+      "long": 45
+    },
+    "source_counts": {
+      "Source1": 119,
+      "Source2": 20
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.935251798561151,
+      "3": 0.02158273381294964,
+      "4": 0.04316546762589928
+    },
+    "long_share": 0.3237410071942446,
+    "interval_quartiles_minutes": [
+      45.058332443237305,
+      97.13333129882812,
+      127.14166641235352
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekday|0": {
+    "state": "NJ",
+    "month": "2022-08",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 66,
+    "duration_n": 66,
+    "severity_counts": {
+      "1": 0,
+      "2": 60,
+      "3": 5,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 19,
+      "middle": 15,
+      "long": 32
+    },
+    "source_counts": {
+      "Source1": 59,
+      "Source2": 7
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9090909090909091,
+      "3": 0.07575757575757576,
+      "4": 0.015151515151515152
+    },
+    "long_share": 0.48484848484848486,
+    "interval_quartiles_minutes": [
+      41.62083339691162,
+      113.2750015258789,
+      141.05416870117188
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekday|4": {
+    "state": "NJ",
+    "month": "2022-08",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 362,
+    "duration_n": 362,
+    "severity_counts": {
+      "1": 6,
+      "2": 324,
+      "3": 22,
+      "4": 10
+    },
+    "duration_counts": {
+      "short": 89,
+      "middle": 127,
+      "long": 146
+    },
+    "source_counts": {
+      "Source1": 304,
+      "Source2": 46,
+      "Source3": 12
+    },
+    "severity_shares": {
+      "1": 0.016574585635359115,
+      "2": 0.8950276243093923,
+      "3": 0.06077348066298342,
+      "4": 0.027624309392265192
+    },
+    "long_share": 0.40331491712707185,
+    "interval_quartiles_minutes": [
+      61.40000057220459,
+      107.625,
+      134.7125015258789
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekday|8": {
+    "state": "NJ",
+    "month": "2022-08",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 521,
+    "duration_n": 521,
+    "severity_counts": {
+      "1": 16,
+      "2": 462,
+      "3": 36,
+      "4": 7
+    },
+    "duration_counts": {
+      "short": 169,
+      "middle": 155,
+      "long": 197
+    },
+    "source_counts": {
+      "Source1": 424,
+      "Source2": 78,
+      "Source3": 19
+    },
+    "severity_shares": {
+      "1": 0.030710172744721688,
+      "2": 0.8867562380038387,
+      "3": 0.0690978886756238,
+      "4": 0.013435700575815739
+    },
+    "long_share": 0.3781190019193858,
+    "interval_quartiles_minutes": [
+      44.88333511352539,
+      99.71666717529297,
+      133.4166717529297
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekday|12": {
+    "state": "NJ",
+    "month": "2022-08",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 770,
+    "duration_n": 770,
+    "severity_counts": {
+      "1": 0,
+      "2": 728,
+      "3": 36,
+      "4": 6
+    },
+    "duration_counts": {
+      "short": 191,
+      "middle": 228,
+      "long": 351
+    },
+    "source_counts": {
+      "Source1": 662,
+      "Source2": 96,
+      "Source3": 12
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9454545454545454,
+      "3": 0.046753246753246755,
+      "4": 0.007792207792207792
+    },
+    "long_share": 0.45584415584415583,
+    "interval_quartiles_minutes": [
+      60.34583282470703,
+      113.29999923706055,
+      147.18333435058594
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekday|16": {
+    "state": "NJ",
+    "month": "2022-08",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 827,
+    "duration_n": 827,
+    "severity_counts": {
+      "1": 3,
+      "2": 767,
+      "3": 46,
+      "4": 11
+    },
+    "duration_counts": {
+      "short": 222,
+      "middle": 264,
+      "long": 341
+    },
+    "source_counts": {
+      "Source1": 717,
+      "Source2": 99,
+      "Source3": 11
+    },
+    "severity_shares": {
+      "1": 0.0036275695284159614,
+      "2": 0.9274486094316807,
+      "3": 0.05562273276904474,
+      "4": 0.013301088270858524
+    },
+    "long_share": 0.41233373639661425,
+    "interval_quartiles_minutes": [
+      56.20833396911621,
+      103.91666412353516,
+      133.8249969482422
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekday|20": {
+    "state": "NJ",
+    "month": "2022-08",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 241,
+    "duration_n": 241,
+    "severity_counts": {
+      "1": 0,
+      "2": 225,
+      "3": 12,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 56,
+      "middle": 78,
+      "long": 107
+    },
+    "source_counts": {
+      "Source1": 212,
+      "Source2": 28,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9336099585062241,
+      "3": 0.04979253112033195,
+      "4": 0.016597510373443983
+    },
+    "long_share": 0.44398340248962653,
+    "interval_quartiles_minutes": [
+      70.0,
+      110.98332977294922,
+      135.96665954589844
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekend|0": {
+    "state": "NJ",
+    "month": "2022-08",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 75,
+    "duration_n": 75,
+    "severity_counts": {
+      "1": 0,
+      "2": 67,
+      "3": 1,
+      "4": 7
+    },
+    "duration_counts": {
+      "short": 11,
+      "middle": 26,
+      "long": 38
+    },
+    "source_counts": {
+      "Source1": 71,
+      "Source2": 4
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8933333333333333,
+      "3": 0.013333333333333334,
+      "4": 0.09333333333333334
+    },
+    "long_share": 0.5066666666666667,
+    "interval_quartiles_minutes": [
+      90.84166717529297,
+      124.31666564941406,
+      136.45833587646484
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekend|4": {
+    "state": "NJ",
+    "month": "2022-08",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 46,
+    "duration_n": 46,
+    "severity_counts": {
+      "1": 0,
+      "2": 44,
+      "3": 1,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 11,
+      "middle": 13,
+      "long": 22
+    },
+    "source_counts": {
+      "Source1": 42,
+      "Source2": 4
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9565217391304348,
+      "3": 0.021739130434782608,
+      "4": 0.021739130434782608
+    },
+    "long_share": 0.4782608695652174,
+    "interval_quartiles_minutes": [
+      87.63750267028809,
+      107.69166946411133,
+      145.13750076293945
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekend|8": {
+    "state": "NJ",
+    "month": "2022-08",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 119,
+    "duration_n": 119,
+    "severity_counts": {
+      "1": 1,
+      "2": 113,
+      "3": 3,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 25,
+      "middle": 32,
+      "long": 62
+    },
+    "source_counts": {
+      "Source1": 110,
+      "Source2": 9
+    },
+    "severity_shares": {
+      "1": 0.008403361344537815,
+      "2": 0.9495798319327731,
+      "3": 0.025210084033613446,
+      "4": 0.01680672268907563
+    },
+    "long_share": 0.5210084033613446,
+    "interval_quartiles_minutes": [
+      75.79166793823242,
+      124.51667022705078,
+      178.99166870117188
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekend|12": {
+    "state": "NJ",
+    "month": "2022-08",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 186,
+    "duration_n": 186,
+    "severity_counts": {
+      "1": 0,
+      "2": 178,
+      "3": 7,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 53,
+      "middle": 56,
+      "long": 77
+    },
+    "source_counts": {
+      "Source1": 160,
+      "Source2": 23,
+      "Source3": 3
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.956989247311828,
+      "3": 0.03763440860215054,
+      "4": 0.005376344086021506
+    },
+    "long_share": 0.41397849462365593,
+    "interval_quartiles_minutes": [
+      52.64583492279053,
+      99.19999694824219,
+      134.97500228881836
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekend|16": {
+    "state": "NJ",
+    "month": "2022-08",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 170,
+    "duration_n": 170,
+    "severity_counts": {
+      "1": 0,
+      "2": 157,
+      "3": 13,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 53,
+      "middle": 63,
+      "long": 54
+    },
+    "source_counts": {
+      "Source1": 141,
+      "Source2": 28,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9235294117647059,
+      "3": 0.07647058823529412,
+      "4": 0.0
+    },
+    "long_share": 0.3176470588235294,
+    "interval_quartiles_minutes": [
+      45.10833263397217,
+      94.33333206176758,
+      129.3041648864746
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekend|20": {
+    "state": "NJ",
+    "month": "2022-08",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 150,
+    "duration_n": 150,
+    "severity_counts": {
+      "1": 0,
+      "2": 138,
+      "3": 6,
+      "4": 6
+    },
+    "duration_counts": {
+      "short": 43,
+      "middle": 59,
+      "long": 48
+    },
+    "source_counts": {
+      "Source1": 131,
+      "Source2": 17,
+      "Source3": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.92,
+      "3": 0.04,
+      "4": 0.04
+    },
+    "long_share": 0.32,
+    "interval_quartiles_minutes": [
+      48.625,
+      95.53333282470703,
+      129.3416633605957
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekday|0": {
+    "state": "NJ",
+    "month": "2022-09",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 73,
+    "duration_n": 73,
+    "severity_counts": {
+      "1": 0,
+      "2": 67,
+      "3": 3,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 17,
+      "middle": 23,
+      "long": 33
+    },
+    "source_counts": {
+      "Source1": 69,
+      "Source2": 4
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9178082191780822,
+      "3": 0.0410958904109589,
+      "4": 0.0410958904109589
+    },
+    "long_share": 0.4520547945205479,
+    "interval_quartiles_minutes": [
+      82.41666412353516,
+      112.56666564941406,
+      134.25
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekday|4": {
+    "state": "NJ",
+    "month": "2022-09",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 714,
+    "duration_n": 714,
+    "severity_counts": {
+      "1": 8,
+      "2": 692,
+      "3": 8,
+      "4": 6
+    },
+    "duration_counts": {
+      "short": 112,
+      "middle": 236,
+      "long": 366
+    },
+    "source_counts": {
+      "Source1": 678,
+      "Source2": 31,
+      "Source3": 5
+    },
+    "severity_shares": {
+      "1": 0.011204481792717087,
+      "2": 0.969187675070028,
+      "3": 0.011204481792717087,
+      "4": 0.008403361344537815
+    },
+    "long_share": 0.5126050420168067,
+    "interval_quartiles_minutes": [
+      86.7125015258789,
+      122.16666793823242,
+      152.66250610351562
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekday|8": {
+    "state": "NJ",
+    "month": "2022-09",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 555,
+    "duration_n": 555,
+    "severity_counts": {
+      "1": 6,
+      "2": 528,
+      "3": 13,
+      "4": 8
+    },
+    "duration_counts": {
+      "short": 143,
+      "middle": 221,
+      "long": 191
+    },
+    "source_counts": {
+      "Source1": 520,
+      "Source2": 33,
+      "Source3": 2
+    },
+    "severity_shares": {
+      "1": 0.010810810810810811,
+      "2": 0.9513513513513514,
+      "3": 0.023423423423423424,
+      "4": 0.014414414414414415
+    },
+    "long_share": 0.3441441441441441,
+    "interval_quartiles_minutes": [
+      58.716665267944336,
+      99.23332977294922,
+      132.5666732788086
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekday|12": {
+    "state": "NJ",
+    "month": "2022-09",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 744,
+    "duration_n": 744,
+    "severity_counts": {
+      "1": 1,
+      "2": 729,
+      "3": 8,
+      "4": 6
+    },
+    "duration_counts": {
+      "short": 129,
+      "middle": 211,
+      "long": 404
+    },
+    "source_counts": {
+      "Source1": 711,
+      "Source2": 29,
+      "Source3": 4
+    },
+    "severity_shares": {
+      "1": 0.0013440860215053765,
+      "2": 0.9798387096774194,
+      "3": 0.010752688172043012,
+      "4": 0.008064516129032258
+    },
+    "long_share": 0.543010752688172,
+    "interval_quartiles_minutes": [
+      87.60416793823242,
+      128.52499389648438,
+      166.68333435058594
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekday|16": {
+    "state": "NJ",
+    "month": "2022-09",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 654,
+    "duration_n": 654,
+    "severity_counts": {
+      "1": 2,
+      "2": 636,
+      "3": 13,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 151,
+      "middle": 220,
+      "long": 283
+    },
+    "source_counts": {
+      "Source1": 609,
+      "Source2": 40,
+      "Source3": 5
+    },
+    "severity_shares": {
+      "1": 0.0030581039755351682,
+      "2": 0.9724770642201835,
+      "3": 0.019877675840978593,
+      "4": 0.0045871559633027525
+    },
+    "long_share": 0.4327217125382263,
+    "interval_quartiles_minutes": [
+      67.67916870117188,
+      109.2166633605957,
+      133.13750457763672
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekday|20": {
+    "state": "NJ",
+    "month": "2022-09",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 161,
+    "duration_n": 161,
+    "severity_counts": {
+      "1": 0,
+      "2": 151,
+      "3": 5,
+      "4": 5
+    },
+    "duration_counts": {
+      "short": 40,
+      "middle": 68,
+      "long": 53
+    },
+    "source_counts": {
+      "Source1": 154,
+      "Source2": 7
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.937888198757764,
+      "3": 0.031055900621118012,
+      "4": 0.031055900621118012
+    },
+    "long_share": 0.32919254658385094,
+    "interval_quartiles_minutes": [
+      67.5,
+      98.83333587646484,
+      131.0833282470703
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekend|0": {
+    "state": "NJ",
+    "month": "2022-09",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 38,
+    "duration_n": 38,
+    "severity_counts": {
+      "1": 0,
+      "2": 38,
+      "3": 0,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 7,
+      "middle": 11,
+      "long": 20
+    },
+    "source_counts": {
+      "Source1": 37,
+      "Source2": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 1.0,
+      "3": 0.0,
+      "4": 0.0
+    },
+    "long_share": 0.5263157894736842,
+    "interval_quartiles_minutes": [
+      98.6916675567627,
+      126.4749984741211,
+      138.4916648864746
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekend|4": {
+    "state": "NJ",
+    "month": "2022-09",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 63,
+    "duration_n": 63,
+    "severity_counts": {
+      "1": 0,
+      "2": 60,
+      "3": 0,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 19,
+      "middle": 17,
+      "long": 27
+    },
+    "source_counts": {
+      "Source1": 62,
+      "Source2": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9523809523809523,
+      "3": 0.0,
+      "4": 0.047619047619047616
+    },
+    "long_share": 0.42857142857142855,
+    "interval_quartiles_minutes": [
+      48.20833396911621,
+      101.83333587646484,
+      131.60832977294922
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekend|8": {
+    "state": "NJ",
+    "month": "2022-09",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 128,
+    "duration_n": 128,
+    "severity_counts": {
+      "1": 0,
+      "2": 125,
+      "3": 1,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 19,
+      "middle": 41,
+      "long": 68
+    },
+    "source_counts": {
+      "Source1": 124,
+      "Source2": 3,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9765625,
+      "3": 0.0078125,
+      "4": 0.015625
+    },
+    "long_share": 0.53125,
+    "interval_quartiles_minutes": [
+      83.44166564941406,
+      125.45000076293945,
+      191.2791633605957
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekend|12": {
+    "state": "NJ",
+    "month": "2022-09",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 174,
+    "duration_n": 174,
+    "severity_counts": {
+      "1": 0,
+      "2": 169,
+      "3": 2,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 36,
+      "middle": 69,
+      "long": 69
+    },
+    "source_counts": {
+      "Source1": 166,
+      "Source2": 8
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9712643678160919,
+      "3": 0.011494252873563218,
+      "4": 0.017241379310344827
+    },
+    "long_share": 0.39655172413793105,
+    "interval_quartiles_minutes": [
+      76.34583282470703,
+      101.84166717529297,
+      138.63333129882812
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekend|16": {
+    "state": "NJ",
+    "month": "2022-09",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 198,
+    "duration_n": 198,
+    "severity_counts": {
+      "1": 0,
+      "2": 192,
+      "3": 3,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 31,
+      "middle": 84,
+      "long": 83
+    },
+    "source_counts": {
+      "Source1": 193,
+      "Source2": 5
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9696969696969697,
+      "3": 0.015151515151515152,
+      "4": 0.015151515151515152
+    },
+    "long_share": 0.41919191919191917,
+    "interval_quartiles_minutes": [
+      85.8499984741211,
+      108.36666488647461,
+      130.98749542236328
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekend|20": {
+    "state": "NJ",
+    "month": "2022-09",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 105,
+    "duration_n": 105,
+    "severity_counts": {
+      "1": 0,
+      "2": 100,
+      "3": 4,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 27,
+      "middle": 41,
+      "long": 37
+    },
+    "source_counts": {
+      "Source1": 97,
+      "Source2": 8
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9523809523809523,
+      "3": 0.0380952380952381,
+      "4": 0.009523809523809525
+    },
+    "long_share": 0.3523809523809524,
+    "interval_quartiles_minutes": [
+      48.5,
+      98.36666870117188,
+      129.63333129882812
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekday|0": {
+    "state": "NJ",
+    "month": "2022-10",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 41,
+    "duration_n": 41,
+    "severity_counts": {
+      "1": 0,
+      "2": 37,
+      "3": 0,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 7,
+      "middle": 13,
+      "long": 21
+    },
+    "source_counts": {
+      "Source1": 41
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9024390243902439,
+      "3": 0.0,
+      "4": 0.0975609756097561
+    },
+    "long_share": 0.5121951219512195,
+    "interval_quartiles_minutes": [
+      72.0,
+      125.41666412353516,
+      135.5
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekday|4": {
+    "state": "NJ",
+    "month": "2022-10",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 398,
+    "duration_n": 398,
+    "severity_counts": {
+      "1": 0,
+      "2": 390,
+      "3": 0,
+      "4": 8
+    },
+    "duration_counts": {
+      "short": 48,
+      "middle": 135,
+      "long": 215
+    },
+    "source_counts": {
+      "Source1": 398
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9798994974874372,
+      "3": 0.0,
+      "4": 0.020100502512562814
+    },
+    "long_share": 0.5402010050251256,
+    "interval_quartiles_minutes": [
+      93.33333587646484,
+      126.36666870117188,
+      156.51666641235352
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekday|8": {
+    "state": "NJ",
+    "month": "2022-10",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 312,
+    "duration_n": 311,
+    "severity_counts": {
+      "1": 0,
+      "2": 309,
+      "3": 0,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 54,
+      "middle": 122,
+      "long": 135
+    },
+    "source_counts": {
+      "Source1": 312
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9903846153846154,
+      "3": 0.0,
+      "4": 0.009615384615384616
+    },
+    "long_share": 0.4340836012861736,
+    "interval_quartiles_minutes": [
+      87.38333511352539,
+      110.23332977294922,
+      136.63333129882812
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekday|12": {
+    "state": "NJ",
+    "month": "2022-10",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 495,
+    "duration_n": 495,
+    "severity_counts": {
+      "1": 0,
+      "2": 491,
+      "3": 0,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 64,
+      "middle": 161,
+      "long": 270
+    },
+    "source_counts": {
+      "Source1": 495
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9919191919191919,
+      "3": 0.0,
+      "4": 0.00808080808080808
+    },
+    "long_share": 0.5454545454545454,
+    "interval_quartiles_minutes": [
+      92.04999923706055,
+      127.71666717529297,
+      180.56666564941406
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekday|16": {
+    "state": "NJ",
+    "month": "2022-10",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 378,
+    "duration_n": 378,
+    "severity_counts": {
+      "1": 0,
+      "2": 375,
+      "3": 0,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 40,
+      "middle": 163,
+      "long": 175
+    },
+    "source_counts": {
+      "Source1": 378
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9920634920634921,
+      "3": 0.0,
+      "4": 0.007936507936507936
+    },
+    "long_share": 0.46296296296296297,
+    "interval_quartiles_minutes": [
+      91.1541690826416,
+      115.45000076293945,
+      134.18750381469727
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekday|20": {
+    "state": "NJ",
+    "month": "2022-10",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 125,
+    "duration_n": 125,
+    "severity_counts": {
+      "1": 0,
+      "2": 119,
+      "3": 0,
+      "4": 6
+    },
+    "duration_counts": {
+      "short": 22,
+      "middle": 48,
+      "long": 55
+    },
+    "source_counts": {
+      "Source1": 125
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.952,
+      "3": 0.0,
+      "4": 0.048
+    },
+    "long_share": 0.44,
+    "interval_quartiles_minutes": [
+      84.1500015258789,
+      108.93333435058594,
+      130.64999389648438
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekend|0": {
+    "state": "NJ",
+    "month": "2022-10",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 62,
+    "duration_n": 62,
+    "severity_counts": {
+      "1": 0,
+      "2": 62,
+      "3": 0,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 19,
+      "middle": 20,
+      "long": 23
+    },
+    "source_counts": {
+      "Source1": 62
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 1.0,
+      "3": 0.0,
+      "4": 0.0
+    },
+    "long_share": 0.3709677419354839,
+    "interval_quartiles_minutes": [
+      44.0,
+      100.13333129882812,
+      131.13750457763672
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekend|4": {
+    "state": "NJ",
+    "month": "2022-10",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 68,
+    "duration_n": 68,
+    "severity_counts": {
+      "1": 0,
+      "2": 68,
+      "3": 0,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 18,
+      "middle": 19,
+      "long": 31
+    },
+    "source_counts": {
+      "Source1": 68
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 1.0,
+      "3": 0.0,
+      "4": 0.0
+    },
+    "long_share": 0.45588235294117646,
+    "interval_quartiles_minutes": [
+      56.0,
+      105.18333435058594,
+      133.39166641235352
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekend|8": {
+    "state": "NJ",
+    "month": "2022-10",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 133,
+    "duration_n": 133,
+    "severity_counts": {
+      "1": 0,
+      "2": 130,
+      "3": 0,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 18,
+      "middle": 54,
+      "long": 61
+    },
+    "source_counts": {
+      "Source1": 133
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9774436090225563,
+      "3": 0.0,
+      "4": 0.022556390977443608
+    },
+    "long_share": 0.45864661654135336,
+    "interval_quartiles_minutes": [
+      85.25,
+      112.23332977294922,
+      139.3333282470703
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekend|12": {
+    "state": "NJ",
+    "month": "2022-10",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 162,
+    "duration_n": 162,
+    "severity_counts": {
+      "1": 0,
+      "2": 162,
+      "3": 0,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 26,
+      "middle": 68,
+      "long": 68
+    },
+    "source_counts": {
+      "Source1": 162
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 1.0,
+      "3": 0.0,
+      "4": 0.0
+    },
+    "long_share": 0.41975308641975306,
+    "interval_quartiles_minutes": [
+      83.9000015258789,
+      105.09166717529297,
+      134.00833129882812
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekend|16": {
+    "state": "NJ",
+    "month": "2022-10",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 154,
+    "duration_n": 154,
+    "severity_counts": {
+      "1": 0,
+      "2": 154,
+      "3": 0,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 28,
+      "middle": 58,
+      "long": 68
+    },
+    "source_counts": {
+      "Source1": 154
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 1.0,
+      "3": 0.0,
+      "4": 0.0
+    },
+    "long_share": 0.44155844155844154,
+    "interval_quartiles_minutes": [
+      83.97916793823242,
+      107.45833587646484,
+      134.43333435058594
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekend|20": {
+    "state": "NJ",
+    "month": "2022-10",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 95,
+    "duration_n": 95,
+    "severity_counts": {
+      "1": 0,
+      "2": 91,
+      "3": 0,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 16,
+      "middle": 45,
+      "long": 34
+    },
+    "source_counts": {
+      "Source1": 95
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9578947368421052,
+      "3": 0.0,
+      "4": 0.042105263157894736
+    },
+    "long_share": 0.35789473684210527,
+    "interval_quartiles_minutes": [
+      85.16666412353516,
+      106.41666412353516,
+      129.875
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekday|0": {
+    "state": "NJ",
+    "month": "2022-11",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 47,
+    "duration_n": 47,
+    "severity_counts": {
+      "1": 0,
+      "2": 46,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 5,
+      "middle": 14,
+      "long": 28
+    },
+    "source_counts": {
+      "Source1": 47
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9787234042553191,
+      "3": 0.0,
+      "4": 0.02127659574468085
+    },
+    "long_share": 0.5957446808510638,
+    "interval_quartiles_minutes": [
+      97.41666793823242,
+      125.66666412353516,
+      134.53333282470703
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekday|4": {
+    "state": "NJ",
+    "month": "2022-11",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 222,
+    "duration_n": 222,
+    "severity_counts": {
+      "1": 0,
+      "2": 218,
+      "3": 0,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 27,
+      "middle": 67,
+      "long": 128
+    },
+    "source_counts": {
+      "Source1": 222
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9819819819819819,
+      "3": 0.0,
+      "4": 0.018018018018018018
+    },
+    "long_share": 0.5765765765765766,
+    "interval_quartiles_minutes": [
+      88.04583168029785,
+      127.85833358764648,
+      140.9499969482422
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekday|8": {
+    "state": "NJ",
+    "month": "2022-11",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 219,
+    "duration_n": 219,
+    "severity_counts": {
+      "1": 0,
+      "2": 215,
+      "3": 0,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 38,
+      "middle": 80,
+      "long": 101
+    },
+    "source_counts": {
+      "Source1": 219
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9817351598173516,
+      "3": 0.0,
+      "4": 0.0182648401826484
+    },
+    "long_share": 0.4611872146118721,
+    "interval_quartiles_minutes": [
+      83.19166564941406,
+      108.53333282470703,
+      131.89999389648438
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekday|12": {
+    "state": "NJ",
+    "month": "2022-11",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 464,
+    "duration_n": 464,
+    "severity_counts": {
+      "1": 0,
+      "2": 456,
+      "3": 0,
+      "4": 8
+    },
+    "duration_counts": {
+      "short": 63,
+      "middle": 116,
+      "long": 285
+    },
+    "source_counts": {
+      "Source1": 464
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9827586206896551,
+      "3": 0.0,
+      "4": 0.017241379310344827
+    },
+    "long_share": 0.6142241379310345,
+    "interval_quartiles_minutes": [
+      88.11249732971191,
+      130.24166870117188,
+      151.8874969482422
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekday|16": {
+    "state": "NJ",
+    "month": "2022-11",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 375,
+    "duration_n": 375,
+    "severity_counts": {
+      "1": 0,
+      "2": 367,
+      "3": 0,
+      "4": 8
+    },
+    "duration_counts": {
+      "short": 60,
+      "middle": 124,
+      "long": 191
+    },
+    "source_counts": {
+      "Source1": 375
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9786666666666667,
+      "3": 0.0,
+      "4": 0.021333333333333333
+    },
+    "long_share": 0.5093333333333333,
+    "interval_quartiles_minutes": [
+      80.43333053588867,
+      121.71666717529297,
+      134.1500015258789
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekday|20": {
+    "state": "NJ",
+    "month": "2022-11",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 80,
+    "duration_n": 80,
+    "severity_counts": {
+      "1": 0,
+      "2": 74,
+      "3": 0,
+      "4": 6
+    },
+    "duration_counts": {
+      "short": 14,
+      "middle": 23,
+      "long": 43
+    },
+    "source_counts": {
+      "Source1": 80
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.925,
+      "3": 0.0,
+      "4": 0.075
+    },
+    "long_share": 0.5375,
+    "interval_quartiles_minutes": [
+      98.2750015258789,
+      127.64999771118164,
+      133.27916717529297
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekend|0": {
+    "state": "NJ",
+    "month": "2022-11",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 21,
+    "duration_n": 21,
+    "severity_counts": {
+      "1": 0,
+      "2": 21,
+      "3": 0,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 3,
+      "middle": 8,
+      "long": 10
+    },
+    "source_counts": {
+      "Source1": 21
+    },
+    "severity_shares": null,
+    "long_share": null,
+    "interval_quartiles_minutes": null,
+    "support": {
+      "severity": "low",
+      "duration": "low"
+    }
+  },
+  "2022-11|weekend|4": {
+    "state": "NJ",
+    "month": "2022-11",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 25,
+    "duration_n": 25,
+    "severity_counts": {
+      "1": 0,
+      "2": 24,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 3,
+      "middle": 8,
+      "long": 14
+    },
+    "source_counts": {
+      "Source1": 25
+    },
+    "severity_shares": null,
+    "long_share": null,
+    "interval_quartiles_minutes": null,
+    "support": {
+      "severity": "low",
+      "duration": "low"
+    }
+  },
+  "2022-11|weekend|8": {
+    "state": "NJ",
+    "month": "2022-11",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 37,
+    "duration_n": 37,
+    "severity_counts": {
+      "1": 0,
+      "2": 36,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 8,
+      "middle": 5,
+      "long": 24
+    },
+    "source_counts": {
+      "Source1": 37
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.972972972972973,
+      "3": 0.0,
+      "4": 0.02702702702702703
+    },
+    "long_share": 0.6486486486486487,
+    "interval_quartiles_minutes": [
+      82.21666717529297,
+      129.6666717529297,
+      285.6833190917969
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekend|12": {
+    "state": "NJ",
+    "month": "2022-11",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 79,
+    "duration_n": 79,
+    "severity_counts": {
+      "1": 0,
+      "2": 78,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 19,
+      "middle": 27,
+      "long": 33
+    },
+    "source_counts": {
+      "Source1": 79
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9873417721518988,
+      "3": 0.0,
+      "4": 0.012658227848101266
+    },
+    "long_share": 0.4177215189873418,
+    "interval_quartiles_minutes": [
+      63.18333435058594,
+      103.94999694824219,
+      130.8499984741211
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekend|16": {
+    "state": "NJ",
+    "month": "2022-11",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 61,
+    "duration_n": 61,
+    "severity_counts": {
+      "1": 0,
+      "2": 59,
+      "3": 0,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 12,
+      "middle": 18,
+      "long": 31
+    },
+    "source_counts": {
+      "Source1": 61
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9672131147540983,
+      "3": 0.0,
+      "4": 0.03278688524590164
+    },
+    "long_share": 0.5081967213114754,
+    "interval_quartiles_minutes": [
+      75.38333129882812,
+      124.46666717529297,
+      131.61666870117188
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekend|20": {
+    "state": "NJ",
+    "month": "2022-11",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 39,
+    "duration_n": 36,
+    "severity_counts": {
+      "1": 0,
+      "2": 38,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 8,
+      "middle": 9,
+      "long": 19
+    },
+    "source_counts": {
+      "Source1": 39
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9743589743589743,
+      "3": 0.0,
+      "4": 0.02564102564102564
+    },
+    "long_share": 0.5277777777777778,
+    "interval_quartiles_minutes": [
+      77.13750076293945,
+      125.04166412353516,
+      130.8083381652832
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekday|0": {
+    "state": "NJ",
+    "month": "2022-12",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 85,
+    "duration_n": 85,
+    "severity_counts": {
+      "1": 0,
+      "2": 80,
+      "3": 0,
+      "4": 5
+    },
+    "duration_counts": {
+      "short": 16,
+      "middle": 32,
+      "long": 37
+    },
+    "source_counts": {
+      "Source1": 85
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9411764705882353,
+      "3": 0.0,
+      "4": 0.058823529411764705
+    },
+    "long_share": 0.43529411764705883,
+    "interval_quartiles_minutes": [
+      82.0,
+      105.33333587646484,
+      132.31666564941406
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekday|4": {
+    "state": "NJ",
+    "month": "2022-12",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 299,
+    "duration_n": 299,
+    "severity_counts": {
+      "1": 0,
+      "2": 295,
+      "3": 0,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 50,
+      "middle": 93,
+      "long": 156
+    },
+    "source_counts": {
+      "Source1": 299
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9866220735785953,
+      "3": 0.0,
+      "4": 0.013377926421404682
+    },
+    "long_share": 0.5217391304347826,
+    "interval_quartiles_minutes": [
+      83.05833435058594,
+      124.88333129882812,
+      140.95000457763672
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekday|8": {
+    "state": "NJ",
+    "month": "2022-12",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 263,
+    "duration_n": 263,
+    "severity_counts": {
+      "1": 0,
+      "2": 258,
+      "3": 0,
+      "4": 5
+    },
+    "duration_counts": {
+      "short": 42,
+      "middle": 95,
+      "long": 126
+    },
+    "source_counts": {
+      "Source1": 263
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9809885931558935,
+      "3": 0.0,
+      "4": 0.019011406844106463
+    },
+    "long_share": 0.4790874524714829,
+    "interval_quartiles_minutes": [
+      82.89166641235352,
+      110.68333435058594,
+      132.50833129882812
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekday|12": {
+    "state": "NJ",
+    "month": "2022-12",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 487,
+    "duration_n": 487,
+    "severity_counts": {
+      "1": 0,
+      "2": 483,
+      "3": 0,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 80,
+      "middle": 125,
+      "long": 282
+    },
+    "source_counts": {
+      "Source1": 487
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9917864476386037,
+      "3": 0.0,
+      "4": 0.008213552361396304
+    },
+    "long_share": 0.5790554414784395,
+    "interval_quartiles_minutes": [
+      83.61666870117188,
+      128.63333129882812,
+      160.84166717529297
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekday|16": {
+    "state": "NJ",
+    "month": "2022-12",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 547,
+    "duration_n": 547,
+    "severity_counts": {
+      "1": 0,
+      "2": 531,
+      "3": 0,
+      "4": 16
+    },
+    "duration_counts": {
+      "short": 85,
+      "middle": 173,
+      "long": 289
+    },
+    "source_counts": {
+      "Source1": 547
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9707495429616088,
+      "3": 0.0,
+      "4": 0.029250457038391225
+    },
+    "long_share": 0.5283363802559415,
+    "interval_quartiles_minutes": [
+      85.53333282470703,
+      125.96666717529297,
+      135.06666564941406
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekday|20": {
+    "state": "NJ",
+    "month": "2022-12",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 109,
+    "duration_n": 109,
+    "severity_counts": {
+      "1": 0,
+      "2": 107,
+      "3": 0,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 10,
+      "middle": 47,
+      "long": 52
+    },
+    "source_counts": {
+      "Source1": 109
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.981651376146789,
+      "3": 0.0,
+      "4": 0.01834862385321101
+    },
+    "long_share": 0.47706422018348627,
+    "interval_quartiles_minutes": [
+      87.4000015258789,
+      117.0,
+      131.64999389648438
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekend|0": {
+    "state": "NJ",
+    "month": "2022-12",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 46,
+    "duration_n": 46,
+    "severity_counts": {
+      "1": 0,
+      "2": 45,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 8,
+      "middle": 22,
+      "long": 16
+    },
+    "source_counts": {
+      "Source1": 46
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9782608695652174,
+      "3": 0.0,
+      "4": 0.021739130434782608
+    },
+    "long_share": 0.34782608695652173,
+    "interval_quartiles_minutes": [
+      83.91666412353516,
+      98.98333358764648,
+      128.27916717529297
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekend|4": {
+    "state": "NJ",
+    "month": "2022-12",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 39,
+    "duration_n": 39,
+    "severity_counts": {
+      "1": 0,
+      "2": 38,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 12,
+      "middle": 13,
+      "long": 14
+    },
+    "source_counts": {
+      "Source1": 39
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9743589743589743,
+      "3": 0.0,
+      "4": 0.02564102564102564
+    },
+    "long_share": 0.358974358974359,
+    "interval_quartiles_minutes": [
+      26.5,
+      92.4000015258789,
+      128.77499389648438
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekend|8": {
+    "state": "NJ",
+    "month": "2022-12",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 42,
+    "duration_n": 42,
+    "severity_counts": {
+      "1": 0,
+      "2": 40,
+      "3": 0,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 8,
+      "middle": 17,
+      "long": 17
+    },
+    "source_counts": {
+      "Source1": 42
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9523809523809523,
+      "3": 0.0,
+      "4": 0.047619047619047616
+    },
+    "long_share": 0.40476190476190477,
+    "interval_quartiles_minutes": [
+      76.625,
+      99.29166793823242,
+      128.9000015258789
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekend|12": {
+    "state": "NJ",
+    "month": "2022-12",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 138,
+    "duration_n": 138,
+    "severity_counts": {
+      "1": 0,
+      "2": 136,
+      "3": 0,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 29,
+      "middle": 43,
+      "long": 66
+    },
+    "source_counts": {
+      "Source1": 138
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9855072463768116,
+      "3": 0.0,
+      "4": 0.014492753623188406
+    },
+    "long_share": 0.4782608695652174,
+    "interval_quartiles_minutes": [
+      78.82916450500488,
+      110.25,
+      132.7833366394043
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekend|16": {
+    "state": "NJ",
+    "month": "2022-12",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 119,
+    "duration_n": 119,
+    "severity_counts": {
+      "1": 0,
+      "2": 116,
+      "3": 0,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 27,
+      "middle": 47,
+      "long": 45
+    },
+    "source_counts": {
+      "Source1": 119
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9747899159663865,
+      "3": 0.0,
+      "4": 0.025210084033613446
+    },
+    "long_share": 0.37815126050420167,
+    "interval_quartiles_minutes": [
+      65.8499984741211,
+      95.38333129882812,
+      130.81666564941406
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekend|20": {
+    "state": "NJ",
+    "month": "2022-12",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 51,
+    "duration_n": 51,
+    "severity_counts": {
+      "1": 0,
+      "2": 48,
+      "3": 0,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 11,
+      "middle": 16,
+      "long": 24
+    },
+    "source_counts": {
+      "Source1": 51
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9411764705882353,
+      "3": 0.0,
+      "4": 0.058823529411764705
+    },
+    "long_share": 0.47058823529411764,
+    "interval_quartiles_minutes": [
+      82.45000076293945,
+      101.66666412353516,
+      130.0
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekday|0": {
+    "state": "NJ",
+    "month": "2023-01",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 69,
+    "duration_n": 68,
+    "severity_counts": {
+      "1": 0,
+      "2": 67,
+      "3": 0,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 12,
+      "middle": 26,
+      "long": 30
+    },
+    "source_counts": {
+      "Source1": 69
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9710144927536232,
+      "3": 0.0,
+      "4": 0.028985507246376812
+    },
+    "long_share": 0.4411764705882353,
+    "interval_quartiles_minutes": [
+      87.29999923706055,
+      114.11666870117188,
+      132.14167022705078
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekday|4": {
+    "state": "NJ",
+    "month": "2023-01",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 284,
+    "duration_n": 284,
+    "severity_counts": {
+      "1": 0,
+      "2": 273,
+      "3": 0,
+      "4": 11
+    },
+    "duration_counts": {
+      "short": 41,
+      "middle": 104,
+      "long": 139
+    },
+    "source_counts": {
+      "Source1": 284
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9612676056338029,
+      "3": 0.0,
+      "4": 0.03873239436619718
+    },
+    "long_share": 0.4894366197183099,
+    "interval_quartiles_minutes": [
+      83.42916488647461,
+      114.41666412353516,
+      132.9791717529297
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekday|8": {
+    "state": "NJ",
+    "month": "2023-01",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 200,
+    "duration_n": 200,
+    "severity_counts": {
+      "1": 0,
+      "2": 197,
+      "3": 0,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 41,
+      "middle": 58,
+      "long": 101
+    },
+    "source_counts": {
+      "Source1": 200
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.985,
+      "3": 0.0,
+      "4": 0.015
+    },
+    "long_share": 0.505,
+    "interval_quartiles_minutes": [
+      80.9333324432373,
+      125.2750015258789,
+      131.8375015258789
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekday|12": {
+    "state": "NJ",
+    "month": "2023-01",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 310,
+    "duration_n": 310,
+    "severity_counts": {
+      "1": 0,
+      "2": 303,
+      "3": 0,
+      "4": 7
+    },
+    "duration_counts": {
+      "short": 55,
+      "middle": 102,
+      "long": 153
+    },
+    "source_counts": {
+      "Source1": 310
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9774193548387097,
+      "3": 0.0,
+      "4": 0.02258064516129032
+    },
+    "long_share": 0.4935483870967742,
+    "interval_quartiles_minutes": [
+      82.1500015258789,
+      119.26666641235352,
+      134.49583435058594
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekday|16": {
+    "state": "NJ",
+    "month": "2023-01",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 307,
+    "duration_n": 307,
+    "severity_counts": {
+      "1": 0,
+      "2": 303,
+      "3": 0,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 52,
+      "middle": 98,
+      "long": 157
+    },
+    "source_counts": {
+      "Source1": 307
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9869706840390879,
+      "3": 0.0,
+      "4": 0.013029315960912053
+    },
+    "long_share": 0.511400651465798,
+    "interval_quartiles_minutes": [
+      79.98333358764648,
+      125.3499984741211,
+      131.39167022705078
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekday|20": {
+    "state": "NJ",
+    "month": "2023-01",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 108,
+    "duration_n": 108,
+    "severity_counts": {
+      "1": 0,
+      "2": 106,
+      "3": 0,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 17,
+      "middle": 33,
+      "long": 58
+    },
+    "source_counts": {
+      "Source1": 108
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9814814814814815,
+      "3": 0.0,
+      "4": 0.018518518518518517
+    },
+    "long_share": 0.5370370370370371,
+    "interval_quartiles_minutes": [
+      81.32499885559082,
+      125.41666793823242,
+      131.39166641235352
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekend|0": {
+    "state": "NJ",
+    "month": "2023-01",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 48,
+    "duration_n": 48,
+    "severity_counts": {
+      "1": 0,
+      "2": 48,
+      "3": 0,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 8,
+      "middle": 18,
+      "long": 22
+    },
+    "source_counts": {
+      "Source1": 48
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 1.0,
+      "3": 0.0,
+      "4": 0.0
+    },
+    "long_share": 0.4583333333333333,
+    "interval_quartiles_minutes": [
+      82.46666717529297,
+      103.83333206176758,
+      130.83333206176758
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekend|4": {
+    "state": "NJ",
+    "month": "2023-01",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 23,
+    "duration_n": 23,
+    "severity_counts": {
+      "1": 0,
+      "2": 22,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 1,
+      "middle": 6,
+      "long": 16
+    },
+    "source_counts": {
+      "Source1": 23
+    },
+    "severity_shares": null,
+    "long_share": null,
+    "interval_quartiles_minutes": null,
+    "support": {
+      "severity": "low",
+      "duration": "low"
+    }
+  },
+  "2023-01|weekend|8": {
+    "state": "NJ",
+    "month": "2023-01",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 21,
+    "duration_n": 21,
+    "severity_counts": {
+      "1": 0,
+      "2": 21,
+      "3": 0,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 5,
+      "middle": 10,
+      "long": 6
+    },
+    "source_counts": {
+      "Source1": 21
+    },
+    "severity_shares": null,
+    "long_share": null,
+    "interval_quartiles_minutes": null,
+    "support": {
+      "severity": "low",
+      "duration": "low"
+    }
+  },
+  "2023-01|weekend|12": {
+    "state": "NJ",
+    "month": "2023-01",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 68,
+    "duration_n": 68,
+    "severity_counts": {
+      "1": 0,
+      "2": 68,
+      "3": 0,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 14,
+      "middle": 27,
+      "long": 27
+    },
+    "source_counts": {
+      "Source1": 68
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 1.0,
+      "3": 0.0,
+      "4": 0.0
+    },
+    "long_share": 0.39705882352941174,
+    "interval_quartiles_minutes": [
+      70.375,
+      98.95000076293945,
+      130.01250457763672
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekend|16": {
+    "state": "NJ",
+    "month": "2023-01",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 41,
+    "duration_n": 41,
+    "severity_counts": {
+      "1": 0,
+      "2": 40,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 12,
+      "middle": 11,
+      "long": 18
+    },
+    "source_counts": {
+      "Source1": 41
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.975609756097561,
+      "3": 0.0,
+      "4": 0.024390243902439025
+    },
+    "long_share": 0.43902439024390244,
+    "interval_quartiles_minutes": [
+      50.0,
+      97.80000305175781,
+      130.86666870117188
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekend|20": {
+    "state": "NJ",
+    "month": "2023-01",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 41,
+    "duration_n": 41,
+    "severity_counts": {
+      "1": 0,
+      "2": 40,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 10,
+      "middle": 11,
+      "long": 20
+    },
+    "source_counts": {
+      "Source1": 41
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.975609756097561,
+      "3": 0.0,
+      "4": 0.024390243902439025
+    },
+    "long_share": 0.4878048780487805,
+    "interval_quartiles_minutes": [
+      60.5,
+      118.43333435058594,
+      132.71665954589844
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-02|weekday|0": {
+    "state": "NJ",
+    "month": "2023-02",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 50,
+    "duration_n": 50,
+    "severity_counts": {
+      "1": 0,
+      "2": 50,
+      "3": 0,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 4,
+      "middle": 4,
+      "long": 42
+    },
+    "source_counts": {
+      "Source1": 50
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 1.0,
+      "3": 0.0,
+      "4": 0.0
+    },
+    "long_share": 0.84,
+    "interval_quartiles_minutes": [
+      128.56249618530273,
+      132.00833129882812,
+      154.7624969482422
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-02|weekday|4": {
+    "state": "NJ",
+    "month": "2023-02",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 237,
+    "duration_n": 237,
+    "severity_counts": {
+      "1": 0,
+      "2": 236,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 43,
+      "middle": 26,
+      "long": 168
+    },
+    "source_counts": {
+      "Source1": 237
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9957805907172996,
+      "3": 0.0,
+      "4": 0.004219409282700422
+    },
+    "long_share": 0.7088607594936709,
+    "interval_quartiles_minutes": [
+      89.0,
+      130.76666259765625,
+      155.86666870117188
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-02|weekday|8": {
+    "state": "NJ",
+    "month": "2023-02",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 194,
+    "duration_n": 194,
+    "severity_counts": {
+      "1": 0,
+      "2": 190,
+      "3": 0,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 32,
+      "middle": 21,
+      "long": 141
+    },
+    "source_counts": {
+      "Source1": 194
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.979381443298969,
+      "3": 0.0,
+      "4": 0.020618556701030927
+    },
+    "long_share": 0.7268041237113402,
+    "interval_quartiles_minutes": [
+      96.25,
+      129.8000030517578,
+      137.48749542236328
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-02|weekday|12": {
+    "state": "NJ",
+    "month": "2023-02",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 278,
+    "duration_n": 277,
+    "severity_counts": {
+      "1": 0,
+      "2": 275,
+      "3": 0,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 46,
+      "middle": 26,
+      "long": 205
+    },
+    "source_counts": {
+      "Source1": 278
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9892086330935251,
+      "3": 0.0,
+      "4": 0.01079136690647482
+    },
+    "long_share": 0.740072202166065,
+    "interval_quartiles_minutes": [
+      103.31666564941406,
+      130.78334045410156,
+      151.88333129882812
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-02|weekday|16": {
+    "state": "NJ",
+    "month": "2023-02",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 279,
+    "duration_n": 279,
+    "severity_counts": {
+      "1": 0,
+      "2": 273,
+      "3": 0,
+      "4": 6
+    },
+    "duration_counts": {
+      "short": 47,
+      "middle": 24,
+      "long": 208
+    },
+    "source_counts": {
+      "Source1": 279
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.978494623655914,
+      "3": 0.0,
+      "4": 0.021505376344086023
+    },
+    "long_share": 0.7455197132616488,
+    "interval_quartiles_minutes": [
+      102.41666412353516,
+      130.28334045410156,
+      137.625
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-02|weekday|20": {
+    "state": "NJ",
+    "month": "2023-02",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 96,
+    "duration_n": 96,
+    "severity_counts": {
+      "1": 0,
+      "2": 93,
+      "3": 0,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 10,
+      "middle": 6,
+      "long": 80
+    },
+    "source_counts": {
+      "Source1": 96
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.96875,
+      "3": 0.0,
+      "4": 0.03125
+    },
+    "long_share": 0.8333333333333334,
+    "interval_quartiles_minutes": [
+      127.66666412353516,
+      131.85833740234375,
+      164.17499923706055
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-02|weekend|0": {
+    "state": "NJ",
+    "month": "2023-02",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 20,
+    "duration_n": 20,
+    "severity_counts": {
+      "1": 0,
+      "2": 20,
+      "3": 0,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 4,
+      "middle": 0,
+      "long": 16
+    },
+    "source_counts": {
+      "Source1": 20
+    },
+    "severity_shares": null,
+    "long_share": null,
+    "interval_quartiles_minutes": null,
+    "support": {
+      "severity": "low",
+      "duration": "low"
+    }
+  },
+  "2023-02|weekend|4": {
+    "state": "NJ",
+    "month": "2023-02",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 7,
+    "duration_n": 7,
+    "severity_counts": {
+      "1": 0,
+      "2": 7,
+      "3": 0,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 1,
+      "middle": 0,
+      "long": 6
+    },
+    "source_counts": {
+      "Source1": 7
+    },
+    "severity_shares": null,
+    "long_share": null,
+    "interval_quartiles_minutes": null,
+    "support": {
+      "severity": "low",
+      "duration": "low"
+    }
+  },
+  "2023-02|weekend|8": {
+    "state": "NJ",
+    "month": "2023-02",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 13,
+    "duration_n": 13,
+    "severity_counts": {
+      "1": 0,
+      "2": 12,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 3,
+      "middle": 0,
+      "long": 10
+    },
+    "source_counts": {
+      "Source1": 13
+    },
+    "severity_shares": null,
+    "long_share": null,
+    "interval_quartiles_minutes": null,
+    "support": {
+      "severity": "low",
+      "duration": "low"
+    }
+  },
+  "2023-02|weekend|12": {
+    "state": "NJ",
+    "month": "2023-02",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 22,
+    "duration_n": 22,
+    "severity_counts": {
+      "1": 0,
+      "2": 21,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 4,
+      "middle": 4,
+      "long": 14
+    },
+    "source_counts": {
+      "Source1": 22
+    },
+    "severity_shares": null,
+    "long_share": null,
+    "interval_quartiles_minutes": null,
+    "support": {
+      "severity": "low",
+      "duration": "low"
+    }
+  },
+  "2023-02|weekend|16": {
+    "state": "NJ",
+    "month": "2023-02",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 28,
+    "duration_n": 28,
+    "severity_counts": {
+      "1": 0,
+      "2": 27,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 4,
+      "middle": 2,
+      "long": 22
+    },
+    "source_counts": {
+      "Source1": 28
+    },
+    "severity_shares": null,
+    "long_share": null,
+    "interval_quartiles_minutes": null,
+    "support": {
+      "severity": "low",
+      "duration": "low"
+    }
+  },
+  "2023-02|weekend|20": {
+    "state": "NJ",
+    "month": "2023-02",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 24,
+    "duration_n": 24,
+    "severity_counts": {
+      "1": 0,
+      "2": 24,
+      "3": 0,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 6,
+      "middle": 0,
+      "long": 18
+    },
+    "source_counts": {
+      "Source1": 24
+    },
+    "severity_shares": null,
+    "long_share": null,
+    "interval_quartiles_minutes": null,
+    "support": {
+      "severity": "low",
+      "duration": "low"
+    }
+  },
+  "2023-03|weekday|0": {
+    "state": "NJ",
+    "month": "2023-03",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 15,
+    "duration_n": 15,
+    "severity_counts": {
+      "1": 0,
+      "2": 15,
+      "3": 0,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 0,
+      "middle": 0,
+      "long": 15
+    },
+    "source_counts": {
+      "Source1": 15
+    },
+    "severity_shares": null,
+    "long_share": null,
+    "interval_quartiles_minutes": null,
+    "support": {
+      "severity": "low",
+      "duration": "low"
+    }
+  },
+  "2023-03|weekday|4": {
+    "state": "NJ",
+    "month": "2023-03",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 104,
+    "duration_n": 104,
+    "severity_counts": {
+      "1": 0,
+      "2": 103,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 17,
+      "middle": 15,
+      "long": 72
+    },
+    "source_counts": {
+      "Source1": 104
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9903846153846154,
+      "3": 0.0,
+      "4": 0.009615384615384616
+    },
+    "long_share": 0.6923076923076923,
+    "interval_quartiles_minutes": [
+      92.62083053588867,
+      130.04166412353516,
+      142.54166793823242
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-03|weekday|8": {
+    "state": "NJ",
+    "month": "2023-03",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 139,
+    "duration_n": 139,
+    "severity_counts": {
+      "1": 0,
+      "2": 138,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 18,
+      "middle": 11,
+      "long": 110
+    },
+    "source_counts": {
+      "Source1": 139
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9928057553956835,
+      "3": 0.0,
+      "4": 0.007194244604316547
+    },
+    "long_share": 0.7913669064748201,
+    "interval_quartiles_minutes": [
+      126.24166488647461,
+      130.35000610351562,
+      146.0999984741211
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-03|weekday|12": {
+    "state": "NJ",
+    "month": "2023-03",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 125,
+    "duration_n": 125,
+    "severity_counts": {
+      "1": 0,
+      "2": 124,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 22,
+      "middle": 15,
+      "long": 88
+    },
+    "source_counts": {
+      "Source1": 125
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.992,
+      "3": 0.0,
+      "4": 0.008
+    },
+    "long_share": 0.704,
+    "interval_quartiles_minutes": [
+      103.53333282470703,
+      130.23333740234375,
+      139.96665954589844
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-03|weekday|16": {
+    "state": "NJ",
+    "month": "2023-03",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 139,
+    "duration_n": 139,
+    "severity_counts": {
+      "1": 0,
+      "2": 138,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 19,
+      "middle": 14,
+      "long": 106
+    },
+    "source_counts": {
+      "Source1": 139
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9928057553956835,
+      "3": 0.0,
+      "4": 0.007194244604316547
+    },
+    "long_share": 0.762589928057554,
+    "interval_quartiles_minutes": [
+      125.86666488647461,
+      130.64999389648438,
+      135.21666717529297
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-03|weekday|20": {
+    "state": "NJ",
+    "month": "2023-03",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 45,
+    "duration_n": 45,
+    "severity_counts": {
+      "1": 0,
+      "2": 43,
+      "3": 0,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 7,
+      "middle": 2,
+      "long": 36
+    },
+    "source_counts": {
+      "Source1": 45
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9555555555555556,
+      "3": 0.0,
+      "4": 0.044444444444444446
+    },
+    "long_share": 0.8,
+    "interval_quartiles_minutes": [
+      127.33333587646484,
+      129.6999969482422,
+      132.46665954589844
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-03|weekend|0": {
+    "state": "NJ",
+    "month": "2023-03",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 9,
+    "duration_n": 9,
+    "severity_counts": {
+      "1": 0,
+      "2": 8,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 0,
+      "middle": 0,
+      "long": 9
+    },
+    "source_counts": {
+      "Source1": 9
+    },
+    "severity_shares": null,
+    "long_share": null,
+    "interval_quartiles_minutes": null,
+    "support": {
+      "severity": "low",
+      "duration": "low"
+    }
+  },
+  "2023-03|weekend|4": {
+    "state": "NJ",
+    "month": "2023-03",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 5,
+    "duration_n": 5,
+    "severity_counts": {
+      "1": 0,
+      "2": 5,
+      "3": 0,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 0,
+      "middle": 0,
+      "long": 5
+    },
+    "source_counts": {
+      "Source1": 5
+    },
+    "severity_shares": null,
+    "long_share": null,
+    "interval_quartiles_minutes": null,
+    "support": {
+      "severity": "low",
+      "duration": "low"
+    }
+  },
+  "2023-03|weekend|8": {
+    "state": "NJ",
+    "month": "2023-03",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 9,
+    "duration_n": 9,
+    "severity_counts": {
+      "1": 0,
+      "2": 9,
+      "3": 0,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 1,
+      "middle": 1,
+      "long": 7
+    },
+    "source_counts": {
+      "Source1": 9
+    },
+    "severity_shares": null,
+    "long_share": null,
+    "interval_quartiles_minutes": null,
+    "support": {
+      "severity": "low",
+      "duration": "low"
+    }
+  },
+  "2023-03|weekend|12": {
+    "state": "NJ",
+    "month": "2023-03",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 39,
+    "duration_n": 39,
+    "severity_counts": {
+      "1": 0,
+      "2": 38,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 7,
+      "middle": 4,
+      "long": 28
+    },
+    "source_counts": {
+      "Source1": 39
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9743589743589743,
+      "3": 0.0,
+      "4": 0.02564102564102564
+    },
+    "long_share": 0.717948717948718,
+    "interval_quartiles_minutes": [
+      66.19999694824219,
+      129.18333435058594,
+      132.59166717529297
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-03|weekend|16": {
+    "state": "NJ",
+    "month": "2023-03",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 34,
+    "duration_n": 34,
+    "severity_counts": {
+      "1": 0,
+      "2": 33,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 6,
+      "middle": 4,
+      "long": 24
+    },
+    "source_counts": {
+      "Source1": 34
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9705882352941176,
+      "3": 0.0,
+      "4": 0.029411764705882353
+    },
+    "long_share": 0.7058823529411765,
+    "interval_quartiles_minutes": [
+      89.02083396911621,
+      128.625,
+      137.0124969482422
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-03|weekend|20": {
+    "state": "NJ",
+    "month": "2023-03",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 24,
+    "duration_n": 24,
+    "severity_counts": {
+      "1": 0,
+      "2": 23,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 5,
+      "middle": 0,
+      "long": 19
+    },
+    "source_counts": {
+      "Source1": 24
+    },
+    "severity_shares": null,
+    "long_share": null,
+    "interval_quartiles_minutes": null,
+    "support": {
+      "severity": "low",
+      "duration": "low"
+    }
+  }
+}

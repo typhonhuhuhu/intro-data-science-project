@@ -1,0 +1,6041 @@
+{
+  "2022-01|weekday|0": {
+    "state": "MD",
+    "month": "2022-01",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 55,
+    "duration_n": 54,
+    "severity_counts": {
+      "1": 0,
+      "2": 51,
+      "3": 0,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 12,
+      "middle": 20,
+      "long": 22
+    },
+    "source_counts": {
+      "Source1": 54,
+      "Source2": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9272727272727272,
+      "3": 0.0,
+      "4": 0.07272727272727272
+    },
+    "long_share": 0.4074074074074074,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      92.9000015258789,
+      122.07083129882812
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekday|4": {
+    "state": "MD",
+    "month": "2022-01",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 321,
+    "duration_n": 320,
+    "severity_counts": {
+      "1": 1,
+      "2": 273,
+      "3": 28,
+      "4": 19
+    },
+    "duration_counts": {
+      "short": 134,
+      "middle": 97,
+      "long": 89
+    },
+    "source_counts": {
+      "Source1": 195,
+      "Source2": 114,
+      "Source3": 12
+    },
+    "severity_shares": {
+      "1": 0.003115264797507788,
+      "2": 0.8504672897196262,
+      "3": 0.08722741433021806,
+      "4": 0.059190031152647975
+    },
+    "long_share": 0.278125,
+    "interval_quartiles_minutes": [
+      29.762499809265137,
+      75.05000305175781,
+      121.14583396911621
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekday|8": {
+    "state": "MD",
+    "month": "2022-01",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 414,
+    "duration_n": 414,
+    "severity_counts": {
+      "1": 0,
+      "2": 365,
+      "3": 19,
+      "4": 30
+    },
+    "duration_counts": {
+      "short": 106,
+      "middle": 142,
+      "long": 166
+    },
+    "source_counts": {
+      "Source1": 343,
+      "Source2": 67,
+      "Source3": 4
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8816425120772947,
+      "3": 0.04589371980676329,
+      "4": 0.07246376811594203
+    },
+    "long_share": 0.40096618357487923,
+    "interval_quartiles_minutes": [
+      59.804165840148926,
+      78.65833282470703,
+      122.62916564941406
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekday|12": {
+    "state": "MD",
+    "month": "2022-01",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 404,
+    "duration_n": 404,
+    "severity_counts": {
+      "1": 0,
+      "2": 362,
+      "3": 21,
+      "4": 21
+    },
+    "duration_counts": {
+      "short": 99,
+      "middle": 144,
+      "long": 161
+    },
+    "source_counts": {
+      "Source1": 370,
+      "Source2": 32,
+      "Source3": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8960396039603961,
+      "3": 0.05198019801980198,
+      "4": 0.05198019801980198
+    },
+    "long_share": 0.39851485148514854,
+    "interval_quartiles_minutes": [
+      61.76249980926514,
+      79.06666946411133,
+      124.49583053588867
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekday|16": {
+    "state": "MD",
+    "month": "2022-01",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 262,
+    "duration_n": 262,
+    "severity_counts": {
+      "1": 0,
+      "2": 237,
+      "3": 15,
+      "4": 10
+    },
+    "duration_counts": {
+      "short": 58,
+      "middle": 127,
+      "long": 77
+    },
+    "source_counts": {
+      "Source1": 237,
+      "Source2": 24,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9045801526717557,
+      "3": 0.05725190839694656,
+      "4": 0.03816793893129771
+    },
+    "long_share": 0.29389312977099236,
+    "interval_quartiles_minutes": [
+      67.125,
+      78.0,
+      121.50833320617676
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekday|20": {
+    "state": "MD",
+    "month": "2022-01",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 138,
+    "duration_n": 138,
+    "severity_counts": {
+      "1": 0,
+      "2": 114,
+      "3": 12,
+      "4": 12
+    },
+    "duration_counts": {
+      "short": 31,
+      "middle": 51,
+      "long": 56
+    },
+    "source_counts": {
+      "Source1": 123,
+      "Source2": 15
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8260869565217391,
+      "3": 0.08695652173913043,
+      "4": 0.08695652173913043
+    },
+    "long_share": 0.4057971014492754,
+    "interval_quartiles_minutes": [
+      69.07083320617676,
+      81.45000076293945,
+      122.45416641235352
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekend|0": {
+    "state": "MD",
+    "month": "2022-01",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 64,
+    "duration_n": 64,
+    "severity_counts": {
+      "1": 0,
+      "2": 62,
+      "3": 0,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 13,
+      "middle": 25,
+      "long": 26
+    },
+    "source_counts": {
+      "Source1": 64
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.96875,
+      "3": 0.0,
+      "4": 0.03125
+    },
+    "long_share": 0.40625,
+    "interval_quartiles_minutes": [
+      75.32500267028809,
+      84.25833129882812,
+      121.94166564941406
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekend|4": {
+    "state": "MD",
+    "month": "2022-01",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 72,
+    "duration_n": 72,
+    "severity_counts": {
+      "1": 0,
+      "2": 57,
+      "3": 0,
+      "4": 15
+    },
+    "duration_counts": {
+      "short": 3,
+      "middle": 31,
+      "long": 38
+    },
+    "source_counts": {
+      "Source1": 72
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.7916666666666666,
+      "3": 0.0,
+      "4": 0.20833333333333334
+    },
+    "long_share": 0.5277777777777778,
+    "interval_quartiles_minutes": [
+      77.40416526794434,
+      120.96666717529297,
+      121.98750114440918
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekend|8": {
+    "state": "MD",
+    "month": "2022-01",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 82,
+    "duration_n": 82,
+    "severity_counts": {
+      "1": 0,
+      "2": 70,
+      "3": 3,
+      "4": 9
+    },
+    "duration_counts": {
+      "short": 22,
+      "middle": 31,
+      "long": 29
+    },
+    "source_counts": {
+      "Source1": 74,
+      "Source2": 8
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8536585365853658,
+      "3": 0.036585365853658534,
+      "4": 0.10975609756097561
+    },
+    "long_share": 0.35365853658536583,
+    "interval_quartiles_minutes": [
+      57.89999961853027,
+      77.94999694824219,
+      121.56666564941406
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekend|12": {
+    "state": "MD",
+    "month": "2022-01",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 180,
+    "duration_n": 180,
+    "severity_counts": {
+      "1": 0,
+      "2": 158,
+      "3": 8,
+      "4": 14
+    },
+    "duration_counts": {
+      "short": 41,
+      "middle": 83,
+      "long": 56
+    },
+    "source_counts": {
+      "Source1": 168,
+      "Source2": 12
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8777777777777778,
+      "3": 0.044444444444444446,
+      "4": 0.07777777777777778
+    },
+    "long_share": 0.3111111111111111,
+    "interval_quartiles_minutes": [
+      65.625,
+      77.58333587646484,
+      121.64583206176758
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekend|16": {
+    "state": "MD",
+    "month": "2022-01",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 204,
+    "duration_n": 204,
+    "severity_counts": {
+      "1": 0,
+      "2": 194,
+      "3": 7,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 43,
+      "middle": 63,
+      "long": 98
+    },
+    "source_counts": {
+      "Source1": 195,
+      "Source2": 8,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9509803921568627,
+      "3": 0.03431372549019608,
+      "4": 0.014705882352941176
+    },
+    "long_share": 0.4803921568627451,
+    "interval_quartiles_minutes": [
+      75.03333282470703,
+      105.07500076293945,
+      123.47500038146973
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-01|weekend|20": {
+    "state": "MD",
+    "month": "2022-01",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 87,
+    "duration_n": 85,
+    "severity_counts": {
+      "1": 0,
+      "2": 73,
+      "3": 2,
+      "4": 12
+    },
+    "duration_counts": {
+      "short": 15,
+      "middle": 32,
+      "long": 38
+    },
+    "source_counts": {
+      "Source1": 83,
+      "Source2": 4
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8390804597701149,
+      "3": 0.022988505747126436,
+      "4": 0.13793103448275862
+    },
+    "long_share": 0.4470588235294118,
+    "interval_quartiles_minutes": [
+      75.0999984741211,
+      95.5,
+      122.03333282470703
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekday|0": {
+    "state": "MD",
+    "month": "2022-02",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 52,
+    "duration_n": 52,
+    "severity_counts": {
+      "1": 0,
+      "2": 48,
+      "3": 0,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 7,
+      "middle": 28,
+      "long": 17
+    },
+    "source_counts": {
+      "Source1": 51,
+      "Source2": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9230769230769231,
+      "3": 0.0,
+      "4": 0.07692307692307693
+    },
+    "long_share": 0.3269230769230769,
+    "interval_quartiles_minutes": [
+      76.4708366394043,
+      80.15833282470703,
+      121.52083396911621
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekday|4": {
+    "state": "MD",
+    "month": "2022-02",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 518,
+    "duration_n": 518,
+    "severity_counts": {
+      "1": 0,
+      "2": 455,
+      "3": 34,
+      "4": 29
+    },
+    "duration_counts": {
+      "short": 191,
+      "middle": 179,
+      "long": 148
+    },
+    "source_counts": {
+      "Source1": 350,
+      "Source2": 163,
+      "Source3": 5
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8783783783783784,
+      "3": 0.06563706563706563,
+      "4": 0.055984555984555984
+    },
+    "long_share": 0.2857142857142857,
+    "interval_quartiles_minutes": [
+      43.729166984558105,
+      76.98332977294922,
+      121.45833015441895
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekday|8": {
+    "state": "MD",
+    "month": "2022-02",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 388,
+    "duration_n": 388,
+    "severity_counts": {
+      "1": 0,
+      "2": 353,
+      "3": 12,
+      "4": 23
+    },
+    "duration_counts": {
+      "short": 121,
+      "middle": 150,
+      "long": 117
+    },
+    "source_counts": {
+      "Source1": 333,
+      "Source2": 55
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9097938144329897,
+      "3": 0.030927835051546393,
+      "4": 0.059278350515463915
+    },
+    "long_share": 0.3015463917525773,
+    "interval_quartiles_minutes": [
+      44.3583345413208,
+      77.98332977294922,
+      121.69583511352539
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekday|12": {
+    "state": "MD",
+    "month": "2022-02",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 449,
+    "duration_n": 449,
+    "severity_counts": {
+      "1": 0,
+      "2": 392,
+      "3": 44,
+      "4": 13
+    },
+    "duration_counts": {
+      "short": 108,
+      "middle": 171,
+      "long": 170
+    },
+    "source_counts": {
+      "Source1": 396,
+      "Source2": 51,
+      "Source3": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8730512249443207,
+      "3": 0.09799554565701558,
+      "4": 0.028953229398663696
+    },
+    "long_share": 0.37861915367483295,
+    "interval_quartiles_minutes": [
+      63.5,
+      78.69999694824219,
+      125.91666412353516
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekday|16": {
+    "state": "MD",
+    "month": "2022-02",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 493,
+    "duration_n": 493,
+    "severity_counts": {
+      "1": 0,
+      "2": 430,
+      "3": 43,
+      "4": 20
+    },
+    "duration_counts": {
+      "short": 140,
+      "middle": 198,
+      "long": 155
+    },
+    "source_counts": {
+      "Source1": 437,
+      "Source2": 55,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8722109533468559,
+      "3": 0.0872210953346856,
+      "4": 0.04056795131845842
+    },
+    "long_share": 0.3144016227180527,
+    "interval_quartiles_minutes": [
+      54.0,
+      78.01667022705078,
+      121.76667022705078
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekday|20": {
+    "state": "MD",
+    "month": "2022-02",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 139,
+    "duration_n": 139,
+    "severity_counts": {
+      "1": 0,
+      "2": 124,
+      "3": 7,
+      "4": 8
+    },
+    "duration_counts": {
+      "short": 46,
+      "middle": 46,
+      "long": 47
+    },
+    "source_counts": {
+      "Source1": 130,
+      "Source2": 9
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8920863309352518,
+      "3": 0.050359712230215826,
+      "4": 0.05755395683453238
+    },
+    "long_share": 0.3381294964028777,
+    "interval_quartiles_minutes": [
+      38.25,
+      77.01667022705078,
+      121.58333587646484
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekend|0": {
+    "state": "MD",
+    "month": "2022-02",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 59,
+    "duration_n": 59,
+    "severity_counts": {
+      "1": 0,
+      "2": 55,
+      "3": 0,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 13,
+      "middle": 19,
+      "long": 27
+    },
+    "source_counts": {
+      "Source1": 59
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9322033898305084,
+      "3": 0.0,
+      "4": 0.06779661016949153
+    },
+    "long_share": 0.4576271186440678,
+    "interval_quartiles_minutes": [
+      70.5,
+      97.5,
+      122.2750015258789
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekend|4": {
+    "state": "MD",
+    "month": "2022-02",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 33,
+    "duration_n": 33,
+    "severity_counts": {
+      "1": 0,
+      "2": 26,
+      "3": 3,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 7,
+      "middle": 9,
+      "long": 17
+    },
+    "source_counts": {
+      "Source1": 30,
+      "Source2": 3
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.7878787878787878,
+      "3": 0.09090909090909091,
+      "4": 0.12121212121212122
+    },
+    "long_share": 0.5151515151515151,
+    "interval_quartiles_minutes": [
+      75.11666870117188,
+      120.63333129882812,
+      122.76667022705078
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekend|8": {
+    "state": "MD",
+    "month": "2022-02",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 105,
+    "duration_n": 105,
+    "severity_counts": {
+      "1": 0,
+      "2": 89,
+      "3": 10,
+      "4": 6
+    },
+    "duration_counts": {
+      "short": 35,
+      "middle": 45,
+      "long": 25
+    },
+    "source_counts": {
+      "Source1": 89,
+      "Source2": 16
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8476190476190476,
+      "3": 0.09523809523809523,
+      "4": 0.05714285714285714
+    },
+    "long_share": 0.23809523809523808,
+    "interval_quartiles_minutes": [
+      43.38333511352539,
+      76.1500015258789,
+      114.58333587646484
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekend|12": {
+    "state": "MD",
+    "month": "2022-02",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 134,
+    "duration_n": 134,
+    "severity_counts": {
+      "1": 0,
+      "2": 116,
+      "3": 15,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 44,
+      "middle": 54,
+      "long": 36
+    },
+    "source_counts": {
+      "Source1": 114,
+      "Source2": 18,
+      "Source3": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8656716417910447,
+      "3": 0.11194029850746269,
+      "4": 0.022388059701492536
+    },
+    "long_share": 0.26865671641791045,
+    "interval_quartiles_minutes": [
+      43.85416603088379,
+      77.7750015258789,
+      120.79999923706055
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekend|16": {
+    "state": "MD",
+    "month": "2022-02",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 87,
+    "duration_n": 87,
+    "severity_counts": {
+      "1": 0,
+      "2": 82,
+      "3": 3,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 15,
+      "middle": 43,
+      "long": 29
+    },
+    "source_counts": {
+      "Source1": 83,
+      "Source2": 4
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9425287356321839,
+      "3": 0.034482758620689655,
+      "4": 0.022988505747126436
+    },
+    "long_share": 0.3333333333333333,
+    "interval_quartiles_minutes": [
+      75.0,
+      78.01667022705078,
+      121.89166641235352
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-02|weekend|20": {
+    "state": "MD",
+    "month": "2022-02",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 29,
+    "duration_n": 29,
+    "severity_counts": {
+      "1": 0,
+      "2": 23,
+      "3": 3,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 9,
+      "middle": 9,
+      "long": 11
+    },
+    "source_counts": {
+      "Source1": 25,
+      "Source2": 3,
+      "Source3": 1
+    },
+    "severity_shares": null,
+    "long_share": null,
+    "interval_quartiles_minutes": null,
+    "support": {
+      "severity": "low",
+      "duration": "low"
+    }
+  },
+  "2022-03|weekday|0": {
+    "state": "MD",
+    "month": "2022-03",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 44,
+    "duration_n": 44,
+    "severity_counts": {
+      "1": 0,
+      "2": 38,
+      "3": 1,
+      "4": 5
+    },
+    "duration_counts": {
+      "short": 7,
+      "middle": 19,
+      "long": 18
+    },
+    "source_counts": {
+      "Source1": 43,
+      "Source2": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8636363636363636,
+      "3": 0.022727272727272728,
+      "4": 0.11363636363636363
+    },
+    "long_share": 0.4090909090909091,
+    "interval_quartiles_minutes": [
+      76.45833587646484,
+      85.2750015258789,
+      122.17083168029785
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekday|4": {
+    "state": "MD",
+    "month": "2022-03",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 478,
+    "duration_n": 478,
+    "severity_counts": {
+      "1": 0,
+      "2": 442,
+      "3": 25,
+      "4": 11
+    },
+    "duration_counts": {
+      "short": 218,
+      "middle": 146,
+      "long": 114
+    },
+    "source_counts": {
+      "Source1": 313,
+      "Source2": 158,
+      "Source3": 7
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9246861924686193,
+      "3": 0.05230125523012552,
+      "4": 0.02301255230125523
+    },
+    "long_share": 0.2384937238493724,
+    "interval_quartiles_minutes": [
+      37.75,
+      75.01667022705078,
+      117.71666526794434
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekday|8": {
+    "state": "MD",
+    "month": "2022-03",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 375,
+    "duration_n": 374,
+    "severity_counts": {
+      "1": 1,
+      "2": 343,
+      "3": 19,
+      "4": 12
+    },
+    "duration_counts": {
+      "short": 127,
+      "middle": 150,
+      "long": 97
+    },
+    "source_counts": {
+      "Source1": 299,
+      "Source2": 69,
+      "Source3": 7
+    },
+    "severity_shares": {
+      "1": 0.0026666666666666666,
+      "2": 0.9146666666666666,
+      "3": 0.050666666666666665,
+      "4": 0.032
+    },
+    "long_share": 0.25935828877005346,
+    "interval_quartiles_minutes": [
+      43.191667556762695,
+      76.75833511352539,
+      120.9083309173584
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekday|12": {
+    "state": "MD",
+    "month": "2022-03",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 492,
+    "duration_n": 489,
+    "severity_counts": {
+      "1": 0,
+      "2": 452,
+      "3": 23,
+      "4": 17
+    },
+    "duration_counts": {
+      "short": 103,
+      "middle": 193,
+      "long": 193
+    },
+    "source_counts": {
+      "Source1": 462,
+      "Source2": 29,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9186991869918699,
+      "3": 0.046747967479674794,
+      "4": 0.034552845528455285
+    },
+    "long_share": 0.3946830265848671,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      80.0,
+      123.4000015258789
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekday|16": {
+    "state": "MD",
+    "month": "2022-03",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 383,
+    "duration_n": 383,
+    "severity_counts": {
+      "1": 0,
+      "2": 348,
+      "3": 26,
+      "4": 9
+    },
+    "duration_counts": {
+      "short": 119,
+      "middle": 163,
+      "long": 101
+    },
+    "source_counts": {
+      "Source1": 348,
+      "Source2": 32,
+      "Source3": 3
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9086161879895561,
+      "3": 0.06788511749347259,
+      "4": 0.02349869451697128
+    },
+    "long_share": 0.26370757180156656,
+    "interval_quartiles_minutes": [
+      44.25833320617676,
+      77.26667022705078,
+      121.375
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekday|20": {
+    "state": "MD",
+    "month": "2022-03",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 135,
+    "duration_n": 135,
+    "severity_counts": {
+      "1": 0,
+      "2": 122,
+      "3": 6,
+      "4": 7
+    },
+    "duration_counts": {
+      "short": 41,
+      "middle": 48,
+      "long": 46
+    },
+    "source_counts": {
+      "Source1": 123,
+      "Source2": 11,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9037037037037037,
+      "3": 0.044444444444444446,
+      "4": 0.05185185185185185
+    },
+    "long_share": 0.34074074074074073,
+    "interval_quartiles_minutes": [
+      44.99166679382324,
+      78.0,
+      121.80000305175781
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekend|0": {
+    "state": "MD",
+    "month": "2022-03",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 67,
+    "duration_n": 67,
+    "severity_counts": {
+      "1": 0,
+      "2": 62,
+      "3": 0,
+      "4": 5
+    },
+    "duration_counts": {
+      "short": 12,
+      "middle": 29,
+      "long": 26
+    },
+    "source_counts": {
+      "Source1": 67
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9253731343283582,
+      "3": 0.0,
+      "4": 0.07462686567164178
+    },
+    "long_share": 0.3880597014925373,
+    "interval_quartiles_minutes": [
+      76.01666641235352,
+      86.3499984741211,
+      122.2249984741211
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekend|4": {
+    "state": "MD",
+    "month": "2022-03",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 75,
+    "duration_n": 75,
+    "severity_counts": {
+      "1": 0,
+      "2": 66,
+      "3": 3,
+      "4": 6
+    },
+    "duration_counts": {
+      "short": 13,
+      "middle": 30,
+      "long": 32
+    },
+    "source_counts": {
+      "Source1": 72,
+      "Source2": 3
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.88,
+      "3": 0.04,
+      "4": 0.08
+    },
+    "long_share": 0.4266666666666667,
+    "interval_quartiles_minutes": [
+      76.09166717529297,
+      97.0,
+      122.30000305175781
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekend|8": {
+    "state": "MD",
+    "month": "2022-03",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 117,
+    "duration_n": 117,
+    "severity_counts": {
+      "1": 0,
+      "2": 98,
+      "3": 13,
+      "4": 6
+    },
+    "duration_counts": {
+      "short": 35,
+      "middle": 54,
+      "long": 28
+    },
+    "source_counts": {
+      "Source1": 98,
+      "Source2": 17,
+      "Source3": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8376068376068376,
+      "3": 0.1111111111111111,
+      "4": 0.05128205128205128
+    },
+    "long_share": 0.23931623931623933,
+    "interval_quartiles_minutes": [
+      54.5,
+      77.19999694824219,
+      101.0
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekend|12": {
+    "state": "MD",
+    "month": "2022-03",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 129,
+    "duration_n": 129,
+    "severity_counts": {
+      "1": 0,
+      "2": 114,
+      "3": 7,
+      "4": 8
+    },
+    "duration_counts": {
+      "short": 40,
+      "middle": 53,
+      "long": 36
+    },
+    "source_counts": {
+      "Source1": 117,
+      "Source2": 10,
+      "Source3": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8837209302325582,
+      "3": 0.05426356589147287,
+      "4": 0.06201550387596899
+    },
+    "long_share": 0.27906976744186046,
+    "interval_quartiles_minutes": [
+      53.099998474121094,
+      76.81666564941406,
+      121.71666717529297
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekend|16": {
+    "state": "MD",
+    "month": "2022-03",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 85,
+    "duration_n": 85,
+    "severity_counts": {
+      "1": 0,
+      "2": 80,
+      "3": 2,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 27,
+      "middle": 39,
+      "long": 19
+    },
+    "source_counts": {
+      "Source1": 79,
+      "Source2": 5,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9411764705882353,
+      "3": 0.023529411764705882,
+      "4": 0.03529411764705882
+    },
+    "long_share": 0.2235294117647059,
+    "interval_quartiles_minutes": [
+      36.53333282470703,
+      76.46666717529297,
+      113.5
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-03|weekend|20": {
+    "state": "MD",
+    "month": "2022-03",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 66,
+    "duration_n": 66,
+    "severity_counts": {
+      "1": 0,
+      "2": 57,
+      "3": 2,
+      "4": 7
+    },
+    "duration_counts": {
+      "short": 10,
+      "middle": 32,
+      "long": 24
+    },
+    "source_counts": {
+      "Source1": 64,
+      "Source2": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8636363636363636,
+      "3": 0.030303030303030304,
+      "4": 0.10606060606060606
+    },
+    "long_share": 0.36363636363636365,
+    "interval_quartiles_minutes": [
+      76.19999885559082,
+      80.85000228881836,
+      122.01666831970215
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekday|0": {
+    "state": "MD",
+    "month": "2022-04",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 97,
+    "duration_n": 97,
+    "severity_counts": {
+      "1": 0,
+      "2": 90,
+      "3": 0,
+      "4": 7
+    },
+    "duration_counts": {
+      "short": 13,
+      "middle": 39,
+      "long": 45
+    },
+    "source_counts": {
+      "Source1": 97
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9278350515463918,
+      "3": 0.0,
+      "4": 0.07216494845360824
+    },
+    "long_share": 0.4639175257731959,
+    "interval_quartiles_minutes": [
+      76.51667022705078,
+      99.0,
+      122.13333129882812
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekday|4": {
+    "state": "MD",
+    "month": "2022-04",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 483,
+    "duration_n": 483,
+    "severity_counts": {
+      "1": 5,
+      "2": 435,
+      "3": 22,
+      "4": 21
+    },
+    "duration_counts": {
+      "short": 156,
+      "middle": 184,
+      "long": 143
+    },
+    "source_counts": {
+      "Source1": 354,
+      "Source2": 116,
+      "Source3": 13
+    },
+    "severity_shares": {
+      "1": 0.010351966873706004,
+      "2": 0.9006211180124224,
+      "3": 0.045548654244306416,
+      "4": 0.043478260869565216
+    },
+    "long_share": 0.29606625258799174,
+    "interval_quartiles_minutes": [
+      42.61666679382324,
+      77.63333129882812,
+      121.60833358764648
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekday|8": {
+    "state": "MD",
+    "month": "2022-04",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 448,
+    "duration_n": 448,
+    "severity_counts": {
+      "1": 6,
+      "2": 396,
+      "3": 19,
+      "4": 27
+    },
+    "duration_counts": {
+      "short": 123,
+      "middle": 175,
+      "long": 150
+    },
+    "source_counts": {
+      "Source1": 386,
+      "Source2": 53,
+      "Source3": 9
+    },
+    "severity_shares": {
+      "1": 0.013392857142857142,
+      "2": 0.8839285714285714,
+      "3": 0.04241071428571429,
+      "4": 0.060267857142857144
+    },
+    "long_share": 0.33482142857142855,
+    "interval_quartiles_minutes": [
+      57.04999923706055,
+      77.76666641235352,
+      121.6875
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekday|12": {
+    "state": "MD",
+    "month": "2022-04",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 733,
+    "duration_n": 733,
+    "severity_counts": {
+      "1": 0,
+      "2": 679,
+      "3": 22,
+      "4": 32
+    },
+    "duration_counts": {
+      "short": 160,
+      "middle": 257,
+      "long": 316
+    },
+    "source_counts": {
+      "Source1": 709,
+      "Source2": 22,
+      "Source3": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9263301500682128,
+      "3": 0.030013642564802184,
+      "4": 0.04365620736698499
+    },
+    "long_share": 0.4311050477489768,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      90.01667022705078,
+      126.0999984741211
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekday|16": {
+    "state": "MD",
+    "month": "2022-04",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 658,
+    "duration_n": 658,
+    "severity_counts": {
+      "1": 0,
+      "2": 604,
+      "3": 23,
+      "4": 31
+    },
+    "duration_counts": {
+      "short": 166,
+      "middle": 287,
+      "long": 205
+    },
+    "source_counts": {
+      "Source1": 624,
+      "Source2": 30,
+      "Source3": 4
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9179331306990881,
+      "3": 0.034954407294832825,
+      "4": 0.04711246200607903
+    },
+    "long_share": 0.31155015197568386,
+    "interval_quartiles_minutes": [
+      59.8125,
+      77.80833435058594,
+      121.76667022705078
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekday|20": {
+    "state": "MD",
+    "month": "2022-04",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 243,
+    "duration_n": 243,
+    "severity_counts": {
+      "1": 0,
+      "2": 215,
+      "3": 11,
+      "4": 17
+    },
+    "duration_counts": {
+      "short": 46,
+      "middle": 116,
+      "long": 81
+    },
+    "source_counts": {
+      "Source1": 227,
+      "Source2": 16
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8847736625514403,
+      "3": 0.04526748971193416,
+      "4": 0.06995884773662552
+    },
+    "long_share": 0.3333333333333333,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      78.01667022705078,
+      121.45000076293945
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekend|0": {
+    "state": "MD",
+    "month": "2022-04",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 84,
+    "duration_n": 84,
+    "severity_counts": {
+      "1": 0,
+      "2": 77,
+      "3": 0,
+      "4": 7
+    },
+    "duration_counts": {
+      "short": 6,
+      "middle": 41,
+      "long": 37
+    },
+    "source_counts": {
+      "Source1": 83,
+      "Source2": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9166666666666666,
+      "3": 0.0,
+      "4": 0.08333333333333333
+    },
+    "long_share": 0.44047619047619047,
+    "interval_quartiles_minutes": [
+      76.48750305175781,
+      98.92499923706055,
+      121.53749656677246
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekend|4": {
+    "state": "MD",
+    "month": "2022-04",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 58,
+    "duration_n": 58,
+    "severity_counts": {
+      "1": 0,
+      "2": 53,
+      "3": 1,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 9,
+      "middle": 24,
+      "long": 25
+    },
+    "source_counts": {
+      "Source1": 56,
+      "Source2": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9137931034482759,
+      "3": 0.017241379310344827,
+      "4": 0.06896551724137931
+    },
+    "long_share": 0.43103448275862066,
+    "interval_quartiles_minutes": [
+      76.20416831970215,
+      83.74166870117188,
+      121.81666946411133
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekend|8": {
+    "state": "MD",
+    "month": "2022-04",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 107,
+    "duration_n": 107,
+    "severity_counts": {
+      "1": 0,
+      "2": 93,
+      "3": 4,
+      "4": 10
+    },
+    "duration_counts": {
+      "short": 19,
+      "middle": 46,
+      "long": 42
+    },
+    "source_counts": {
+      "Source1": 96,
+      "Source2": 10,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8691588785046729,
+      "3": 0.037383177570093455,
+      "4": 0.09345794392523364
+    },
+    "long_share": 0.3925233644859813,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      84.18333435058594,
+      122.23332977294922
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekend|12": {
+    "state": "MD",
+    "month": "2022-04",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 255,
+    "duration_n": 255,
+    "severity_counts": {
+      "1": 0,
+      "2": 233,
+      "3": 15,
+      "4": 7
+    },
+    "duration_counts": {
+      "short": 53,
+      "middle": 108,
+      "long": 94
+    },
+    "source_counts": {
+      "Source1": 235,
+      "Source2": 19,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9137254901960784,
+      "3": 0.058823529411764705,
+      "4": 0.027450980392156862
+    },
+    "long_share": 0.3686274509803922,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      83.0,
+      122.41666412353516
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekend|16": {
+    "state": "MD",
+    "month": "2022-04",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 173,
+    "duration_n": 173,
+    "severity_counts": {
+      "1": 0,
+      "2": 161,
+      "3": 3,
+      "4": 9
+    },
+    "duration_counts": {
+      "short": 38,
+      "middle": 63,
+      "long": 72
+    },
+    "source_counts": {
+      "Source1": 168,
+      "Source2": 5
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.930635838150289,
+      "3": 0.017341040462427744,
+      "4": 0.05202312138728324
+    },
+    "long_share": 0.4161849710982659,
+    "interval_quartiles_minutes": [
+      74.5,
+      78.01667022705078,
+      123.25
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-04|weekend|20": {
+    "state": "MD",
+    "month": "2022-04",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 65,
+    "duration_n": 65,
+    "severity_counts": {
+      "1": 0,
+      "2": 59,
+      "3": 3,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 10,
+      "middle": 34,
+      "long": 21
+    },
+    "source_counts": {
+      "Source1": 62,
+      "Source2": 3
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9076923076923077,
+      "3": 0.046153846153846156,
+      "4": 0.046153846153846156
+    },
+    "long_share": 0.3230769230769231,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      77.8499984741211,
+      121.51667022705078
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekday|0": {
+    "state": "MD",
+    "month": "2022-05",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 62,
+    "duration_n": 62,
+    "severity_counts": {
+      "1": 0,
+      "2": 59,
+      "3": 0,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 6,
+      "middle": 34,
+      "long": 22
+    },
+    "source_counts": {
+      "Source1": 62
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9516129032258065,
+      "3": 0.0,
+      "4": 0.04838709677419355
+    },
+    "long_share": 0.3548387096774194,
+    "interval_quartiles_minutes": [
+      76.7541675567627,
+      89.63333511352539,
+      122.57499885559082
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekday|4": {
+    "state": "MD",
+    "month": "2022-05",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 435,
+    "duration_n": 435,
+    "severity_counts": {
+      "1": 26,
+      "2": 362,
+      "3": 30,
+      "4": 17
+    },
+    "duration_counts": {
+      "short": 137,
+      "middle": 144,
+      "long": 154
+    },
+    "source_counts": {
+      "Source1": 342,
+      "Source2": 85,
+      "Source3": 8
+    },
+    "severity_shares": {
+      "1": 0.059770114942528735,
+      "2": 0.832183908045977,
+      "3": 0.06896551724137931,
+      "4": 0.03908045977011494
+    },
+    "long_share": 0.35402298850574715,
+    "interval_quartiles_minutes": [
+      50.0,
+      78.01667022705078,
+      123.46666717529297
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekday|8": {
+    "state": "MD",
+    "month": "2022-05",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 416,
+    "duration_n": 416,
+    "severity_counts": {
+      "1": 27,
+      "2": 355,
+      "3": 9,
+      "4": 25
+    },
+    "duration_counts": {
+      "short": 105,
+      "middle": 156,
+      "long": 155
+    },
+    "source_counts": {
+      "Source1": 370,
+      "Source2": 42,
+      "Source3": 4
+    },
+    "severity_shares": {
+      "1": 0.06490384615384616,
+      "2": 0.8533653846153846,
+      "3": 0.021634615384615384,
+      "4": 0.06009615384615385
+    },
+    "long_share": 0.37259615384615385,
+    "interval_quartiles_minutes": [
+      59.920833587646484,
+      78.01667022705078,
+      122.2541675567627
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekday|12": {
+    "state": "MD",
+    "month": "2022-05",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 575,
+    "duration_n": 575,
+    "severity_counts": {
+      "1": 0,
+      "2": 524,
+      "3": 28,
+      "4": 23
+    },
+    "duration_counts": {
+      "short": 110,
+      "middle": 214,
+      "long": 251
+    },
+    "source_counts": {
+      "Source1": 535,
+      "Source2": 40
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9113043478260869,
+      "3": 0.04869565217391304,
+      "4": 0.04
+    },
+    "long_share": 0.4365217391304348,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      98.5,
+      135.56666564941406
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekday|16": {
+    "state": "MD",
+    "month": "2022-05",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 444,
+    "duration_n": 444,
+    "severity_counts": {
+      "1": 1,
+      "2": 402,
+      "3": 21,
+      "4": 20
+    },
+    "duration_counts": {
+      "short": 109,
+      "middle": 190,
+      "long": 145
+    },
+    "source_counts": {
+      "Source1": 416,
+      "Source2": 25,
+      "Source3": 3
+    },
+    "severity_shares": {
+      "1": 0.0022522522522522522,
+      "2": 0.9054054054054054,
+      "3": 0.0472972972972973,
+      "4": 0.04504504504504504
+    },
+    "long_share": 0.32657657657657657,
+    "interval_quartiles_minutes": [
+      60.46249961853027,
+      78.01667022705078,
+      122.12083435058594
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekday|20": {
+    "state": "MD",
+    "month": "2022-05",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 135,
+    "duration_n": 135,
+    "severity_counts": {
+      "1": 0,
+      "2": 114,
+      "3": 8,
+      "4": 13
+    },
+    "duration_counts": {
+      "short": 33,
+      "middle": 56,
+      "long": 46
+    },
+    "source_counts": {
+      "Source1": 124,
+      "Source2": 11
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8444444444444444,
+      "3": 0.05925925925925926,
+      "4": 0.0962962962962963
+    },
+    "long_share": 0.34074074074074073,
+    "interval_quartiles_minutes": [
+      62.4666690826416,
+      78.01667022705078,
+      122.0250015258789
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekend|0": {
+    "state": "MD",
+    "month": "2022-05",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 40,
+    "duration_n": 40,
+    "severity_counts": {
+      "1": 0,
+      "2": 37,
+      "3": 0,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 5,
+      "middle": 19,
+      "long": 16
+    },
+    "source_counts": {
+      "Source1": 40
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.925,
+      "3": 0.0,
+      "4": 0.075
+    },
+    "long_share": 0.4,
+    "interval_quartiles_minutes": [
+      76.54583549499512,
+      80.94166564941406,
+      121.35416603088379
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekend|4": {
+    "state": "MD",
+    "month": "2022-05",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 27,
+    "duration_n": 27,
+    "severity_counts": {
+      "1": 0,
+      "2": 27,
+      "3": 0,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 5,
+      "middle": 11,
+      "long": 11
+    },
+    "source_counts": {
+      "Source1": 27
+    },
+    "severity_shares": null,
+    "long_share": null,
+    "interval_quartiles_minutes": null,
+    "support": {
+      "severity": "low",
+      "duration": "low"
+    }
+  },
+  "2022-05|weekend|8": {
+    "state": "MD",
+    "month": "2022-05",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 131,
+    "duration_n": 131,
+    "severity_counts": {
+      "1": 0,
+      "2": 116,
+      "3": 5,
+      "4": 10
+    },
+    "duration_counts": {
+      "short": 30,
+      "middle": 48,
+      "long": 53
+    },
+    "source_counts": {
+      "Source1": 117,
+      "Source2": 13,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8854961832061069,
+      "3": 0.03816793893129771,
+      "4": 0.07633587786259542
+    },
+    "long_share": 0.40458015267175573,
+    "interval_quartiles_minutes": [
+      67.75,
+      85.78333282470703,
+      124.34166717529297
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekend|12": {
+    "state": "MD",
+    "month": "2022-05",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 173,
+    "duration_n": 173,
+    "severity_counts": {
+      "1": 0,
+      "2": 159,
+      "3": 6,
+      "4": 8
+    },
+    "duration_counts": {
+      "short": 39,
+      "middle": 57,
+      "long": 77
+    },
+    "source_counts": {
+      "Source1": 164,
+      "Source2": 9
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9190751445086706,
+      "3": 0.03468208092485549,
+      "4": 0.046242774566473986
+    },
+    "long_share": 0.44508670520231214,
+    "interval_quartiles_minutes": [
+      75.0,
+      103.0,
+      126.33333587646484
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekend|16": {
+    "state": "MD",
+    "month": "2022-05",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 126,
+    "duration_n": 125,
+    "severity_counts": {
+      "1": 0,
+      "2": 117,
+      "3": 4,
+      "4": 5
+    },
+    "duration_counts": {
+      "short": 29,
+      "middle": 69,
+      "long": 27
+    },
+    "source_counts": {
+      "Source1": 119,
+      "Source2": 7
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9285714285714286,
+      "3": 0.031746031746031744,
+      "4": 0.03968253968253968
+    },
+    "long_share": 0.216,
+    "interval_quartiles_minutes": [
+      66.23332977294922,
+      78.0,
+      105.03333282470703
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-05|weekend|20": {
+    "state": "MD",
+    "month": "2022-05",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 48,
+    "duration_n": 48,
+    "severity_counts": {
+      "1": 0,
+      "2": 42,
+      "3": 3,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 10,
+      "middle": 26,
+      "long": 12
+    },
+    "source_counts": {
+      "Source1": 45,
+      "Source2": 3
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.875,
+      "3": 0.0625,
+      "4": 0.0625
+    },
+    "long_share": 0.25,
+    "interval_quartiles_minutes": [
+      72.76250267028809,
+      77.9083366394043,
+      118.31250190734863
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekday|0": {
+    "state": "MD",
+    "month": "2022-06",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 78,
+    "duration_n": 76,
+    "severity_counts": {
+      "1": 0,
+      "2": 70,
+      "3": 0,
+      "4": 8
+    },
+    "duration_counts": {
+      "short": 17,
+      "middle": 25,
+      "long": 34
+    },
+    "source_counts": {
+      "Source1": 78
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8974358974358975,
+      "3": 0.0,
+      "4": 0.10256410256410256
+    },
+    "long_share": 0.4473684210526316,
+    "interval_quartiles_minutes": [
+      75.76250267028809,
+      87.93333435058594,
+      124.1541690826416
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekday|4": {
+    "state": "MD",
+    "month": "2022-06",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 430,
+    "duration_n": 430,
+    "severity_counts": {
+      "1": 21,
+      "2": 360,
+      "3": 40,
+      "4": 9
+    },
+    "duration_counts": {
+      "short": 145,
+      "middle": 138,
+      "long": 147
+    },
+    "source_counts": {
+      "Source1": 327,
+      "Source2": 95,
+      "Source3": 8
+    },
+    "severity_shares": {
+      "1": 0.04883720930232558,
+      "2": 0.8372093023255814,
+      "3": 0.09302325581395349,
+      "4": 0.020930232558139535
+    },
+    "long_share": 0.34186046511627904,
+    "interval_quartiles_minutes": [
+      44.57499885559082,
+      77.56666564941406,
+      127.42916679382324
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekday|8": {
+    "state": "MD",
+    "month": "2022-06",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 363,
+    "duration_n": 363,
+    "severity_counts": {
+      "1": 15,
+      "2": 320,
+      "3": 18,
+      "4": 10
+    },
+    "duration_counts": {
+      "short": 115,
+      "middle": 142,
+      "long": 106
+    },
+    "source_counts": {
+      "Source1": 319,
+      "Source2": 42,
+      "Source3": 2
+    },
+    "severity_shares": {
+      "1": 0.04132231404958678,
+      "2": 0.8815426997245179,
+      "3": 0.049586776859504134,
+      "4": 0.027548209366391185
+    },
+    "long_share": 0.29201101928374656,
+    "interval_quartiles_minutes": [
+      44.77499961853027,
+      77.0999984741211,
+      121.79999923706055
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekday|12": {
+    "state": "MD",
+    "month": "2022-06",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 481,
+    "duration_n": 475,
+    "severity_counts": {
+      "1": 2,
+      "2": 441,
+      "3": 8,
+      "4": 30
+    },
+    "duration_counts": {
+      "short": 83,
+      "middle": 179,
+      "long": 213
+    },
+    "source_counts": {
+      "Source1": 461,
+      "Source2": 19,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.004158004158004158,
+      "2": 0.9168399168399168,
+      "3": 0.016632016632016633,
+      "4": 0.062370062370062374
+    },
+    "long_share": 0.44842105263157894,
+    "interval_quartiles_minutes": [
+      75.0250015258789,
+      94.8499984741211,
+      144.06666564941406
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekday|16": {
+    "state": "MD",
+    "month": "2022-06",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 405,
+    "duration_n": 405,
+    "severity_counts": {
+      "1": 0,
+      "2": 367,
+      "3": 17,
+      "4": 21
+    },
+    "duration_counts": {
+      "short": 75,
+      "middle": 204,
+      "long": 126
+    },
+    "source_counts": {
+      "Source1": 382,
+      "Source2": 22,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9061728395061729,
+      "3": 0.04197530864197531,
+      "4": 0.05185185185185185
+    },
+    "long_share": 0.3111111111111111,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      78.03333282470703,
+      122.86666870117188
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekday|20": {
+    "state": "MD",
+    "month": "2022-06",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 157,
+    "duration_n": 154,
+    "severity_counts": {
+      "1": 0,
+      "2": 132,
+      "3": 6,
+      "4": 19
+    },
+    "duration_counts": {
+      "short": 40,
+      "middle": 58,
+      "long": 56
+    },
+    "source_counts": {
+      "Source1": 150,
+      "Source2": 7
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8407643312101911,
+      "3": 0.03821656050955414,
+      "4": 0.12101910828025478
+    },
+    "long_share": 0.36363636363636365,
+    "interval_quartiles_minutes": [
+      53.75,
+      78.11666870117188,
+      123.47500038146973
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekend|0": {
+    "state": "MD",
+    "month": "2022-06",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 21,
+    "duration_n": 21,
+    "severity_counts": {
+      "1": 0,
+      "2": 17,
+      "3": 1,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 3,
+      "middle": 9,
+      "long": 9
+    },
+    "source_counts": {
+      "Source1": 19,
+      "Source2": 1,
+      "Source3": 1
+    },
+    "severity_shares": null,
+    "long_share": null,
+    "interval_quartiles_minutes": null,
+    "support": {
+      "severity": "low",
+      "duration": "low"
+    }
+  },
+  "2022-06|weekend|4": {
+    "state": "MD",
+    "month": "2022-06",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 37,
+    "duration_n": 37,
+    "severity_counts": {
+      "1": 0,
+      "2": 31,
+      "3": 3,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 7,
+      "middle": 19,
+      "long": 11
+    },
+    "source_counts": {
+      "Source1": 34,
+      "Source2": 3
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8378378378378378,
+      "3": 0.08108108108108109,
+      "4": 0.08108108108108109
+    },
+    "long_share": 0.2972972972972973,
+    "interval_quartiles_minutes": [
+      76.38333129882812,
+      78.01667022705078,
+      121.01667022705078
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekend|8": {
+    "state": "MD",
+    "month": "2022-06",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 73,
+    "duration_n": 73,
+    "severity_counts": {
+      "1": 0,
+      "2": 62,
+      "3": 4,
+      "4": 7
+    },
+    "duration_counts": {
+      "short": 11,
+      "middle": 31,
+      "long": 31
+    },
+    "source_counts": {
+      "Source1": 68,
+      "Source2": 5
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8493150684931506,
+      "3": 0.0547945205479452,
+      "4": 0.0958904109589041
+    },
+    "long_share": 0.4246575342465753,
+    "interval_quartiles_minutes": [
+      75.91666412353516,
+      96.16666412353516,
+      127.0
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekend|12": {
+    "state": "MD",
+    "month": "2022-06",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 135,
+    "duration_n": 135,
+    "severity_counts": {
+      "1": 0,
+      "2": 117,
+      "3": 7,
+      "4": 11
+    },
+    "duration_counts": {
+      "short": 25,
+      "middle": 59,
+      "long": 51
+    },
+    "source_counts": {
+      "Source1": 125,
+      "Source2": 10
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8666666666666667,
+      "3": 0.05185185185185185,
+      "4": 0.08148148148148149
+    },
+    "long_share": 0.37777777777777777,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      89.41666412353516,
+      124.14999771118164
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekend|16": {
+    "state": "MD",
+    "month": "2022-06",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 111,
+    "duration_n": 111,
+    "severity_counts": {
+      "1": 0,
+      "2": 100,
+      "3": 6,
+      "4": 5
+    },
+    "duration_counts": {
+      "short": 25,
+      "middle": 47,
+      "long": 39
+    },
+    "source_counts": {
+      "Source1": 101,
+      "Source2": 10
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9009009009009009,
+      "3": 0.05405405405405406,
+      "4": 0.04504504504504504
+    },
+    "long_share": 0.35135135135135137,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      78.01667022705078,
+      121.77499771118164
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-06|weekend|20": {
+    "state": "MD",
+    "month": "2022-06",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 66,
+    "duration_n": 66,
+    "severity_counts": {
+      "1": 0,
+      "2": 59,
+      "3": 4,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 17,
+      "middle": 30,
+      "long": 19
+    },
+    "source_counts": {
+      "Source1": 62,
+      "Source2": 4
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8939393939393939,
+      "3": 0.06060606060606061,
+      "4": 0.045454545454545456
+    },
+    "long_share": 0.2878787878787879,
+    "interval_quartiles_minutes": [
+      50.004167556762695,
+      78.01667022705078,
+      122.23333358764648
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekday|0": {
+    "state": "MD",
+    "month": "2022-07",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 55,
+    "duration_n": 54,
+    "severity_counts": {
+      "1": 0,
+      "2": 52,
+      "3": 0,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 7,
+      "middle": 25,
+      "long": 22
+    },
+    "source_counts": {
+      "Source1": 55
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9454545454545454,
+      "3": 0.0,
+      "4": 0.05454545454545454
+    },
+    "long_share": 0.4074074074074074,
+    "interval_quartiles_minutes": [
+      76.05000305175781,
+      86.88333511352539,
+      122.85000228881836
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekday|4": {
+    "state": "MD",
+    "month": "2022-07",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 334,
+    "duration_n": 334,
+    "severity_counts": {
+      "1": 20,
+      "2": 266,
+      "3": 24,
+      "4": 24
+    },
+    "duration_counts": {
+      "short": 121,
+      "middle": 109,
+      "long": 104
+    },
+    "source_counts": {
+      "Source1": 247,
+      "Source2": 81,
+      "Source3": 6
+    },
+    "severity_shares": {
+      "1": 0.059880239520958084,
+      "2": 0.7964071856287425,
+      "3": 0.0718562874251497,
+      "4": 0.0718562874251497
+    },
+    "long_share": 0.31137724550898205,
+    "interval_quartiles_minutes": [
+      44.11249923706055,
+      76.25833511352539,
+      122.83333587646484
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekday|8": {
+    "state": "MD",
+    "month": "2022-07",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 337,
+    "duration_n": 337,
+    "severity_counts": {
+      "1": 22,
+      "2": 288,
+      "3": 16,
+      "4": 11
+    },
+    "duration_counts": {
+      "short": 94,
+      "middle": 135,
+      "long": 108
+    },
+    "source_counts": {
+      "Source1": 289,
+      "Source2": 43,
+      "Source3": 5
+    },
+    "severity_shares": {
+      "1": 0.06528189910979229,
+      "2": 0.8545994065281899,
+      "3": 0.04747774480712166,
+      "4": 0.032640949554896145
+    },
+    "long_share": 0.32047477744807124,
+    "interval_quartiles_minutes": [
+      51.5,
+      77.21666717529297,
+      122.4000015258789
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekday|12": {
+    "state": "MD",
+    "month": "2022-07",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 565,
+    "duration_n": 565,
+    "severity_counts": {
+      "1": 3,
+      "2": 509,
+      "3": 14,
+      "4": 39
+    },
+    "duration_counts": {
+      "short": 113,
+      "middle": 220,
+      "long": 232
+    },
+    "source_counts": {
+      "Source1": 537,
+      "Source2": 23,
+      "Source3": 5
+    },
+    "severity_shares": {
+      "1": 0.005309734513274336,
+      "2": 0.9008849557522124,
+      "3": 0.024778761061946902,
+      "4": 0.06902654867256637
+    },
+    "long_share": 0.41061946902654867,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      89.13333129882812,
+      135.5
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekday|16": {
+    "state": "MD",
+    "month": "2022-07",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 435,
+    "duration_n": 434,
+    "severity_counts": {
+      "1": 0,
+      "2": 409,
+      "3": 13,
+      "4": 13
+    },
+    "duration_counts": {
+      "short": 92,
+      "middle": 219,
+      "long": 123
+    },
+    "source_counts": {
+      "Source1": 417,
+      "Source2": 17,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9402298850574713,
+      "3": 0.029885057471264367,
+      "4": 0.029885057471264367
+    },
+    "long_share": 0.2834101382488479,
+    "interval_quartiles_minutes": [
+      69.58333396911621,
+      78.01667022705078,
+      121.8499984741211
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekday|20": {
+    "state": "MD",
+    "month": "2022-07",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 174,
+    "duration_n": 174,
+    "severity_counts": {
+      "1": 0,
+      "2": 152,
+      "3": 8,
+      "4": 14
+    },
+    "duration_counts": {
+      "short": 38,
+      "middle": 70,
+      "long": 66
+    },
+    "source_counts": {
+      "Source1": 165,
+      "Source2": 9
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8735632183908046,
+      "3": 0.04597701149425287,
+      "4": 0.08045977011494253
+    },
+    "long_share": 0.3793103448275862,
+    "interval_quartiles_minutes": [
+      75.06666564941406,
+      78.9000015258789,
+      121.95416641235352
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekend|0": {
+    "state": "MD",
+    "month": "2022-07",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 74,
+    "duration_n": 72,
+    "severity_counts": {
+      "1": 0,
+      "2": 70,
+      "3": 0,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 11,
+      "middle": 29,
+      "long": 32
+    },
+    "source_counts": {
+      "Source1": 74
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9459459459459459,
+      "3": 0.0,
+      "4": 0.05405405405405406
+    },
+    "long_share": 0.4444444444444444,
+    "interval_quartiles_minutes": [
+      77.45416641235352,
+      99.83333206176758,
+      126.67499923706055
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekend|4": {
+    "state": "MD",
+    "month": "2022-07",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 67,
+    "duration_n": 67,
+    "severity_counts": {
+      "1": 0,
+      "2": 61,
+      "3": 3,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 14,
+      "middle": 28,
+      "long": 25
+    },
+    "source_counts": {
+      "Source1": 64,
+      "Source2": 3
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9104477611940298,
+      "3": 0.04477611940298507,
+      "4": 0.04477611940298507
+    },
+    "long_share": 0.373134328358209,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      78.03333282470703,
+      123.33333587646484
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekend|8": {
+    "state": "MD",
+    "month": "2022-07",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 143,
+    "duration_n": 143,
+    "severity_counts": {
+      "1": 0,
+      "2": 129,
+      "3": 10,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 38,
+      "middle": 53,
+      "long": 52
+    },
+    "source_counts": {
+      "Source1": 123,
+      "Source2": 15,
+      "Source3": 5
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9020979020979021,
+      "3": 0.06993006993006994,
+      "4": 0.027972027972027972
+    },
+    "long_share": 0.36363636363636365,
+    "interval_quartiles_minutes": [
+      58.650001525878906,
+      78.01667022705078,
+      127.06666564941406
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekend|12": {
+    "state": "MD",
+    "month": "2022-07",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 285,
+    "duration_n": 284,
+    "severity_counts": {
+      "1": 0,
+      "2": 250,
+      "3": 24,
+      "4": 11
+    },
+    "duration_counts": {
+      "short": 70,
+      "middle": 116,
+      "long": 98
+    },
+    "source_counts": {
+      "Source1": 253,
+      "Source2": 28,
+      "Source3": 4
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8771929824561403,
+      "3": 0.08421052631578947,
+      "4": 0.03859649122807018
+    },
+    "long_share": 0.34507042253521125,
+    "interval_quartiles_minutes": [
+      65.625,
+      78.05000305175781,
+      123.0
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekend|16": {
+    "state": "MD",
+    "month": "2022-07",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 198,
+    "duration_n": 198,
+    "severity_counts": {
+      "1": 0,
+      "2": 181,
+      "3": 7,
+      "4": 10
+    },
+    "duration_counts": {
+      "short": 46,
+      "middle": 96,
+      "long": 56
+    },
+    "source_counts": {
+      "Source1": 191,
+      "Source2": 7
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9141414141414141,
+      "3": 0.03535353535353535,
+      "4": 0.050505050505050504
+    },
+    "long_share": 0.2828282828282828,
+    "interval_quartiles_minutes": [
+      62.875,
+      77.13333511352539,
+      121.69999694824219
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-07|weekend|20": {
+    "state": "MD",
+    "month": "2022-07",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 129,
+    "duration_n": 129,
+    "severity_counts": {
+      "1": 0,
+      "2": 121,
+      "3": 1,
+      "4": 7
+    },
+    "duration_counts": {
+      "short": 40,
+      "middle": 49,
+      "long": 40
+    },
+    "source_counts": {
+      "Source1": 126,
+      "Source2": 3
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.937984496124031,
+      "3": 0.007751937984496124,
+      "4": 0.05426356589147287
+    },
+    "long_share": 0.31007751937984496,
+    "interval_quartiles_minutes": [
+      37.0,
+      78.26667022705078,
+      121.69999694824219
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekday|0": {
+    "state": "MD",
+    "month": "2022-08",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 92,
+    "duration_n": 90,
+    "severity_counts": {
+      "1": 0,
+      "2": 83,
+      "3": 1,
+      "4": 8
+    },
+    "duration_counts": {
+      "short": 11,
+      "middle": 28,
+      "long": 51
+    },
+    "source_counts": {
+      "Source1": 90,
+      "Source2": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9021739130434783,
+      "3": 0.010869565217391304,
+      "4": 0.08695652173913043
+    },
+    "long_share": 0.5666666666666667,
+    "interval_quartiles_minutes": [
+      77.44999885559082,
+      124.50833129882812,
+      141.6500015258789
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekday|4": {
+    "state": "MD",
+    "month": "2022-08",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 339,
+    "duration_n": 336,
+    "severity_counts": {
+      "1": 26,
+      "2": 277,
+      "3": 22,
+      "4": 14
+    },
+    "duration_counts": {
+      "short": 119,
+      "middle": 103,
+      "long": 114
+    },
+    "source_counts": {
+      "Source1": 267,
+      "Source2": 69,
+      "Source3": 3
+    },
+    "severity_shares": {
+      "1": 0.07669616519174041,
+      "2": 0.8171091445427728,
+      "3": 0.06489675516224189,
+      "4": 0.04129793510324484
+    },
+    "long_share": 0.3392857142857143,
+    "interval_quartiles_minutes": [
+      40.5,
+      77.6500015258789,
+      126.5041675567627
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekday|8": {
+    "state": "MD",
+    "month": "2022-08",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 416,
+    "duration_n": 416,
+    "severity_counts": {
+      "1": 16,
+      "2": 359,
+      "3": 21,
+      "4": 20
+    },
+    "duration_counts": {
+      "short": 119,
+      "middle": 146,
+      "long": 151
+    },
+    "source_counts": {
+      "Source1": 362,
+      "Source2": 52,
+      "Source3": 2
+    },
+    "severity_shares": {
+      "1": 0.038461538461538464,
+      "2": 0.8629807692307693,
+      "3": 0.05048076923076923,
+      "4": 0.04807692307692308
+    },
+    "long_share": 0.3629807692307692,
+    "interval_quartiles_minutes": [
+      46.46666622161865,
+      78.29166793823242,
+      127.55833625793457
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekday|12": {
+    "state": "MD",
+    "month": "2022-08",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 537,
+    "duration_n": 536,
+    "severity_counts": {
+      "1": 0,
+      "2": 504,
+      "3": 9,
+      "4": 24
+    },
+    "duration_counts": {
+      "short": 89,
+      "middle": 186,
+      "long": 261
+    },
+    "source_counts": {
+      "Source1": 523,
+      "Source2": 14
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9385474860335196,
+      "3": 0.01675977653631285,
+      "4": 0.0446927374301676
+    },
+    "long_share": 0.4869402985074627,
+    "interval_quartiles_minutes": [
+      75.81666564941406,
+      115.63333511352539,
+      146.6500015258789
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekday|16": {
+    "state": "MD",
+    "month": "2022-08",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 539,
+    "duration_n": 539,
+    "severity_counts": {
+      "1": 1,
+      "2": 482,
+      "3": 30,
+      "4": 26
+    },
+    "duration_counts": {
+      "short": 132,
+      "middle": 243,
+      "long": 164
+    },
+    "source_counts": {
+      "Source1": 503,
+      "Source2": 35,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0018552875695732839,
+      "2": 0.8942486085343229,
+      "3": 0.055658627087198514,
+      "4": 0.04823747680890538
+    },
+    "long_share": 0.3042671614100185,
+    "interval_quartiles_minutes": [
+      63.266666412353516,
+      78.03333282470703,
+      124.0
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekday|20": {
+    "state": "MD",
+    "month": "2022-08",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 178,
+    "duration_n": 178,
+    "severity_counts": {
+      "1": 0,
+      "2": 156,
+      "3": 9,
+      "4": 13
+    },
+    "duration_counts": {
+      "short": 39,
+      "middle": 73,
+      "long": 66
+    },
+    "source_counts": {
+      "Source1": 169,
+      "Source2": 9
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8764044943820225,
+      "3": 0.05056179775280899,
+      "4": 0.07303370786516854
+    },
+    "long_share": 0.3707865168539326,
+    "interval_quartiles_minutes": [
+      75.03333282470703,
+      84.4749984741211,
+      125.45416641235352
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekend|0": {
+    "state": "MD",
+    "month": "2022-08",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 56,
+    "duration_n": 54,
+    "severity_counts": {
+      "1": 0,
+      "2": 54,
+      "3": 0,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 4,
+      "middle": 33,
+      "long": 17
+    },
+    "source_counts": {
+      "Source1": 55,
+      "Source2": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9642857142857143,
+      "3": 0.0,
+      "4": 0.03571428571428571
+    },
+    "long_share": 0.3148148148148148,
+    "interval_quartiles_minutes": [
+      76.95833206176758,
+      78.81666564941406,
+      124.21249961853027
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekend|4": {
+    "state": "MD",
+    "month": "2022-08",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 42,
+    "duration_n": 42,
+    "severity_counts": {
+      "1": 0,
+      "2": 35,
+      "3": 3,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 8,
+      "middle": 15,
+      "long": 19
+    },
+    "source_counts": {
+      "Source1": 37,
+      "Source2": 5
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8333333333333334,
+      "3": 0.07142857142857142,
+      "4": 0.09523809523809523
+    },
+    "long_share": 0.4523809523809524,
+    "interval_quartiles_minutes": [
+      75.5958309173584,
+      93.40833282470703,
+      126.99999809265137
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekend|8": {
+    "state": "MD",
+    "month": "2022-08",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 139,
+    "duration_n": 139,
+    "severity_counts": {
+      "1": 0,
+      "2": 121,
+      "3": 9,
+      "4": 9
+    },
+    "duration_counts": {
+      "short": 28,
+      "middle": 63,
+      "long": 48
+    },
+    "source_counts": {
+      "Source1": 128,
+      "Source2": 11
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8705035971223022,
+      "3": 0.06474820143884892,
+      "4": 0.06474820143884892
+    },
+    "long_share": 0.34532374100719426,
+    "interval_quartiles_minutes": [
+      75.64166641235352,
+      86.88333129882812,
+      125.92500305175781
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekend|12": {
+    "state": "MD",
+    "month": "2022-08",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 228,
+    "duration_n": 228,
+    "severity_counts": {
+      "1": 0,
+      "2": 205,
+      "3": 18,
+      "4": 5
+    },
+    "duration_counts": {
+      "short": 48,
+      "middle": 99,
+      "long": 81
+    },
+    "source_counts": {
+      "Source1": 202,
+      "Source2": 25,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8991228070175439,
+      "3": 0.07894736842105263,
+      "4": 0.021929824561403508
+    },
+    "long_share": 0.35526315789473684,
+    "interval_quartiles_minutes": [
+      75.03333282470703,
+      83.35000228881836,
+      127.57916641235352
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekend|16": {
+    "state": "MD",
+    "month": "2022-08",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 135,
+    "duration_n": 135,
+    "severity_counts": {
+      "1": 0,
+      "2": 124,
+      "3": 1,
+      "4": 10
+    },
+    "duration_counts": {
+      "short": 21,
+      "middle": 55,
+      "long": 59
+    },
+    "source_counts": {
+      "Source1": 134,
+      "Source2": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9185185185185185,
+      "3": 0.007407407407407408,
+      "4": 0.07407407407407407
+    },
+    "long_share": 0.43703703703703706,
+    "interval_quartiles_minutes": [
+      76.84166717529297,
+      102.0,
+      126.91666793823242
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-08|weekend|20": {
+    "state": "MD",
+    "month": "2022-08",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 77,
+    "duration_n": 77,
+    "severity_counts": {
+      "1": 0,
+      "2": 70,
+      "3": 1,
+      "4": 6
+    },
+    "duration_counts": {
+      "short": 11,
+      "middle": 42,
+      "long": 24
+    },
+    "source_counts": {
+      "Source1": 76,
+      "Source2": 1
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9090909090909091,
+      "3": 0.012987012987012988,
+      "4": 0.07792207792207792
+    },
+    "long_share": 0.3116883116883117,
+    "interval_quartiles_minutes": [
+      75.6500015258789,
+      77.81666564941406,
+      123.1500015258789
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekday|0": {
+    "state": "MD",
+    "month": "2022-09",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 60,
+    "duration_n": 60,
+    "severity_counts": {
+      "1": 0,
+      "2": 56,
+      "3": 0,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 10,
+      "middle": 29,
+      "long": 21
+    },
+    "source_counts": {
+      "Source1": 60
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9333333333333333,
+      "3": 0.0,
+      "4": 0.06666666666666667
+    },
+    "long_share": 0.35,
+    "interval_quartiles_minutes": [
+      76.13333129882812,
+      82.93333435058594,
+      126.35833549499512
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekday|4": {
+    "state": "MD",
+    "month": "2022-09",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 518,
+    "duration_n": 518,
+    "severity_counts": {
+      "1": 7,
+      "2": 490,
+      "3": 6,
+      "4": 15
+    },
+    "duration_counts": {
+      "short": 84,
+      "middle": 215,
+      "long": 219
+    },
+    "source_counts": {
+      "Source1": 499,
+      "Source2": 18,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.013513513513513514,
+      "2": 0.9459459459459459,
+      "3": 0.011583011583011582,
+      "4": 0.02895752895752896
+    },
+    "long_share": 0.42277992277992277,
+    "interval_quartiles_minutes": [
+      75.68749809265137,
+      94.29166793823242,
+      133.57082748413086
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekday|8": {
+    "state": "MD",
+    "month": "2022-09",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 423,
+    "duration_n": 423,
+    "severity_counts": {
+      "1": 4,
+      "2": 397,
+      "3": 3,
+      "4": 19
+    },
+    "duration_counts": {
+      "short": 81,
+      "middle": 212,
+      "long": 130
+    },
+    "source_counts": {
+      "Source1": 413,
+      "Source2": 9,
+      "Source3": 1
+    },
+    "severity_shares": {
+      "1": 0.009456264775413711,
+      "2": 0.9385342789598109,
+      "3": 0.0070921985815602835,
+      "4": 0.04491725768321513
+    },
+    "long_share": 0.3073286052009456,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      78.01667022705078,
+      124.63333129882812
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekday|12": {
+    "state": "MD",
+    "month": "2022-09",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 487,
+    "duration_n": 486,
+    "severity_counts": {
+      "1": 2,
+      "2": 467,
+      "3": 0,
+      "4": 18
+    },
+    "duration_counts": {
+      "short": 62,
+      "middle": 201,
+      "long": 223
+    },
+    "source_counts": {
+      "Source1": 485,
+      "Source2": 2
+    },
+    "severity_shares": {
+      "1": 0.004106776180698152,
+      "2": 0.9589322381930184,
+      "3": 0.0,
+      "4": 0.03696098562628337
+    },
+    "long_share": 0.4588477366255144,
+    "interval_quartiles_minutes": [
+      75.76250076293945,
+      103.40833282470703,
+      148.4291648864746
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekday|16": {
+    "state": "MD",
+    "month": "2022-09",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 404,
+    "duration_n": 404,
+    "severity_counts": {
+      "1": 0,
+      "2": 385,
+      "3": 3,
+      "4": 16
+    },
+    "duration_counts": {
+      "short": 78,
+      "middle": 215,
+      "long": 111
+    },
+    "source_counts": {
+      "Source1": 401,
+      "Source2": 3
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9529702970297029,
+      "3": 0.007425742574257425,
+      "4": 0.039603960396039604
+    },
+    "long_share": 0.2747524752475248,
+    "interval_quartiles_minutes": [
+      75.03333282470703,
+      78.03333282470703,
+      123.8375015258789
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekday|20": {
+    "state": "MD",
+    "month": "2022-09",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 163,
+    "duration_n": 158,
+    "severity_counts": {
+      "1": 0,
+      "2": 146,
+      "3": 4,
+      "4": 13
+    },
+    "duration_counts": {
+      "short": 27,
+      "middle": 65,
+      "long": 66
+    },
+    "source_counts": {
+      "Source1": 159,
+      "Source2": 4
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8957055214723927,
+      "3": 0.024539877300613498,
+      "4": 0.07975460122699386
+    },
+    "long_share": 0.4177215189873418,
+    "interval_quartiles_minutes": [
+      75.03750038146973,
+      87.95833587646484,
+      128.10833740234375
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekend|0": {
+    "state": "MD",
+    "month": "2022-09",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 38,
+    "duration_n": 38,
+    "severity_counts": {
+      "1": 0,
+      "2": 38,
+      "3": 0,
+      "4": 0
+    },
+    "duration_counts": {
+      "short": 5,
+      "middle": 19,
+      "long": 14
+    },
+    "source_counts": {
+      "Source1": 38
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 1.0,
+      "3": 0.0,
+      "4": 0.0
+    },
+    "long_share": 0.3684210526315789,
+    "interval_quartiles_minutes": [
+      76.24166488647461,
+      93.20833206176758,
+      126.15833473205566
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekend|4": {
+    "state": "MD",
+    "month": "2022-09",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 62,
+    "duration_n": 62,
+    "severity_counts": {
+      "1": 0,
+      "2": 54,
+      "3": 2,
+      "4": 6
+    },
+    "duration_counts": {
+      "short": 10,
+      "middle": 18,
+      "long": 34
+    },
+    "source_counts": {
+      "Source1": 60,
+      "Source2": 2
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8709677419354839,
+      "3": 0.03225806451612903,
+      "4": 0.0967741935483871
+    },
+    "long_share": 0.5483870967741935,
+    "interval_quartiles_minutes": [
+      76.40833473205566,
+      123.05833053588867,
+      133.02916717529297
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekend|8": {
+    "state": "MD",
+    "month": "2022-09",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 115,
+    "duration_n": 115,
+    "severity_counts": {
+      "1": 0,
+      "2": 107,
+      "3": 2,
+      "4": 6
+    },
+    "duration_counts": {
+      "short": 25,
+      "middle": 52,
+      "long": 38
+    },
+    "source_counts": {
+      "Source1": 111,
+      "Source2": 4
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9304347826086956,
+      "3": 0.017391304347826087,
+      "4": 0.05217391304347826
+    },
+    "long_share": 0.33043478260869563,
+    "interval_quartiles_minutes": [
+      75.05000305175781,
+      78.05000305175781,
+      125.79999923706055
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekend|12": {
+    "state": "MD",
+    "month": "2022-09",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 183,
+    "duration_n": 183,
+    "severity_counts": {
+      "1": 0,
+      "2": 179,
+      "3": 3,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 39,
+      "middle": 81,
+      "long": 63
+    },
+    "source_counts": {
+      "Source1": 180,
+      "Source2": 3
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9781420765027322,
+      "3": 0.01639344262295082,
+      "4": 0.00546448087431694
+    },
+    "long_share": 0.3442622950819672,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      78.21666717529297,
+      125.79999923706055
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekend|16": {
+    "state": "MD",
+    "month": "2022-09",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 106,
+    "duration_n": 106,
+    "severity_counts": {
+      "1": 0,
+      "2": 101,
+      "3": 0,
+      "4": 5
+    },
+    "duration_counts": {
+      "short": 24,
+      "middle": 51,
+      "long": 31
+    },
+    "source_counts": {
+      "Source1": 106
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9528301886792453,
+      "3": 0.0,
+      "4": 0.04716981132075472
+    },
+    "long_share": 0.29245283018867924,
+    "interval_quartiles_minutes": [
+      75.03333282470703,
+      78.7249984741211,
+      124.2874984741211
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-09|weekend|20": {
+    "state": "MD",
+    "month": "2022-09",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 74,
+    "duration_n": 74,
+    "severity_counts": {
+      "1": 0,
+      "2": 68,
+      "3": 0,
+      "4": 6
+    },
+    "duration_counts": {
+      "short": 12,
+      "middle": 31,
+      "long": 31
+    },
+    "source_counts": {
+      "Source1": 74
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.918918918918919,
+      "3": 0.0,
+      "4": 0.08108108108108109
+    },
+    "long_share": 0.4189189189189189,
+    "interval_quartiles_minutes": [
+      76.31666946411133,
+      90.375,
+      126.04999923706055
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekday|0": {
+    "state": "MD",
+    "month": "2022-10",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 60,
+    "duration_n": 60,
+    "severity_counts": {
+      "1": 0,
+      "2": 56,
+      "3": 0,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 4,
+      "middle": 31,
+      "long": 25
+    },
+    "source_counts": {
+      "Source1": 60
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9333333333333333,
+      "3": 0.0,
+      "4": 0.06666666666666667
+    },
+    "long_share": 0.4166666666666667,
+    "interval_quartiles_minutes": [
+      77.91250228881836,
+      97.34166717529297,
+      126.96249771118164
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekday|4": {
+    "state": "MD",
+    "month": "2022-10",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 298,
+    "duration_n": 298,
+    "severity_counts": {
+      "1": 0,
+      "2": 282,
+      "3": 0,
+      "4": 16
+    },
+    "duration_counts": {
+      "short": 51,
+      "middle": 117,
+      "long": 130
+    },
+    "source_counts": {
+      "Source1": 298
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9463087248322147,
+      "3": 0.0,
+      "4": 0.053691275167785234
+    },
+    "long_share": 0.436241610738255,
+    "interval_quartiles_minutes": [
+      75.05000305175781,
+      98.75833511352539,
+      132.70416259765625
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekday|8": {
+    "state": "MD",
+    "month": "2022-10",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 309,
+    "duration_n": 309,
+    "severity_counts": {
+      "1": 0,
+      "2": 287,
+      "3": 0,
+      "4": 22
+    },
+    "duration_counts": {
+      "short": 39,
+      "middle": 153,
+      "long": 117
+    },
+    "source_counts": {
+      "Source1": 309
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9288025889967637,
+      "3": 0.0,
+      "4": 0.07119741100323625
+    },
+    "long_share": 0.3786407766990291,
+    "interval_quartiles_minutes": [
+      75.94999694824219,
+      85.94999694824219,
+      125.76667022705078
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekday|12": {
+    "state": "MD",
+    "month": "2022-10",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 374,
+    "duration_n": 374,
+    "severity_counts": {
+      "1": 0,
+      "2": 361,
+      "3": 0,
+      "4": 13
+    },
+    "duration_counts": {
+      "short": 56,
+      "middle": 167,
+      "long": 151
+    },
+    "source_counts": {
+      "Source1": 374
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9652406417112299,
+      "3": 0.0,
+      "4": 0.034759358288770054
+    },
+    "long_share": 0.4037433155080214,
+    "interval_quartiles_minutes": [
+      75.23749732971191,
+      97.3499984741211,
+      130.3791618347168
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekday|16": {
+    "state": "MD",
+    "month": "2022-10",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 255,
+    "duration_n": 255,
+    "severity_counts": {
+      "1": 0,
+      "2": 247,
+      "3": 0,
+      "4": 8
+    },
+    "duration_counts": {
+      "short": 48,
+      "middle": 143,
+      "long": 64
+    },
+    "source_counts": {
+      "Source1": 255
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9686274509803922,
+      "3": 0.0,
+      "4": 0.03137254901960784
+    },
+    "long_share": 0.25098039215686274,
+    "interval_quartiles_minutes": [
+      75.03333282470703,
+      77.91666412353516,
+      118.1500015258789
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekday|20": {
+    "state": "MD",
+    "month": "2022-10",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 114,
+    "duration_n": 114,
+    "severity_counts": {
+      "1": 0,
+      "2": 102,
+      "3": 0,
+      "4": 12
+    },
+    "duration_counts": {
+      "short": 18,
+      "middle": 59,
+      "long": 37
+    },
+    "source_counts": {
+      "Source1": 114
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8947368421052632,
+      "3": 0.0,
+      "4": 0.10526315789473684
+    },
+    "long_share": 0.32456140350877194,
+    "interval_quartiles_minutes": [
+      75.05000305175781,
+      78.01667022705078,
+      123.6916675567627
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekend|0": {
+    "state": "MD",
+    "month": "2022-10",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 48,
+    "duration_n": 48,
+    "severity_counts": {
+      "1": 0,
+      "2": 46,
+      "3": 0,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 4,
+      "middle": 24,
+      "long": 20
+    },
+    "source_counts": {
+      "Source1": 48
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9583333333333334,
+      "3": 0.0,
+      "4": 0.041666666666666664
+    },
+    "long_share": 0.4166666666666667,
+    "interval_quartiles_minutes": [
+      76.4124984741211,
+      98.23333358764648,
+      125.47083473205566
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekend|4": {
+    "state": "MD",
+    "month": "2022-10",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 47,
+    "duration_n": 47,
+    "severity_counts": {
+      "1": 0,
+      "2": 43,
+      "3": 0,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 8,
+      "middle": 21,
+      "long": 18
+    },
+    "source_counts": {
+      "Source1": 47
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9148936170212766,
+      "3": 0.0,
+      "4": 0.0851063829787234
+    },
+    "long_share": 0.3829787234042553,
+    "interval_quartiles_minutes": [
+      77.125,
+      78.75,
+      125.94166564941406
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekend|8": {
+    "state": "MD",
+    "month": "2022-10",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 123,
+    "duration_n": 123,
+    "severity_counts": {
+      "1": 0,
+      "2": 117,
+      "3": 0,
+      "4": 6
+    },
+    "duration_counts": {
+      "short": 18,
+      "middle": 53,
+      "long": 52
+    },
+    "source_counts": {
+      "Source1": 123
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9512195121951219,
+      "3": 0.0,
+      "4": 0.04878048780487805
+    },
+    "long_share": 0.42276422764227645,
+    "interval_quartiles_minutes": [
+      75.8499984741211,
+      98.5,
+      126.60833358764648
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekend|12": {
+    "state": "MD",
+    "month": "2022-10",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 200,
+    "duration_n": 200,
+    "severity_counts": {
+      "1": 0,
+      "2": 194,
+      "3": 0,
+      "4": 6
+    },
+    "duration_counts": {
+      "short": 30,
+      "middle": 98,
+      "long": 72
+    },
+    "source_counts": {
+      "Source1": 200
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.97,
+      "3": 0.0,
+      "4": 0.03
+    },
+    "long_share": 0.36,
+    "interval_quartiles_minutes": [
+      75.03333282470703,
+      78.0999984741211,
+      125.97916793823242
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekend|16": {
+    "state": "MD",
+    "month": "2022-10",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 153,
+    "duration_n": 153,
+    "severity_counts": {
+      "1": 0,
+      "2": 146,
+      "3": 0,
+      "4": 7
+    },
+    "duration_counts": {
+      "short": 36,
+      "middle": 67,
+      "long": 50
+    },
+    "source_counts": {
+      "Source1": 153
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.954248366013072,
+      "3": 0.0,
+      "4": 0.0457516339869281
+    },
+    "long_share": 0.32679738562091504,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      78.05000305175781,
+      124.01667022705078
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-10|weekend|20": {
+    "state": "MD",
+    "month": "2022-10",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 74,
+    "duration_n": 74,
+    "severity_counts": {
+      "1": 0,
+      "2": 69,
+      "3": 0,
+      "4": 5
+    },
+    "duration_counts": {
+      "short": 11,
+      "middle": 34,
+      "long": 29
+    },
+    "source_counts": {
+      "Source1": 74
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9324324324324325,
+      "3": 0.0,
+      "4": 0.06756756756756757
+    },
+    "long_share": 0.3918918918918919,
+    "interval_quartiles_minutes": [
+      75.05833625793457,
+      86.74166870117188,
+      125.46666526794434
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekday|0": {
+    "state": "MD",
+    "month": "2022-11",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 59,
+    "duration_n": 59,
+    "severity_counts": {
+      "1": 0,
+      "2": 52,
+      "3": 0,
+      "4": 7
+    },
+    "duration_counts": {
+      "short": 6,
+      "middle": 28,
+      "long": 25
+    },
+    "source_counts": {
+      "Source1": 59
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8813559322033898,
+      "3": 0.0,
+      "4": 0.11864406779661017
+    },
+    "long_share": 0.423728813559322,
+    "interval_quartiles_minutes": [
+      76.13333129882812,
+      83.28333282470703,
+      125.42499923706055
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekday|4": {
+    "state": "MD",
+    "month": "2022-11",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 469,
+    "duration_n": 469,
+    "severity_counts": {
+      "1": 0,
+      "2": 457,
+      "3": 0,
+      "4": 12
+    },
+    "duration_counts": {
+      "short": 57,
+      "middle": 213,
+      "long": 199
+    },
+    "source_counts": {
+      "Source1": 469
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9744136460554371,
+      "3": 0.0,
+      "4": 0.0255863539445629
+    },
+    "long_share": 0.42430703624733473,
+    "interval_quartiles_minutes": [
+      76.08333587646484,
+      98.5,
+      129.18333435058594
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekday|8": {
+    "state": "MD",
+    "month": "2022-11",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 438,
+    "duration_n": 438,
+    "severity_counts": {
+      "1": 0,
+      "2": 415,
+      "3": 0,
+      "4": 23
+    },
+    "duration_counts": {
+      "short": 59,
+      "middle": 212,
+      "long": 167
+    },
+    "source_counts": {
+      "Source1": 438
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9474885844748858,
+      "3": 0.0,
+      "4": 0.05251141552511415
+    },
+    "long_share": 0.3812785388127854,
+    "interval_quartiles_minutes": [
+      75.80416679382324,
+      78.63333511352539,
+      126.06666946411133
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekday|12": {
+    "state": "MD",
+    "month": "2022-11",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 558,
+    "duration_n": 558,
+    "severity_counts": {
+      "1": 0,
+      "2": 543,
+      "3": 0,
+      "4": 15
+    },
+    "duration_counts": {
+      "short": 69,
+      "middle": 268,
+      "long": 221
+    },
+    "source_counts": {
+      "Source1": 558
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9731182795698925,
+      "3": 0.0,
+      "4": 0.026881720430107527
+    },
+    "long_share": 0.3960573476702509,
+    "interval_quartiles_minutes": [
+      75.30000305175781,
+      81.98333358764648,
+      128.62083053588867
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekday|16": {
+    "state": "MD",
+    "month": "2022-11",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 620,
+    "duration_n": 620,
+    "severity_counts": {
+      "1": 0,
+      "2": 599,
+      "3": 0,
+      "4": 21
+    },
+    "duration_counts": {
+      "short": 109,
+      "middle": 326,
+      "long": 185
+    },
+    "source_counts": {
+      "Source1": 620
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9661290322580646,
+      "3": 0.0,
+      "4": 0.03387096774193549
+    },
+    "long_share": 0.29838709677419356,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      78.01667022705078,
+      124.05000305175781
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekday|20": {
+    "state": "MD",
+    "month": "2022-11",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 190,
+    "duration_n": 190,
+    "severity_counts": {
+      "1": 0,
+      "2": 181,
+      "3": 0,
+      "4": 9
+    },
+    "duration_counts": {
+      "short": 27,
+      "middle": 98,
+      "long": 65
+    },
+    "source_counts": {
+      "Source1": 190
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9526315789473684,
+      "3": 0.0,
+      "4": 0.04736842105263158
+    },
+    "long_share": 0.34210526315789475,
+    "interval_quartiles_minutes": [
+      76.17499732971191,
+      78.03333282470703,
+      124.1541633605957
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekend|0": {
+    "state": "MD",
+    "month": "2022-11",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 82,
+    "duration_n": 72,
+    "severity_counts": {
+      "1": 0,
+      "2": 79,
+      "3": 0,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 12,
+      "middle": 28,
+      "long": 32
+    },
+    "source_counts": {
+      "Source1": 82
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9634146341463414,
+      "3": 0.0,
+      "4": 0.036585365853658534
+    },
+    "long_share": 0.4444444444444444,
+    "interval_quartiles_minutes": [
+      75.8791675567627,
+      96.59166717529297,
+      126.51666831970215
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekend|4": {
+    "state": "MD",
+    "month": "2022-11",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 60,
+    "duration_n": 60,
+    "severity_counts": {
+      "1": 0,
+      "2": 56,
+      "3": 0,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 11,
+      "middle": 23,
+      "long": 26
+    },
+    "source_counts": {
+      "Source1": 60
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9333333333333333,
+      "3": 0.0,
+      "4": 0.06666666666666667
+    },
+    "long_share": 0.43333333333333335,
+    "interval_quartiles_minutes": [
+      75.6833324432373,
+      91.19166946411133,
+      127.97500038146973
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekend|8": {
+    "state": "MD",
+    "month": "2022-11",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 80,
+    "duration_n": 80,
+    "severity_counts": {
+      "1": 0,
+      "2": 70,
+      "3": 0,
+      "4": 10
+    },
+    "duration_counts": {
+      "short": 16,
+      "middle": 37,
+      "long": 27
+    },
+    "source_counts": {
+      "Source1": 80
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.875,
+      "3": 0.0,
+      "4": 0.125
+    },
+    "long_share": 0.3375,
+    "interval_quartiles_minutes": [
+      72.875,
+      78.01667022705078,
+      123.33749961853027
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekend|12": {
+    "state": "MD",
+    "month": "2022-11",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 157,
+    "duration_n": 157,
+    "severity_counts": {
+      "1": 0,
+      "2": 147,
+      "3": 0,
+      "4": 10
+    },
+    "duration_counts": {
+      "short": 23,
+      "middle": 85,
+      "long": 49
+    },
+    "source_counts": {
+      "Source1": 157
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9363057324840764,
+      "3": 0.0,
+      "4": 0.06369426751592357
+    },
+    "long_share": 0.31210191082802546,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      78.01667022705078,
+      123.66666412353516
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekend|16": {
+    "state": "MD",
+    "month": "2022-11",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 121,
+    "duration_n": 121,
+    "severity_counts": {
+      "1": 0,
+      "2": 116,
+      "3": 0,
+      "4": 5
+    },
+    "duration_counts": {
+      "short": 20,
+      "middle": 74,
+      "long": 27
+    },
+    "source_counts": {
+      "Source1": 121
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9586776859504132,
+      "3": 0.0,
+      "4": 0.04132231404958678
+    },
+    "long_share": 0.2231404958677686,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      78.0,
+      96.48332977294922
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-11|weekend|20": {
+    "state": "MD",
+    "month": "2022-11",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 84,
+    "duration_n": 72,
+    "severity_counts": {
+      "1": 0,
+      "2": 81,
+      "3": 0,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 15,
+      "middle": 31,
+      "long": 26
+    },
+    "source_counts": {
+      "Source1": 84
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9642857142857143,
+      "3": 0.0,
+      "4": 0.03571428571428571
+    },
+    "long_share": 0.3611111111111111,
+    "interval_quartiles_minutes": [
+      75.04166984558105,
+      81.98332977294922,
+      123.26249885559082
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekday|0": {
+    "state": "MD",
+    "month": "2022-12",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 111,
+    "duration_n": 111,
+    "severity_counts": {
+      "1": 0,
+      "2": 101,
+      "3": 0,
+      "4": 10
+    },
+    "duration_counts": {
+      "short": 16,
+      "middle": 46,
+      "long": 49
+    },
+    "source_counts": {
+      "Source1": 111
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9099099099099099,
+      "3": 0.0,
+      "4": 0.09009009009009009
+    },
+    "long_share": 0.44144144144144143,
+    "interval_quartiles_minutes": [
+      76.81666564941406,
+      98.88333129882812,
+      125.66666793823242
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekday|4": {
+    "state": "MD",
+    "month": "2022-12",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 520,
+    "duration_n": 520,
+    "severity_counts": {
+      "1": 0,
+      "2": 490,
+      "3": 0,
+      "4": 30
+    },
+    "duration_counts": {
+      "short": 73,
+      "middle": 258,
+      "long": 189
+    },
+    "source_counts": {
+      "Source1": 520
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9423076923076923,
+      "3": 0.0,
+      "4": 0.057692307692307696
+    },
+    "long_share": 0.36346153846153845,
+    "interval_quartiles_minutes": [
+      75.51667022705078,
+      81.48333358764648,
+      125.55416870117188
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekday|8": {
+    "state": "MD",
+    "month": "2022-12",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 614,
+    "duration_n": 614,
+    "severity_counts": {
+      "1": 0,
+      "2": 589,
+      "3": 0,
+      "4": 25
+    },
+    "duration_counts": {
+      "short": 73,
+      "middle": 326,
+      "long": 215
+    },
+    "source_counts": {
+      "Source1": 614
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9592833876221498,
+      "3": 0.0,
+      "4": 0.04071661237785016
+    },
+    "long_share": 0.3501628664495114,
+    "interval_quartiles_minutes": [
+      75.71666717529297,
+      78.03333282470703,
+      125.02499961853027
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekday|12": {
+    "state": "MD",
+    "month": "2022-12",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 779,
+    "duration_n": 778,
+    "severity_counts": {
+      "1": 0,
+      "2": 758,
+      "3": 0,
+      "4": 21
+    },
+    "duration_counts": {
+      "short": 98,
+      "middle": 336,
+      "long": 344
+    },
+    "source_counts": {
+      "Source1": 779
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9730423620025674,
+      "3": 0.0,
+      "4": 0.026957637997432605
+    },
+    "long_share": 0.442159383033419,
+    "interval_quartiles_minutes": [
+      75.92916488647461,
+      97.5,
+      138.63750076293945
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekday|16": {
+    "state": "MD",
+    "month": "2022-12",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 825,
+    "duration_n": 824,
+    "severity_counts": {
+      "1": 0,
+      "2": 794,
+      "3": 0,
+      "4": 31
+    },
+    "duration_counts": {
+      "short": 135,
+      "middle": 475,
+      "long": 214
+    },
+    "source_counts": {
+      "Source1": 825
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9624242424242424,
+      "3": 0.0,
+      "4": 0.037575757575757575
+    },
+    "long_share": 0.25970873786407767,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      78.01667022705078,
+      122.29583358764648
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekday|20": {
+    "state": "MD",
+    "month": "2022-12",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 218,
+    "duration_n": 218,
+    "severity_counts": {
+      "1": 0,
+      "2": 198,
+      "3": 0,
+      "4": 20
+    },
+    "duration_counts": {
+      "short": 25,
+      "middle": 112,
+      "long": 81
+    },
+    "source_counts": {
+      "Source1": 218
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.908256880733945,
+      "3": 0.0,
+      "4": 0.09174311926605505
+    },
+    "long_share": 0.37155963302752293,
+    "interval_quartiles_minutes": [
+      75.58333587646484,
+      78.0250015258789,
+      125.5999984741211
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekend|0": {
+    "state": "MD",
+    "month": "2022-12",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 109,
+    "duration_n": 108,
+    "severity_counts": {
+      "1": 0,
+      "2": 102,
+      "3": 0,
+      "4": 7
+    },
+    "duration_counts": {
+      "short": 16,
+      "middle": 50,
+      "long": 42
+    },
+    "source_counts": {
+      "Source1": 109
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9357798165137615,
+      "3": 0.0,
+      "4": 0.06422018348623854
+    },
+    "long_share": 0.3888888888888889,
+    "interval_quartiles_minutes": [
+      75.82499885559082,
+      89.33333206176758,
+      126.46666526794434
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekend|4": {
+    "state": "MD",
+    "month": "2022-12",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 41,
+    "duration_n": 41,
+    "severity_counts": {
+      "1": 0,
+      "2": 40,
+      "3": 0,
+      "4": 1
+    },
+    "duration_counts": {
+      "short": 6,
+      "middle": 19,
+      "long": 16
+    },
+    "source_counts": {
+      "Source1": 41
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.975609756097561,
+      "3": 0.0,
+      "4": 0.024390243902439025
+    },
+    "long_share": 0.3902439024390244,
+    "interval_quartiles_minutes": [
+      75.76667022705078,
+      78.0,
+      123.51667022705078
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekend|8": {
+    "state": "MD",
+    "month": "2022-12",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 115,
+    "duration_n": 115,
+    "severity_counts": {
+      "1": 0,
+      "2": 112,
+      "3": 0,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 28,
+      "middle": 52,
+      "long": 35
+    },
+    "source_counts": {
+      "Source1": 115
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9739130434782609,
+      "3": 0.0,
+      "4": 0.02608695652173913
+    },
+    "long_share": 0.30434782608695654,
+    "interval_quartiles_minutes": [
+      64.0,
+      78.01667022705078,
+      124.29999923706055
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekend|12": {
+    "state": "MD",
+    "month": "2022-12",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 309,
+    "duration_n": 309,
+    "severity_counts": {
+      "1": 0,
+      "2": 300,
+      "3": 0,
+      "4": 9
+    },
+    "duration_counts": {
+      "short": 105,
+      "middle": 132,
+      "long": 72
+    },
+    "source_counts": {
+      "Source1": 309
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.970873786407767,
+      "3": 0.0,
+      "4": 0.02912621359223301
+    },
+    "long_share": 0.23300970873786409,
+    "interval_quartiles_minutes": [
+      35.0,
+      75.96666717529297,
+      108.5
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekend|16": {
+    "state": "MD",
+    "month": "2022-12",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 241,
+    "duration_n": 241,
+    "severity_counts": {
+      "1": 0,
+      "2": 233,
+      "3": 0,
+      "4": 8
+    },
+    "duration_counts": {
+      "short": 78,
+      "middle": 105,
+      "long": 58
+    },
+    "source_counts": {
+      "Source1": 241
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.966804979253112,
+      "3": 0.0,
+      "4": 0.03319502074688797
+    },
+    "long_share": 0.24066390041493776,
+    "interval_quartiles_minutes": [
+      38.5,
+      77.48332977294922,
+      118.0
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2022-12|weekend|20": {
+    "state": "MD",
+    "month": "2022-12",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 125,
+    "duration_n": 125,
+    "severity_counts": {
+      "1": 0,
+      "2": 119,
+      "3": 0,
+      "4": 6
+    },
+    "duration_counts": {
+      "short": 20,
+      "middle": 64,
+      "long": 41
+    },
+    "source_counts": {
+      "Source1": 125
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.952,
+      "3": 0.0,
+      "4": 0.048
+    },
+    "long_share": 0.328,
+    "interval_quartiles_minutes": [
+      75.03333282470703,
+      78.06666564941406,
+      123.71666717529297
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekday|0": {
+    "state": "MD",
+    "month": "2023-01",
+    "day_type": "weekday",
+    "hour_start": 0,
+    "n": 73,
+    "duration_n": 72,
+    "severity_counts": {
+      "1": 0,
+      "2": 68,
+      "3": 0,
+      "4": 5
+    },
+    "duration_counts": {
+      "short": 1,
+      "middle": 43,
+      "long": 28
+    },
+    "source_counts": {
+      "Source1": 73
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9315068493150684,
+      "3": 0.0,
+      "4": 0.0684931506849315
+    },
+    "long_share": 0.3888888888888889,
+    "interval_quartiles_minutes": [
+      77.5625,
+      91.33333206176758,
+      124.98750114440918
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekday|4": {
+    "state": "MD",
+    "month": "2023-01",
+    "day_type": "weekday",
+    "hour_start": 4,
+    "n": 561,
+    "duration_n": 561,
+    "severity_counts": {
+      "1": 0,
+      "2": 547,
+      "3": 0,
+      "4": 14
+    },
+    "duration_counts": {
+      "short": 62,
+      "middle": 309,
+      "long": 190
+    },
+    "source_counts": {
+      "Source1": 561
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9750445632798574,
+      "3": 0.0,
+      "4": 0.024955436720142603
+    },
+    "long_share": 0.33868092691622104,
+    "interval_quartiles_minutes": [
+      75.66666412353516,
+      78.01667022705078,
+      124.86666870117188
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekday|8": {
+    "state": "MD",
+    "month": "2023-01",
+    "day_type": "weekday",
+    "hour_start": 8,
+    "n": 438,
+    "duration_n": 438,
+    "severity_counts": {
+      "1": 0,
+      "2": 419,
+      "3": 0,
+      "4": 19
+    },
+    "duration_counts": {
+      "short": 59,
+      "middle": 260,
+      "long": 119
+    },
+    "source_counts": {
+      "Source1": 438
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.95662100456621,
+      "3": 0.0,
+      "4": 0.04337899543378995
+    },
+    "long_share": 0.271689497716895,
+    "interval_quartiles_minutes": [
+      75.03333282470703,
+      78.01667022705078,
+      122.37916564941406
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekday|12": {
+    "state": "MD",
+    "month": "2023-01",
+    "day_type": "weekday",
+    "hour_start": 12,
+    "n": 428,
+    "duration_n": 428,
+    "severity_counts": {
+      "1": 0,
+      "2": 408,
+      "3": 0,
+      "4": 20
+    },
+    "duration_counts": {
+      "short": 54,
+      "middle": 238,
+      "long": 136
+    },
+    "source_counts": {
+      "Source1": 428
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9532710280373832,
+      "3": 0.0,
+      "4": 0.04672897196261682
+    },
+    "long_share": 0.3177570093457944,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      78.01667022705078,
+      125.17083168029785
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekday|16": {
+    "state": "MD",
+    "month": "2023-01",
+    "day_type": "weekday",
+    "hour_start": 16,
+    "n": 555,
+    "duration_n": 552,
+    "severity_counts": {
+      "1": 0,
+      "2": 538,
+      "3": 0,
+      "4": 17
+    },
+    "duration_counts": {
+      "short": 59,
+      "middle": 376,
+      "long": 117
+    },
+    "source_counts": {
+      "Source1": 555
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9693693693693693,
+      "3": 0.0,
+      "4": 0.03063063063063063
+    },
+    "long_share": 0.21195652173913043,
+    "interval_quartiles_minutes": [
+      75.01667022705078,
+      77.57500076293945,
+      98.625
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekday|20": {
+    "state": "MD",
+    "month": "2023-01",
+    "day_type": "weekday",
+    "hour_start": 20,
+    "n": 194,
+    "duration_n": 194,
+    "severity_counts": {
+      "1": 0,
+      "2": 179,
+      "3": 0,
+      "4": 15
+    },
+    "duration_counts": {
+      "short": 24,
+      "middle": 114,
+      "long": 56
+    },
+    "source_counts": {
+      "Source1": 194
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9226804123711341,
+      "3": 0.0,
+      "4": 0.07731958762886598
+    },
+    "long_share": 0.28865979381443296,
+    "interval_quartiles_minutes": [
+      75.9708309173584,
+      78.0,
+      123.27083206176758
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekend|0": {
+    "state": "MD",
+    "month": "2023-01",
+    "day_type": "weekend",
+    "hour_start": 0,
+    "n": 89,
+    "duration_n": 89,
+    "severity_counts": {
+      "1": 0,
+      "2": 84,
+      "3": 0,
+      "4": 5
+    },
+    "duration_counts": {
+      "short": 7,
+      "middle": 50,
+      "long": 32
+    },
+    "source_counts": {
+      "Source1": 89
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9438202247191011,
+      "3": 0.0,
+      "4": 0.056179775280898875
+    },
+    "long_share": 0.3595505617977528,
+    "interval_quartiles_minutes": [
+      76.13333129882812,
+      79.83333587646484,
+      125.25
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekend|4": {
+    "state": "MD",
+    "month": "2023-01",
+    "day_type": "weekend",
+    "hour_start": 4,
+    "n": 58,
+    "duration_n": 58,
+    "severity_counts": {
+      "1": 0,
+      "2": 56,
+      "3": 0,
+      "4": 2
+    },
+    "duration_counts": {
+      "short": 3,
+      "middle": 39,
+      "long": 16
+    },
+    "source_counts": {
+      "Source1": 58
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9655172413793104,
+      "3": 0.0,
+      "4": 0.034482758620689655
+    },
+    "long_share": 0.27586206896551724,
+    "interval_quartiles_minutes": [
+      77.04583549499512,
+      79.4000015258789,
+      121.83333587646484
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekend|8": {
+    "state": "MD",
+    "month": "2023-01",
+    "day_type": "weekend",
+    "hour_start": 8,
+    "n": 47,
+    "duration_n": 47,
+    "severity_counts": {
+      "1": 0,
+      "2": 44,
+      "3": 0,
+      "4": 3
+    },
+    "duration_counts": {
+      "short": 7,
+      "middle": 26,
+      "long": 14
+    },
+    "source_counts": {
+      "Source1": 47
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9361702127659575,
+      "3": 0.0,
+      "4": 0.06382978723404255
+    },
+    "long_share": 0.2978723404255319,
+    "interval_quartiles_minutes": [
+      76.1500015258789,
+      78.01667022705078,
+      122.01666641235352
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekend|12": {
+    "state": "MD",
+    "month": "2023-01",
+    "day_type": "weekend",
+    "hour_start": 12,
+    "n": 174,
+    "duration_n": 174,
+    "severity_counts": {
+      "1": 0,
+      "2": 170,
+      "3": 0,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 41,
+      "middle": 108,
+      "long": 25
+    },
+    "source_counts": {
+      "Source1": 174
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.9770114942528736,
+      "3": 0.0,
+      "4": 0.022988505747126436
+    },
+    "long_share": 0.14367816091954022,
+    "interval_quartiles_minutes": [
+      66.125,
+      77.25,
+      84.75
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekend|16": {
+    "state": "MD",
+    "month": "2023-01",
+    "day_type": "weekend",
+    "hour_start": 16,
+    "n": 143,
+    "duration_n": 143,
+    "severity_counts": {
+      "1": 0,
+      "2": 139,
+      "3": 0,
+      "4": 4
+    },
+    "duration_counts": {
+      "short": 34,
+      "middle": 83,
+      "long": 26
+    },
+    "source_counts": {
+      "Source1": 143
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.972027972027972,
+      "3": 0.0,
+      "4": 0.027972027972027972
+    },
+    "long_share": 0.18181818181818182,
+    "interval_quartiles_minutes": [
+      64.0,
+      77.68333435058594,
+      88.66666793823242
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  },
+  "2023-01|weekend|20": {
+    "state": "MD",
+    "month": "2023-01",
+    "day_type": "weekend",
+    "hour_start": 20,
+    "n": 77,
+    "duration_n": 77,
+    "severity_counts": {
+      "1": 0,
+      "2": 69,
+      "3": 0,
+      "4": 8
+    },
+    "duration_counts": {
+      "short": 9,
+      "middle": 44,
+      "long": 24
+    },
+    "source_counts": {
+      "Source1": 77
+    },
+    "severity_shares": {
+      "1": 0.0,
+      "2": 0.8961038961038961,
+      "3": 0.0,
+      "4": 0.1038961038961039
+    },
+    "long_share": 0.3116883116883117,
+    "interval_quartiles_minutes": [
+      76.66666412353516,
+      79.75,
+      123.6500015258789
+    ],
+    "support": {
+      "severity": "ok",
+      "duration": "ok"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "ranking": {
+    "policy": "named ranking rule",
+    "reviewed": "ceil(n × fraction)",
+    "hits": "actual flags or theoretical expected random hits",
+    "coverage": "hits / archived grade-4 count",
+    "precision": "hits / reviewed",
+    "lift": "coverage / inspected fraction",
+    "marginal_reviews_per_added_hit": "added reviews over added hits from previous budget, null for zero gain"
+  },
+  "queue": {
+    "service_minutes": "per report; deterministic",
+    "reviewers": "continuous concurrent reviewers per county",
+    "deadline_minutes": "arrival-to-completion time threshold in minutes",
+    "timely_count": "actual historical replay or Monte Carlo average",
+    "wait_*": "elapsed minutes from arrival through completion; random percentiles pooled in whole-minute bins",
+    "unfinished_at_boundary": "completion at or after evaluation input cutoff",
+    "unstarted_at_boundary": "start at or after cutoff"
+  },
+  "historical": {
+    "month": "YYYY-MM local",
+    "day_type": "weekday or weekend",
+    "hour_start": "local start of 4-hour block",
+    "n": "number of cleaned archive reports",
+    "duration_n": "valid recorded durations in minutes",
+    "support": "threshold per denominator",
+    "interval_quartiles_minutes": "P25, P50, P75 of recorded intervals, not clearance time"
+  },
+  "replay": {
+    "ids": "integer suffix of public A-id; 1–100",
+    "inputs": "frozen feature data, null is missing; no truth",
+    "weather_timing_status": {
+      "0": "missing",
+      "1": "0–30 minutes before start",
+      "2": "future observation excluded",
+      "3": "stale observation excluded"
+    },
+    "observed_outcomes": "separate truth file; case types are post-score annotations",
+    "long_flag": "frozen auxiliary threshold"
+  },
+  "errors": [
+    "INVALID_JSON",
+    "INVALID_FIELDS",
+    "UNSUPPORTED_ACTION",
+    "UNSUPPORTED_MODEL",
+    "INVALID_IDS",
+    "NOT_IN_CATALOG",
+    "OUT_OF_SCOPE",
+    "LOW_OR_UNKNOWN_SUPPORT",
+    "NO_DATA",
+    "STRUCTURALLY_INFEASIBLE",
+    "DATA_INTEGRITY"
+  ]
+}

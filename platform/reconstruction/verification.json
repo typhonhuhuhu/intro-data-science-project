@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "scope": "Source-derived deterministic reconstruction, not original frozen package or model acceptance",
+  "clean_source_sha256": "83769311e309d2e1c1ddf6840136a65d23325a6d32b77fb2aaf934eb02dacb23",
+  "source_functions": {
+    "package.py": "d63455c0b260781bf5f12ece35731c4cd23bc500d4ad28f14c8b7dc066c751fb",
+    "data.py": "ed47a8ce9293601acf160290272cd7b8d31e8c5e5d43f388f8ad6e032f8eaaa4"
+  },
+  "scanned_rows": 7186782,
+  "historical_rows": 1762114,
+  "states": 49,
+  "months": 15,
+  "cells": 7513,
+  "low_duration_cells": 2676,
+  "invalid_utc_intervals": 2065,
+  "counts_conserved": true,
+  "runtime_historical_request_verified": true,
+  "unsupported_hour_rejected": true,
+  "models_reconstructed": false,
+  "acceptance_reconstructed": false
+}

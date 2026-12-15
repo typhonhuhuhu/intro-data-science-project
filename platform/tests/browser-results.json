@@ -1,0 +1,29 @@
+{
+  "runner": "CUA in-app browser",
+  "tests": [
+    {
+      "name": "六个页面导航",
+      "status": "passed"
+    },
+    {
+      "name": "州级选择、指标与 URL 恢复",
+      "status": "passed"
+    },
+    {
+      "name": "全国及四个局部真实格网",
+      "status": "passed"
+    },
+    {
+      "name": "历史情景比较",
+      "status": "passed"
+    },
+    {
+      "name": "不可行队列参数禁用",
+      "status": "passed"
+    },
+    {
+      "name": "真实时长评价与标签隔离",
+      "status": "passed"
+    }
+  ]
+}
