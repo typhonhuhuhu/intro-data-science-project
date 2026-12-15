@@ -15,6 +15,16 @@ app.include_router(replication_router)
 from scenario_api import router as scenario_router
 app.include_router(scenario_router)
 app.add_middleware(GZipMiddleware,minimum_size=1000)
+@app.get('/api/ready')
+def ready():
+    required=['frontend/dist/index.html','data/overview.json','data/states.json',
+        'replication/ranking.json','replication/queue.json',
+        'replication/Analysis/model_optimization/datasets/cohort.npy',
+        'scenario_models/best_duration_model/artifacts/model.cbm',
+        'scenario_models/best_duration_model/data/history.sqlite']
+    missing=[p for p in required if not (BASE/p).is_file()]
+    if missing:raise HTTPException(503,detail={'code':'ASSETS_NOT_READY','message':'运行资产尚未准备完成','missing_count':len(missing)})
+    return {'status':'ready','revision':os.environ.get('APP_REVISION','local'),'models':'historical research only'}
 @lru_cache(maxsize=32)
 def read(name):
     p=DATA/name
@@ -96,7 +106,9 @@ def catalog(task:str='severity_ranking'):
 if (BASE/'frontend/dist').exists():
     app.mount('/assets',StaticFiles(directory=BASE/'frontend/dist/assets'),name='assets')
     @app.get('/{path:path}')
-    def frontend(path:str):return FileResponse(BASE/'frontend/dist/index.html')
+    def frontend(path:str):
+        if path.startswith('api/'):raise HTTPException(404,detail='接口不存在')
+        return FileResponse(BASE/'frontend/dist/index.html')
 if __name__=='__main__':
     import uvicorn
     uvicorn.run(app,host='127.0.0.1',port=int(os.environ.get('TRAFFIC_PORT','8000')))

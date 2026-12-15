@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: us-traffic-accident-analytics
+    runtime: image
+    plan: 1c-2g
+    region: singapore
+    numInstances: 1
+    image:
+      url: ghcr.io/typhonhuhuhu/intro-data-science-project-traffic-platform:latest
+      creds:
+        fromRegistryCreds:
+          name: traffic-platform-ghcr
+    healthCheckPath: /api/ready
+    maxShutdownDelaySeconds: 120
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: OMP_NUM_THREADS
+        value: "2"
+      - key: OPENBLAS_NUM_THREADS
+        value: "2"

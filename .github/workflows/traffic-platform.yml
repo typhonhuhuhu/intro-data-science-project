@@ -4,11 +4,13 @@ on:
   pull_request:
     paths:
       - 'platform/**'
+      - 'render.yaml'
       - '.github/workflows/traffic-platform.yml'
   push:
     branches: [main]
     paths:
       - 'platform/**'
+      - 'render.yaml'
       - '.github/workflows/traffic-platform.yml'
   workflow_dispatch:
 
@@ -39,6 +41,7 @@ jobs:
           docker build --platform linux/amd64 --provenance=false --sbom=false \
             --label "org.opencontainers.image.source=https://github.com/$GITHUB_REPOSITORY" \
             --label "org.opencontainers.image.revision=$GITHUB_SHA" \
+            --build-arg "APP_REVISION=$GITHUB_SHA" \
             --tag "traffic-platform:${GITHUB_SHA}" platform
       - name: Check the 2 GiB cloud configuration
         shell: bash
@@ -48,6 +51,8 @@ jobs:
           docker run -d --name traffic-platform --memory 2g --memory-swap 2g --cpus 1 \
             -p 127.0.0.1:10000:10000 "traffic-platform:${GITHUB_SHA}"
           curl --fail --silent --show-error --retry 20 --retry-all-errors --retry-delay 1 http://127.0.0.1:10000/api/health
+          curl --fail --silent --show-error http://127.0.0.1:10000/api/ready
+          test "$(curl --silent --output /dev/null --write-out '%{http_code}' http://127.0.0.1:10000/api/not-a-real-endpoint)" = 404
           TRAFFIC_SMOKE_URL=http://127.0.0.1:10000 TRAFFIC_SMOKE_REPORT="$RUNNER_TEMP/traffic-smoke.json" \
             python3 platform/offline/check_platform.py
           docker exec -e TRAFFIC_TEST_URL=http://127.0.0.1:10000 traffic-platform python tests/test_scenario.py
@@ -63,6 +68,18 @@ jobs:
           docker push --platform linux/amd64 "$image:$GITHUB_SHA"
           docker push --platform linux/amd64 "$image:latest"
           docker buildx imagetools inspect "$image:latest"
+          echo "Tested image: $image:$GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"
+          echo "Render configuration: render.yaml (1c-2g, confirm current pricing before creation)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Package online source
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          git archive --format=zip --output="$RUNNER_TEMP/traffic-platform-online-source.zip" HEAD platform render.yaml .github/workflows/traffic-platform.yml
+      - uses: actions/upload-artifact@v4
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          name: traffic-platform-online-source
+          path: ${{ runner.temp }}/traffic-platform-online-source.zip
+          retention-days: 30
       - name: Deploy the published image to Render
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         env:
@@ -70,4 +87,7 @@ jobs:
         run: |
           if [[ -n "$RENDER_DEPLOY_HOOK" ]]; then
             curl --fail --silent --show-error --output /dev/null --max-time 30 "$RENDER_DEPLOY_HOOK"
+            echo "Render deployment requested. Verify the public service before marking deployment complete." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Render has not been connected. Set RENDER_DEPLOY_HOOK after creating the service." >> "$GITHUB_STEP_SUMMARY"
           fi

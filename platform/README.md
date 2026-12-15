@@ -1,5 +1,11 @@
 # 交通事故分析平台
 
+## 线上版本
+
+线上使用GitHub Actions验证后的Linux镜像和Render服务。七个页面、地图、统计查询及两套模型由同一服务运行。仓库根目录render.yaml提供部署配置，/api/ready提供资产就绪检查。详见[线上部署交付](deploy/ONLINE_STATUS.md)和[Render操作说明](deploy/README.md)。GitHub构建成功与Render公网网站上线分别核验，未连接Render时不会宣称已有线上网址。
+
+每次成功的main工作流会提供traffic-platform-online-source源码ZIP，并发布带提交SHA及latest标签的GHCR镜像。大型模型保留在已有LFS交付资产和镜像中。
+
 ## Windows 离线版
 
 在 GitHub 打开 [traffic-accident-platform-windows.zip](traffic-accident-platform-windows.zip)，点击下载。将 ZIP 完整解压后，双击解压目录中的 `启动平台.cmd`。浏览器会打开本地总览 `http://127.0.0.1:8010/overview`。

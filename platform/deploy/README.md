@@ -1,5 +1,7 @@
 # 长期部署到 Render
 
+仓库根目录render.yaml现已提供Blueprint配置。私有镜像凭据名称使用traffic-platform-ghcr，健康检查推荐/api/ready。配置与上线核验见[线上部署交付](ONLINE_STATUS.md)。本文的手动Existing Image流程也可继续使用。
+
 GitHub Actions 从离线 ZIP 取出模型与历史库，在 Linux 上构建镜像，并验证网页、健康接口和两套模型。合并到 `main` 后，验证通过的镜像会发布到仓库关联的私有 GitHub Container Registry。
 
 ## 首次创建服务
