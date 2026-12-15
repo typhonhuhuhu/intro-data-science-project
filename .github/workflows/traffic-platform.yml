@@ -72,6 +72,8 @@ jobs:
           echo "Render configuration: render.yaml (1c-2g, confirm current pricing before creation)" >> "$GITHUB_STEP_SUMMARY"
       - name: Package online source
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          GIT_LFS_SKIP_SMUDGE: '1'
         run: |
           git archive --format=zip --output="$RUNNER_TEMP/traffic-platform-online-source.zip" HEAD platform render.yaml .github/workflows/traffic-platform.yml
       - uses: actions/upload-artifact@v4
