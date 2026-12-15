@@ -1,0 +1,11 @@
+test_labels_and_nested_fields_rejected (__main__.Tests.test_labels_and_nested_fields_rejected) ... ok
+test_missing_and_future (__main__.Tests.test_missing_and_future) ... ok
+test_ranges_and_location (__main__.Tests.test_ranges_and_location) ... ok
+test_real_duration_and_optional_severity (__main__.Tests.test_real_duration_and_optional_severity) ... ok
+test_severity_archived_feature_parity (__main__.Tests.test_severity_archived_feature_parity) ... ok
+test_weather_and_dst (__main__.Tests.test_weather_and_dst) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 4.805s
+
+OK

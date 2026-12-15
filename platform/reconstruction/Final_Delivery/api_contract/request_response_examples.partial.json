@@ -1,0 +1,52 @@
+{
+  "historical": {
+    "request": {
+      "state": "NJ",
+      "month": "2023-03",
+      "day_type": "weekday",
+      "hour_start": 16
+    },
+    "response": {
+      "ok": true,
+      "data": {
+        "state": "NJ",
+        "month": "2023-03",
+        "day_type": "weekday",
+        "hour_start": 16,
+        "n": 139,
+        "duration_n": 139,
+        "severity_counts": {
+          "1": 0,
+          "2": 138,
+          "3": 0,
+          "4": 1
+        },
+        "duration_counts": {
+          "short": 19,
+          "middle": 14,
+          "long": 106
+        },
+        "source_counts": {
+          "Source1": 139
+        },
+        "severity_shares": {
+          "1": 0.0,
+          "2": 0.9928057553956835,
+          "3": 0.0,
+          "4": 0.007194244604316547
+        },
+        "long_share": 0.762589928057554,
+        "interval_quartiles_minutes": [
+          125.86666488647461,
+          130.64999389648438,
+          135.21666717529297
+        ],
+        "support": {
+          "severity": "ok",
+          "duration": "ok"
+        }
+      }
+    }
+  },
+  "note": "Only reconstructed historical action was verified. This is not the full final request-response archive."
+}

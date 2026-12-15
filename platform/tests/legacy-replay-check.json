@@ -1,0 +1,43 @@
+{
+  "experiment": "Duration_Binary_180_5Models_20261210",
+  "task": "recorded interval > 180 min, legacy experiment only",
+  "status": "matched to test.csv by source_row and label",
+  "selected_on_validation": "CatBoost",
+  "rows": 834416,
+  "positives": 76492,
+  "method": "top 10%, ceil, ties in original test order, reused test set",
+  "reviewed": 83442,
+  "random_expected": 7649.236668520259,
+  "results": {
+    "LightGBM": {
+      "hits": 9971,
+      "precision": 0.11949617698521128,
+      "coverage": 0.1303535010197145,
+      "lift": 1.3035287613775566
+    },
+    "CatBoost": {
+      "hits": 10228,
+      "precision": 0.12257616068646485,
+      "coverage": 0.13371332949850964,
+      "lift": 1.3371268851037659
+    },
+    "HistGB": {
+      "hits": 10388,
+      "precision": 0.12449366026701182,
+      "coverage": 0.1358050515086545,
+      "lift": 1.3580440049333125
+    },
+    "ExtraTrees": {
+      "hits": 8298,
+      "precision": 0.09944632199611707,
+      "coverage": 0.10848193275113738,
+      "lift": 1.0848141271598601
+    },
+    "LogisticRegression": {
+      "hits": 8700,
+      "precision": 0.10426403969224132,
+      "coverage": 0.11373738430162632,
+      "lift": 1.137368390731596
+    }
+  }
+}

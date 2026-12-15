@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "source_rows": 7186782,
+  "query": "CA|2023-03|weekday|16",
+  "matching_n": 2351,
+  "duration_n": 2349,
+  "median": 131.8,
+  "evaluation_byte_identical": true
+}

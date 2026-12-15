@@ -1,0 +1,11 @@
+✔ Production deep routes serve the built application (71.3455ms)
+✔ All production assets are local and accessible (138.6433ms)
+✔ Metadata records provenance and unsupported capabilities (4.0359ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 390.8248

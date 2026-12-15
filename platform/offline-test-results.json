@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "base_url": "http://127.0.0.1:8010",
+  "root_name": "离线包 移动路径验证",
+  "note": "Server started with external socket and DNS access denied",
+  "checks": [
+    {
+      "check": "seven routes and local assets",
+      "status": "passed",
+      "seconds": 0.415
+    },
+    {
+      "check": "states and all grids",
+      "status": "passed",
+      "seconds": 1.33
+    },
+    {
+      "check": "historical query",
+      "status": "passed",
+      "seconds": 0.036
+    },
+    {
+      "check": "ranking",
+      "status": "passed",
+      "seconds": 0.031
+    },
+    {
+      "check": "eight queue strategies",
+      "status": "passed",
+      "seconds": 0.026
+    },
+    {
+      "check": "replay and separate observed",
+      "status": "passed",
+      "seconds": 5.649
+    },
+    {
+      "check": "both scenario models and validation",
+      "status": "passed",
+      "seconds": 10.868
+    }
+  ]
+}

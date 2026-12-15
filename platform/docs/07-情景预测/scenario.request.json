@@ -1,0 +1,23 @@
+{
+  "latitude": 34.04945,
+  "longitude": -118.270073,
+  "state": "CA",
+  "timezone": "America/Los_Angeles",
+  "start_local": "2022-09-08T09:47:21",
+  "road_class": "avenue",
+  "daylight": "Day",
+  "facilities": {
+    "junction": false,
+    "traffic_signal": false
+  },
+  "weather": {
+    "observed_at": "2022-09-08T09:47:00-07:00",
+    "temperature_c": 26.1,
+    "humidity_pct": 60,
+    "pressure_hpa": 1004.7,
+    "visibility_km": 14.48,
+    "wind_speed_kmh": 4.8,
+    "wind_direction": "VAR",
+    "weather_condition": "Fair"
+  }
+}
