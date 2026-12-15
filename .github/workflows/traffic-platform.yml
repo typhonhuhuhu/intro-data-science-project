@@ -1,0 +1,68 @@
+name: Traffic platform image
+
+on:
+  pull_request:
+    paths:
+      - 'platform/**'
+      - '.github/workflows/traffic-platform.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'platform/**'
+      - '.github/workflows/traffic-platform.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: traffic-platform-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  image:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+      packages: write
+    env:
+      IMAGE: ghcr.io/${{ github.repository }}-traffic-platform
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          lfs: true
+          persist-credentials: false
+      - name: Build Linux image
+        run: |
+          python3 platform/deploy/extract_assets.py
+          docker build --tag "traffic-platform:${GITHUB_SHA}" platform
+      - name: Check the 2 GiB cloud configuration
+        shell: bash
+        run: |
+          set -euo pipefail
+          trap 'docker logs traffic-platform; docker rm -f traffic-platform' EXIT
+          docker run -d --name traffic-platform --memory 2g --memory-swap 2g --cpus 1 \
+            -p 127.0.0.1:10000:10000 "traffic-platform:${GITHUB_SHA}"
+          curl --fail --silent --show-error --retry 20 --retry-connrefused --retry-delay 1 http://127.0.0.1:10000/api/health
+          curl --fail --silent --show-error http://127.0.0.1:10000/overview | grep 'US Traffic Accident Analytics'
+          docker exec -e TRAFFIC_TEST_URL=http://127.0.0.1:10000 traffic-platform python tests/test_scenario.py
+      - name: Publish tested image to GHCR
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          image="${IMAGE,,}"
+          printf '%s' "$GHCR_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          docker tag "traffic-platform:${GITHUB_SHA}" "$image:$GITHUB_SHA"
+          docker tag "traffic-platform:${GITHUB_SHA}" "$image:latest"
+          docker push "$image:$GITHUB_SHA"
+          docker push "$image:latest"
+      - name: Deploy the published image to Render
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          RENDER_DEPLOY_HOOK: ${{ secrets.RENDER_DEPLOY_HOOK }}
+        run: |
+          if [[ -n "$RENDER_DEPLOY_HOOK" ]]; then
+            curl --fail --silent --show-error --output /dev/null --max-time 30 "$RENDER_DEPLOY_HOOK"
+          fi
