@@ -65,7 +65,8 @@ def estimator():
     sys.path.insert(0,str(ROOT))
     import joblib
     e=load("evaluation")["experiment"]
-    return joblib.load(ROOT/"Analysis/model_optimization"/e["components"][0]),e
+    component=e["components"][0].replace("\\", "/")
+    return joblib.load(ROOT/"Analysis/model_optimization"/component),e
 
 @router.post("/replay")
 def replay(p:dict):

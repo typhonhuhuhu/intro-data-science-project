@@ -45,7 +45,8 @@ jobs:
           docker run -d --name traffic-platform --memory 2g --memory-swap 2g --cpus 1 \
             -p 127.0.0.1:10000:10000 "traffic-platform:${GITHUB_SHA}"
           curl --fail --silent --show-error --retry 20 --retry-all-errors --retry-delay 1 http://127.0.0.1:10000/api/health
-          curl --fail --silent --show-error http://127.0.0.1:10000/overview | grep 'US Traffic Accident Analytics'
+          TRAFFIC_SMOKE_URL=http://127.0.0.1:10000 TRAFFIC_SMOKE_REPORT="$RUNNER_TEMP/traffic-smoke.json" \
+            python3 platform/offline/check_platform.py
           docker exec -e TRAFFIC_TEST_URL=http://127.0.0.1:10000 traffic-platform python tests/test_scenario.py
       - name: Publish tested image to GHCR
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
